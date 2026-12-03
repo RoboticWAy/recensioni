@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pinza nuova sul banco: la verifica di compatibilità prima del montaggio</title>
+<style>
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: #ffffff;
+    color: #1d2733;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  article {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.9em;
+    line-height: 1.25;
+    margin: 0 0 0.7em;
+  }
+  h2 {
+    font-size: 1.3em;
+    line-height: 1.35;
+    margin: 1.8em 0 0.6em;
+  }
+  p { margin: 0 0 1.1em; }
+  ul {
+    margin: 0 0 1.2em;
+    padding-left: 1.4em;
+  }
+  li { margin-bottom: 0.55em; }
+  a { color: #007bcf; }
+  figure.foto {
+    margin: 3em auto;
+    text-align: center;
+  }
+  figure.foto img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  figure.foto figcaption {
+    margin-top: 0.9em;
+    font-size: 0.88em;
+    font-style: italic;
+    color: #5a6a78;
+  }
+  .firma { margin-top: 2.2em; font-style: italic; }
+</style>
+</head>
+<body>
+<article>
+
+<h1>Pinza nuova sul banco: la verifica di compatibilità prima del montaggio</h1>
+
+<p>Un giovedì pomeriggio di qualche anno fa mi è arrivata in officina una pinza che «montava di sicuro»: stesso fornitore della precedente, stessa taglia sulla carta, ordine firmato dopo una telefonata di dieci minuti. L'ho appoggiata sul banco, ho preso il calibro per abitudine e ho misurato il cerchio dei fori: 63 millimetri. La flangia del portale che l'aspettava era da 50. Se me ne fossi accorto il lunedì, con la linea ferma e il tecnico già sul ponteggio, quella telefonata di dieci minuti sarebbe costata una giornata di produzione. Da quel giorno la regola non è mai cambiata: nessuna testa sale su un portale senza passare la procedura di verifica, tutta, anche quando «è uguale a quella di prima». Soprattutto quando è uguale a quella di prima.</p>
+
+<p>La compatibilità tra pinza e robot cartesiano si può raccontare come una guida, con le tabelle e i criteri. Ma in officina è un'altra cosa: è una sequenza di controlli fisici, in un ordine che non ho scelto io, l'ha scelto il modo in cui le cose si rompono. Ve la racconto nell'ordine in cui la faccio.</p>
+
+<h2>Si comincia dal calibro, non dalla chiave inglese</h2>
+
+<p>Il primo strumento è il calibro, e la prima misura è il cerchio dei fori della flangia, il PCD dei cataloghi: 31,5, 40, 50, 63 millimetri sono le taglie che girano sulle flange ISO 9409-1, e tra una e l'altra non esistono «quasi». Poi il diametro del centraggio, il numero e il filetto dei fori, e la sede del perno di centraggio, il perno parallelo che decide se la pinza monterà dritta o quasi dritta. Quasi dritta, su una presa che lavora a mezzo metro di distanza, vuol dire pezzi posati storti di quel tanto che basta per far litigare il ciclo con lo schema di carico.</p>
+
+<p>Le misure si confrontano col disegno della flangia dell'asse verticale, non con la scheda commerciale della pinza: i disegni non telefonano, non ricordano male, non hanno fretta. Se i conti non tornano, la via onesta è la piastra adattatrice, ma va messa nel conto subito, perché aggiunge spessore, sposta la testa in basso e pesa. E il peso, come vedremo, si verifica a parte: una piastra «provvisoria» rimasta su per tre anni è un classico che ho visto più di una volta.</p>
+
+<figure class="foto">
+    <img src="https://roboticway.github.io/recensioni/Robot-cartesiano-3-assi-Z-telescopico.jpeg" alt="Portale cartesiano in montaggio in officina: struttura in acciaio con traversa e tecnico al lavoro sull'asse verticale, dove la testa di presa si accoppia alla flangia">
+    <figcaption>Il montaggio sull'asse verticale è il momento in cui la compatibilità smette di essere un disegno: o la flangia combacia, o non se ne fa niente.</figcaption>
+  </figure>
+
+<h2>Serraggio: la coppia sta nel manuale, non nel polso</h2>
+
+<p>Superate le misure, si pulisce. I piani di appoggio di flangia e pinza vanno guardati controluce e passati con un dito: un truciolo schiacciato in mezzo, una bava sul bordo di un foro, e la testa monta inclinata di decimi che in presa diventano millimetri. Poi le viti: filetto giusto, lunghezza giusta (una vite lunga che arriva a fondo cieco sembra serrata e non serra niente), e serraggio incrociato con la <a href="https://it.wikipedia.org/wiki/Chiave_dinamometrica">chiave dinamometrica</a> alla coppia scritta nel manuale della pinza.</p>
+
+<p>Lo so, la tentazione è il polso: «questa la sento». Io le M6 serrate a sensazione le ho ritrovate allentate dopo tre mesi di vibrazioni, con la testa che aveva preso gioco e la presa che aveva cominciato a sbagliare senza che nessuno avesse toccato niente. La coppia di serraggio non è pignoleria da collaudatori: è la differenza tra un accoppiamento che resta quello del primo giorno e uno che deriva in silenzio.</p>
+
+<h2>Le utenze si provano sul banco, una per una</h2>
+
+<p>Una pinza non è solo ferro: mangia aria e parla in segnali, ed entrambe le cose si provano prima del montaggio, sul banco, con calma.</p>
+
+<p>Lato aria: attacco e diametro del tubo. Un tubo da 4 millimetri dove la pinza ne vorrebbe uno da 6 non si vede a occhio e non si vede nemmeno in apertura a vuoto: si vede quando la pinza deve chiudere in fretta sotto carico e l'aria non arriva. Pressione di alimentazione letta al manometro vicino alla testa, intorno ai 5 bar per la maggior parte delle prese pneumatiche, e una soffiata a ogni raccordo per sentire le perdite che a orecchio, in un'officina silenziosa del venerdì sera, si sentono benissimo. Se la testa è a vuoto, si prova l'eiettore e si guarda il vacuostato commutare: la soglia di «pezzo presente» si tarà lì, non con la linea che aspetta.</p>
+
+<p>Lato segnali: connettori M8 o M12 avvitati fino in fondo (mezzo giro indietro è il guasto intermittente più antipatico che esista), sensori di posizione delle griffe che cambiano stato a dita aperte e chiuse, rilevamento della perdita del pezzo dove c'è. E il cavo che si prova deve essere quello vero della macchina, con la sua lunghezza e i suoi passaggi: una testa che parla IO-Link sul banco e poi in linea trova un cavo diverso è una testa che non parla.</p>
+
+<h2>Prove a vuoto: cinquanta cicli senza pezzo, poi il pezzo vero</h2>
+
+<p>L'ultima parte della procedura è quella che i frettolosi saltano e i collaudatori no: le prove a vuoto. Cinquanta cicli di apertura e chiusura senza pezzo, guardando tre cose. La corsa per griffa arriva in fondo da entrambi i lati, senza impuntamenti. I tempi di risposta sono quelli attesi, non «più o meno». E i tubi, durante la rotazione della testa da 0 a 90 gradi, non sfregano contro niente: uno sfregamento al ciclo cinquanta è un tubo tagliato al ciclo cinquantamila.</p>
+
+<p>Poi si passa al pezzo vero, quello della produzione, non il campione bello tenuto in ufficio. Dieci cicli: presa al centro, presa volutamente disassata di un centimetro, tenuta mentre muovo la testa a mano per simulare l'accelerazione dell'asse. Se la testa ha il mantenimento della forza di presa, si toglie aria di colpo e si guarda cosa succede: il pezzo deve restare su, o almeno cadere in modo prevedibile, non a sorpresa.</p>
+
+<p>Onestà da banco: la procedura non vede tutto. Come si comporta un collo deformabile sotto la presa vera, a regime, lo dice solo il ciclo in linea, e i primi cicli sulla macchina si fanno lenti, al 30 per cento della velocità, con la mano vicina allo stop. Chi vi dice che una testa è «verificata» senza averla vista lavorare sul pezzo vero vi sta vendendo la verifica a metà.</p>
+
+<h2>La checklist che tengo appesa sopra il banco</h2>
+
+<p>La procedura, ridotta all'osso, sta su un foglio solo. È quello che controllo, in ordine, prima di dichiarare una pinza compatibile col suo portale:</p>
+
+<ul>
+  <li>Cerchio dei fori e diametro di centraggio misurati col calibro e confrontati col disegno della flangia ISO 9409-1.</li>
+  <li>Perno di centraggio presente, della misura giusta, e che entri senza forzare.</li>
+  <li>Piani di appoggio puliti e integri: niente trucioli, bave o ammaccature tra flangia e pinza.</li>
+  <li>Viti del filetto e della lunghezza giusti, serrate in croce alla coppia del manuale, con la dinamometrica.</li>
+  <li>Peso totale di testa e piastra adattatrice dentro la portata residua dell'asse verticale.</li>
+  <li>Tubi dell'aria del diametro previsto, senza strozzature, e pressione letta al manometro vicino alla testa.</li>
+  <li>Eiettore e vacuostato provati, con la soglia di pezzo presente tarata sul collo vero.</li>
+  <li>Sensori di posizione griffe e rilevamento perdita pezzo letti dal controllo, col cavo vero della macchina.</li>
+  <li>Connettori M8 e M12 avvitati fino in fondo e cavi con un raggio di curvatura onesto.</li>
+  <li>Cinquanta cicli a vuoto senza rumori, perdite, impuntamenti o sfregamenti in rotazione.</li>
+  <li>Dieci cicli col pezzo di produzione, anche disassato, prima di chiudere il lavoro.</li>
+  <li>Valori finali annotati: coppia di serraggio, pressione, soglie. La prossima testa ringrazia.</li>
+</ul>
+
+<h2>Dove finisce la procedura e comincia la scelta</h2>
+
+<p>La checklist dice se questa pinza, oggi, monta su questo portale e ci lavora. Non dice se è la pinza giusta da comprare, né quale flangia conviene prevedere quando il portale si ordina, né quanto peso resta davvero per la testa quando il conto si fa bene: quelle sono scelte a monte, e le ho messe in fila, con i criteri e gli errori da non ripetere, qui: <a href="https://robotcartesiani.wordpress.com/2026/12/02/pinze-per-robot-cartesiano-guida-alla-compatibilita/">come verifico che una pinza possa montare sul portale, dalla flangia alle prove a vuoto</a>. Procedura e guida si completano: la guida evita di comprare la testa sbagliata, la procedura evita di scoprire sul ponteggio che quella giusta non monta.</p>
+
+<p>Perché alla fine la compatibilità non è una caratteristica dichiarata in scheda tecnica. È una cosa che si misura, si serra alla coppia giusta e si prova cinquanta volte a vuoto. Tutto il resto è una telefonata di dieci minuti.</p>
+
+<p class="firma">— Andrea Milan</p>
+
+</article>
+</body>
+</html>
