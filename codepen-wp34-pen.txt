@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<!-- Foto ospitata 15/12/2026 su GitHub Pages roboticway/recensioni, verificata anonima. -->
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posa storta sempre uguale? La taratura in campo della presa veloce</title>
+<style>
+  body {
+    margin: 0;
+    padding: 24px 16px 48px;
+    background: #ffffff;
+    color: #1d2733;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  article {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 1.9em;
+    line-height: 1.25;
+    margin: 0 0 0.7em;
+  }
+  h2 {
+    font-size: 1.3em;
+    line-height: 1.35;
+    margin: 1.8em 0 0.6em;
+  }
+  p { margin: 0 0 1.1em; }
+  a { color: #007bcf; }
+  figure.foto {
+    margin: 3.5em auto;
+    padding: 1.5em 0;
+    text-align: center;
+  }
+  figure.foto img {
+    max-width: 520px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  figure.foto figcaption {
+    margin-top: 1.1em;
+    font-size: 0.88em;
+    font-style: italic;
+    color: #5a6a78;
+  }
+  .firma { margin-top: 2.2em; font-style: italic; }
+</style>
+</head>
+<body>
+<article>
+
+<h1>Posa storta sempre uguale? La taratura in campo della presa veloce</h1>
+
+<p>Il collo cadeva sempre bene. Era la posa a tradire: tre centimetri a destra, sempre a destra, strato dopo strato, finché il pallet sembrava composto da qualcuno con una gamba più corta. L&#x27;operatore aveva già spostato la fotocellula due volte, il programmatore aveva corretto l&#x27;offset in ricetta, e il difetto tornava identico dopo ogni cambio formato. Quando sono arrivato, la prima cosa che ho chiesto non è stata la velocità degli assi. Ho chiesto un pennarello.</p>
+
+<p>Perché un errore di posa che si ripete uguale è una buona notizia, anche se in reparto non sembra. Vuol dire che la macchina è coerente con se stessa: sbaglia, ma sbaglia in modo prevedibile, e un errore prevedibile si misura, si isola e si corregge. Il guaio vero è l&#x27;altro, quello che cambia faccia a ogni ciclo. Distinguere i due casi è il primo lavoro della taratura in campo, prima di toccare un solo parametro.</p>
+
+<h2>Sistematico o casuale: il pennarello prima del pannello</h2>
+
+<p>Prendo dieci colli, li numero col pennarello e li faccio posare a cadenza ridotta, segnando sul pallet dove finisce ciascuno rispetto allo schema. Se i dieci segni stanno tutti dalla stessa parte, con scarti simili, siamo davanti a un <strong>errore sistematico</strong>: un offset sbagliato, un riferimento preso male, una testa che monta inclinata di quel tanto che basta, un collo che in presa si sposta sempre nello stesso verso perché una ventosa tira più delle altre. La correzione sta in un punto solo, e una volta trovata resta.</p>
+
+<p>Se invece i segni si sparpagliano intorno al bersaglio, uno a destra, uno ruotato, uno corto, il problema è dinamico: la presa non è stabile durante il trasferimento, il collo scivola di pochi millimetri a ogni accelerazione, oppure arriva già storto dalla linea e nessuno lo raddrizza. Qui correggere l&#x27;offset è come tarare la mira su un fucile con la canna lenta. Serve guardare la presa mentre lavora, non la posa a cose fatte. È la distinzione che faccio sempre presente a chi mi chiede di «aggiustare le coordinate»: <a href="https://robotcartesiani.wordpress.com/2026/12/07/la-presa-nel-pick-and-place-ad-alta-velocita/">quando la posa sbaglia sempre dalla stessa parte, la presa va tarata in campo</a>, non in ricetta, perché la ricetta corregge il sintomo e il campo mostra la causa.</p>
+
+<h2>La ventosa vecchia non si rompe: si allunga</h2>
+
+<p>Tra le cause casuali, la più sottovalutata è lo stato delle ventose. Una ventosa nuova ha un labbro morbido che si adatta alla superficie e una memoria elastica che la riporta in forma a ogni rilascio. Dopo mesi di cicli, polvere di cartone e qualche passaggio su superfici ruvide, il labbro si indurisce, si microtaglia, perde la tenuta sui bordi. Il <strong>livello di vuoto</strong> a regime magari resta sufficiente, e il sensore non protesta, ma il collo sotto la testa non è più fermo come prima: vibra, ruota di un grado, si assesta di traverso quando l&#x27;asse frena.</p>
+
+<p>Le <strong>ventose a soffietto</strong> perdonano di più le superfici irregolari, perché compensano le differenze di altezza, però aggiungono una variabile: se i soffietti di una stessa testa invecchiano in modo diverso, uno si comprime prima e l&#x27;altro dopo, e il collo parte già inclinato di quel mezzo grado che in posa diventa un centimetro. La mia regola è brutale e semplice: le ventose di una testa si cambiano tutte insieme, come le gomme di un asse, e si annota la data sul quadro. Cambiarne una sola, quella «rovinata», crea una testa con due età diverse, e gli errori casuali ringraziano.</p>
+
+<figure class="foto">
+    <img src="https://roboticway.github.io/recensioni/Pinza-di-pallettizzazione-fusti-secchi.jpg" alt="Testa di presa sopra la baia pallet in una cella di pallettizzazione secchi: strati già composti in basso, rulliera e recinzione intorno, la posa si legge dall&#x27;allineamento dei secchi">
+    <figcaption>Dall&#x27;alto l&#x27;errore di posa si vede senza strumenti: se lo strato deriva sempre dalla stessa parte, non è sfortuna, è taratura.</figcaption>
+  </figure>
+
+<h2>Tarare a vuoto è tarare un&#x27;altra macchina</h2>
+
+<p>Altra scena vista troppe volte: la taratura fatta in officina, col collo campione, quello bello, tenuto in ufficio per le prove. In linea arriva il collo vero, con il nastro adesivo messo storto, il cartone che ha preso umidità nel magazzino, il peso che varia del dieci per cento tra un lotto e l&#x27;altro. La presa tarata sul campione è tarata su un pezzo che in produzione non esiste.</p>
+
+<p>La taratura in campo io la faccio così, e non è un metodo da manuale, è quello che resta dopo anni di ritorni in cantiere. Prima i cicli lenti, al trenta per cento, col collo peggiore che riesco a trovare nel lotto, non col migliore. Poi salgo a gradini, cinquanta, settanta, cento per cento della cadenza, e a ogni gradino guardo la posa, non il cronometro: se a settanta la posa comincia a sparpagliarsi, la cadenza onesta di quella presa, con quel collo, è settanta, e insistere sul cento significa comprare colli all&#x27;ora pagandoli in strati storti. La <strong>precisione di posizionamento</strong> dichiarata in scheda vale a vuoto e a freddo; quella vera si misura a regime, col prodotto vero, dopo un&#x27;ora di lavoro.</p>
+
+<p>Un inciso, perché mi sta a cuore: la <a href="https://it.wikipedia.org/wiki/Ripetibilit%C3%A0">ripetibilità</a> di un asse è una dote della meccanica, ma la posa è una dote del sistema intero, testa, collo, linea a monte e pallet a valle compresi. Ho visto portali precisissimi posare male per mesi a causa di un pallet fuori squadra che nessuno controllava, perché «il pallet è sempre quello». Non è sempre quello. Mai.</p>
+
+<h2>La cadenza reale si conta sui colli buoni</h2>
+
+<p>E qui arrivo al numero che chiude ogni discussione: la <strong>cadenza reale</strong>. Non i cicli al minuto sul pannello, non il tempo ciclo teorico moltiplicato per sessanta. I colli posati bene in un&#x27;ora vera, contati a fine turno, con i cambi pallet, le microfermate per raddrizzare uno strato, il collo caduto da recuperare. Una cella che cicla a dodici colli al minuto ma ne posa bene dieci, e due volte all&#x27;ora si ferma tre minuti per uno strato da rifare, non fa dodici colli al minuto. Ne fa circa nove, e il magazzino lo sa benissimo anche se l&#x27;offerta diceva altro.</p>
+
+<p>Per questo, quando taro una presa veloce, il mio obiettivo non è il ciclo più corto. È il ciclo più corto che resta stabile per un turno intero, con le ventose a metà vita e il collo del venerdì pomeriggio. A volte significa rinunciare a mezzo secondo di accelerazione per guadagnare una posa pulita, e il conto finale, colli buoni all&#x27;ora, migliora invece di peggiorare. Sembra un paradosso solo finché non lo si misura.</p>
+
+<p>Onestà finale, perché la taratura in campo non è una bacchetta: se il collo arriva dalla linea in posizioni troppo variabili, o la superficie di presa cambia da lotto a lotto oltre un certo limite, nessuna taratura salva la posa. Lì serve intervenire a monte, una guida, un centraggio, una visione, oppure accettare una cadenza più bassa e dirlo prima, non dopo. Il tecnico che promette di tarare via un problema di processo vi sta vendendo le sue ore, non la soluzione.</p>
+
+<p>Il pennarello, comunque, lo tengo sempre in tasca. Dieci colli numerati e un pallet segnato raccontano in cinque minuti quello che un pomeriggio di parametri a tentativi non racconta mai: se la macchina sbaglia sempre uguale, o sbaglia a caso. Dalla risposta dipende tutto il resto, e costa solo un pennarello.</p>
+
+<p class="firma">— Andrea Milan</p>
+
+</article>
+</body>
+</html>
