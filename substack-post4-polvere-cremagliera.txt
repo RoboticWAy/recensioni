@@ -1,0 +1,52 @@
+# La polvere nei denti: come una cremagliera perde precisione senza rompersi
+
+![Dettaglio di asse cartesiano a cremagliera con guida lineare e pattini: i vani dei denti dove la polvere di cartone si impasta con il grasso e il gioco comincia a crescere](https://roboticway.github.io/recensioni/Dettaglio-asse-cartesiano-a-cremagliera.jpg)
+
+*Cremagliera, guida e pattini in un dettaglio. La polvere non si vede da lontano: si vede qui, nei vani dei denti, prima che diventi gioco.*
+Ciao, sono Andrea. Questa uscita nasce da una frase che sento spesso in reparto, di solito detta con sollievo: «La macchina va, fa solo un po' più rumore». Ecco, quel rumore in più è esattamente il punto. Una [cremagliera](https://it.wikipedia.org/wiki/Cremagliera) quasi mai si rompe di colpo. Prima si sporca, poi si consuma, poi comincia a perdere precisione, e quando finalmente qualcuno si ferma a guardarla il danno è già stato pagato in strati storti, colli segnati e fermi brevi che nessuno ha registrato perché duravano due minuti.
+
+La foto in testa è il posto giusto da guardare: guida, pattini, denti della cremagliera. Da lontano sembra tutto pulito. Da vicino, nei vani tra un dente e l'altro, si accumula la storia vera del reparto.
+
+## Il nemico non è il carico, è l'impasto
+
+In un fine linea la polvere di cartone c'è sempre. È leggera, fibrosa, si infila ovunque e ha una proprietà sgradevole: assorbe il grasso. Il lubrificante che dovrebbe proteggere i fianchi dei denti diventa, mese dopo mese, una **pasta abrasiva** che il pignone impasta a ogni passaggio. A quel punto la trasmissione lavora contro se stessa: più grasso vecchio resta nei vani, più polvere ci si attacca, più l'usura accelera.
+
+È per questo che la regola che ripeto sempre è **pulizia prima della lubrificazione**, mai il contrario. Ingrassare sopra lo sporco non è manutenzione, è sigillare l'abrasivo dentro il contatto e farlo lavorare con calma. Prima si rimuove grasso vecchio e contaminante dalle superfici accessibili, poi si applica un film sottile e uniforme sui fianchi dei denti, poi si muove l'asse piano per distribuirlo su tutta la corsa utile. E attenzione all'eccesso: una cremagliera annegata nel grasso raccoglie più polvere di una lubrificata il giusto. Il troppo, qui, è un difetto come il poco.
+
+Lo so, detto così sembra banale. Ma ho visto piani di manutenzione firmati e timbrati dove la voce «ingrassaggio» veniva spuntata ogni mese e la voce «pulizia» non esisteva proprio. Risultato: denti lucidi in superficie e consumati nei fianchi, con la scheda che diceva che era tutto a posto.
+
+## Il gioco si sente prima di vedersi
+
+Quando l'usura avanza, il primo segnale serio è il **gioco tra cremagliera e pignone**: quel piccolo vuoto meccanico che si sente al cambio di direzione. A macchina ferma, spingendo il carrello a mano con l'azionamento spento e in sicurezza, un vuoto che il mese scorso non c'era racconta più di tante misure. In moto lo stesso gioco diventa un ritardo, un colpo secco all'inversione, una posa che slitta di qualche millimetro sempre nello stesso verso.
+
+Qui sta il punto che molti sottovalutano: la **precisione di posizionamento** cala molto prima che la macchina si fermi. Il robot continua a ciclarsi, la cadenza resta quella, i pallet escono. Solo che escono un po' peggio ogni settimana, e siccome il peggioramento è graduale, in reparto ci si abitua: si corregge uno schema, si sposta una fotocellula, si dà la colpa ai colli. A proposito di colli: ne ho parlato in un altro pezzo, perché [quando il collo arriva fuori squadra, il robot ha già perso](https://and-meelan.tumblr.com/post/835285769250799616/la-foto-in-testa-a-questo-post-è-un-portale) metà della sua tolleranza prima ancora di chiudere la pinza. Se a quel collo storto si aggiunge un asse che ha preso gioco, le due imprecisioni si sommano e lo strato comincia a raccontarlo a tutti.
+
+Sulle corse lunghe c'è poi un punto che controllo sempre con le dita, letteralmente: i giunti tra le sezioni di cremagliera. Un gradino appena percettibile al tatto è un gradino che il pignone sente a ogni passaggio, migliaia di volte a turno, sempre nello stesso punto. Se un difetto di posa si ripete in una zona precisa del pallet e mai altrove, prima di toccare i parametri guardate lì.
+
+## Pignone e cremagliera si guardano insieme
+
+Altra abitudine che non mi piace: ispezionare la cremagliera e dimenticare il pignone, o il contrario. Sono un unico sistema di ingranamento, e l'usura di uno accelera quella dell'altro. Quando apro il controllo guardo i fianchi dei denti di entrambi: lucidature irregolari, vaiolatura, bordi scheggiati, polvere metallica intorno alla zona di contatto. La polvere metallica, in particolare, è una confessione: da qualche parte due superfici si stanno mangiando.
+
+Anche il rumore va ascoltato con metodo. Un rumore ritmico che cambia con la velocità dell'asse punta verso il pignone o il suo calettamento; un rumore che compare in un punto fisso della corsa punta verso la cremagliera o un giunto. Non serve l'orecchio assoluto, serve confrontare con il rumore di quando la macchina era in salute. Per questo insisto con gli operatori: voi quel rumore lo sentite ogni turno, siete i primi sensori della linea, e un «oggi fa un verso diverso» detto subito vale più di una diagnosi fatta tre mesi dopo.
+
+Piccola digressione, perché ci tengo: la stessa logica vale per le guide lineari e i pattini che si vedono nella foto. Tergipista consumati, piste asciutte e lucide a specchio, grasso che esce scuro: sono segnali gemelli di quelli della cremagliera, e di solito arrivano insieme, perché la causa è la stessa polvere. Chi pulisce la cremagliera e ignora i pattini ha fatto metà del lavoro.
+
+## Una manutenzione preventiva che sta in un foglio
+
+Non serve un piano da ufficio tecnico: la **manutenzione preventiva** di una coppia cremagliera e pignone è roba da foglio appeso vicino alla macchina. Serve un foglio, tre ritmi e la costanza di scriverci sopra data e tipo di lubrificante usato, perché mescolare grassi diversi senza saperlo è un altro modo elegante di rovinare un contatto.
+
+A ogni turno, o almeno ogni giorno: ascolto e sguardo. Rumori nuovi, vibrazioni, depositi evidenti nei vani dei denti, grasso sul pavimento che non dovrebbe esserci. Cinque minuti, niente attrezzi.
+
+Ogni settimana, o a intervallo adattato a quanto il reparto è polveroso: pulizia delle superfici accessibili, controllo visivo dei denti lungo tutta la corsa utile, passaggio del dito sui giunti tra sezioni, verifica che il lubrificante arrivi davvero a ogni punto previsto se c'è un sistema automatico. Un serbatoio pieno non garantisce che il grasso arrivi in fondo alla linea, e questa è una lezione che ho imparato guardando tubi ostruiti con il livello al massimo.
+
+A fermo programmato: misura del gioco in più punti della corsa, ispezione ravvicinata del pignone, controllo dei fissaggi, lubrificazione completa dopo pulizia, con il prodotto previsto dal costruttore e nella quantità giusta. Gli intervalli onesti dipendono da ambiente, cicli e manuale della macchina: chi vi vende un numero unico valido per tutti i reparti sta vendendo, appunto. In un ambiente con polvere di cartone continua, l'intervallo del manuale va quasi sempre accorciato, e lo stato del grasso vecchio è il giudice migliore: se esce scuro, secco e carico di fibra, siete già in ritardo.
+
+## La domanda da farsi a dicembre
+
+Chiudo con la domanda che faccio io quando entro in un reparto a fine anno, con le fermate natalizie in vista: l'ultima volta che qualcuno ha guardato davvero dentro i vani dei denti, quando è stata? Non l'ultima spunta sulla scheda, l'ultimo sguardo ravvicinato, con la macchina ferma e una torcia in mano.
+
+Se la risposta è «non ricordo», la fermata di dicembre è il momento giusto: pulizia, controllo del gioco, lubrificazione fatta bene, due righe scritte sul foglio. Costa un'ora di una persona che conosce la macchina. L'alternativa, la conosco anch'io: si riparte a gennaio, la linea spinge, il rumore in più diventa il rumore normale, e a marzo la precisione che manca si paga in un altro modo.
+
+E voi, quel verso diverso della vostra macchina, lo avete già sentito? Scrivetemelo: le storie di rumori ignorati e poi capiti sono la parte più istruttiva di questo mestiere.
+
+— Andrea Milan
