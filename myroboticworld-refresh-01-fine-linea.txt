@@ -1,0 +1,71 @@
+# Fine linea automatizzato LinearLEAD: dalla pallettizzazione alla spedizione
+
+![Pinza di pallettizzazione multifunzione con telecamera 3D sopra una pila di pallet vuoti: la testa che compone lo strato e prepara il bancale alla fasciatura](https://roboticway.github.io/recensioni/Gripper-di-pallettizzazione-multifunzione.jpg)
+
+*La testa di presa multifunzione con telecamera 3D sopra i pallet vuoti: è lei che compone lo strato e decide se il bancale arriverà in squadra alla fasciatura.*
+
+La produzione si misura a monte, ma è a valle che si scopre se un impianto tiene il ritmo o se lo finge. Ho visto linee velocissime inchiodate da un fine linea che non riusciva a smaltire le scatole: la confezionatrice andava, il nastro andava, e poi tutto si accodava davanti a due operatori che componevano pallet a mano, con la schiena che a fine turno presentava il conto. Se ti è mai capitato di guardare quel collo di bottiglia un venerdì sera, con il camion già in cortile, sai di cosa parlo.
+
+Un fine linea automatizzato non è una macchina sola. È una catena di passaggi di consegna: i colli arrivano dal packaging secondario, vengono orientati e raggruppati, il robot compone il pallet strato dopo strato, il bancale completo esce dalla cella, passa alla fasciatura e finisce nel buffer di spedizione o a magazzino. Quando uno di questi passaggi aspetta gli altri, la cadenza reale della linea diventa quella del passaggio più lento. Il resto è brochure.
+
+## Dove comincia davvero il fine linea
+
+Comincia prima del robot, quasi sempre. Le scatole escono dalla linea già chiuse ed etichettate, ma raramente arrivano come il robot le vorrebbe: distanze irregolari, qualche collo girato male, ogni tanto un formato diverso perché la produzione ha cambiato ricetta a metà turno. Il primo lavoro dell'automazione è rimettere ordine in quel flusso con nastri, rulliere e sistemi di orientamento, in modo che la testa di presa trovi i colli dove si aspetta di trovarli.
+
+Sembra un dettaglio e invece è metà del progetto. Un robot che deve inseguire scatole messe a caso lavora male anche se è il migliore del catalogo, e la colpa finisce addosso a lui. Per questo, quando dimensioniamo [il pallettizzatore che chiude il fine linea, dalla prima scatola al pallet fasciato](https://assilineari.it/prodotti/pallettizzatore/), la prima cosa che guardiamo non è la velocità di targa: è come arrivano i colli, uno a uno, nell'ora peggiore della giornata.
+
+## Comporre il pallet: strato, schema, interfalde
+
+Il cuore del sistema è la composizione. Il robot preleva uno o più colli per ciclo e li dispone sul pallet secondo lo **schema di pallettizzazione** programmato: orientamenti incrociati tra uno strato e l'altro, incastri che tengono il carico in squadra, margini rispettati perché il bancale deve viaggiare, non solo stare fermo in cella. Tra uno strato e l'altro, quando il prodotto lo richiede, la stessa testa posa l'interfalda di cartone che separa e stabilizza.
+
+Qui la scelta dell'architettura conta più del marchio sul braccio. Il portale cartesiano copre aree larghe e serve più baie in sequenza, ed è a casa sua quando i colli arrivano in fila e i formati sono stabili. L'antropomorfo ruota, si infila in spazi stretti e gestisce meglio i flussi dedicati o i colli scomodi. Il pallettizzatore a strati spinge la cadenza quando il prodotto è uniforme e il pattern non cambia mai. Non esiste la risposta unica: esiste la risposta giusta per quel collo, quel layout e quel numero di formati, e chi te la dà senza aver visto la linea sta vendendo, non progettando.
+
+La testa di presa, poi, fa più mestieri di quanti se ne dichiarino in preventivo. Prende i colli, posa le interfalde e, nelle configurazioni ben fatte, preleva anche il pallet vuoto e lo mette in baia. Quando la testa è multifunzione, la cella smette di dipendere da un operatore che rifornisce bancali e fogli di cartone a mano. È uno di quei dettagli che in fiera non si notano e in produzione valgono ore.
+
+## Il pallet vuoto è un pezzo della macchina
+
+A proposito di pallet vuoti: il **magazzino pallet** è la riga che nei preventivi viene trattata come un accessorio e in reparto si comporta come un protagonista. Eroga i bancali uno alla volta, li deposita in baia e tiene la cella autonoma per ore, a patto che i pallet in pila siano in tolleranza. Tavole rotte, bancali storti, misure fuori standard: il destacker li scopre tutti, di solito al terzo pallet, di solito quando nessuno sta guardando.
+
+La regola che ripeto sempre è noiosa e vera: il magazzino va provato con i pallet veri del cliente, inclusi quelli rovinati che girano in magazzino da mesi. Con i campioni nuovi funziona tutto. È con i bancali veri che si capisce se l'autonomia promessa regge un turno intero o solo la prima ora.
+
+## Uscire dalla cella senza fermare il ciclo
+
+Finito l'ultimo strato, il pallet completo deve uscire e quello vuoto deve entrare. Se in quel momento la macchina si ferma ad aspettare il transpallet, hai comprato un robot veloce e una linea lenta. Le rulliere a rulli evacuano il bancale verso la fasciatura, le sezioni girevoli lo instradano quando il percorso cambia direzione, e nelle configurazioni multi-baia il portale compone già nella baia accanto mentre la prima si svuota.
+
+Facciamo i conti con uno scenario dichiarato, non con un dato di un cliente: se un pallet si compone in quattro minuti e il cambio bancale a mano ne ruba uno, stai perdendo un quinto della capacità della cella senza che nessuna macchina sia lenta. Moltiplica per i turni, per i giorni, per l'anno. Ecco perché a mio avviso il cambio pallet automatico ripaga prima dell'aumento di cadenza della testa: i minuti persi tra un bancale e l'altro sono i più cari, perché li paghi su ogni pallet, anche su quelli facili.
+
+## Fasciatura: l'ultimo controllo prima del camion
+
+Prima di partire, il carico va legato. La stazione di fasciatura avvolge il pallet con il [film estensibile](https://it.wikipedia.org/wiki/Film_estensibile), che stirato a freddo serra gli strati tra loro e tiene il carico in squadra durante il trasporto. Giri in più alla base e in cima, tensione regolata sul prodotto: troppo poca e il carico si muove in curva, troppa e schiacci i cartoni degli strati bassi, che sono quelli che portano il peso di tutti gli altri.
+
+È anche l'ultimo punto in cui un occhio, umano o elettronico, può accorgersi che qualcosa non va: uno strato fuori squadra, un'etichetta illeggibile, un collo danneggiato. Dopo la fasciatura il pallet diventa un'unità chiusa e i problemi si scoprono dal cliente, che è il posto più costoso dove scoprirli. Dal buffer di spedizione in poi la parola passa a carrelli, AGV o navette, ma la qualità del carico che viaggia è già stata decisa a monte, strato dopo strato.
+
+## Cambio formato: dove si vede se l'impianto è flessibile
+
+L'altro momento della verità è il **cambio formato**. In un impianto pensato bene è una ricetta da richiamare dal pannello: nuovo schema, nuove quote, la testa si adatta e la linea riparte. In un impianto pensato male è una mezza giornata di regolazioni meccaniche, guide da spostare e prove da rifare, con la produzione che aspetta.
+
+La differenza non sta nel software in sé, sta in quanto il progetto ha previsto i formati futuri invece di fotografare solo quello di oggi. Se i tuoi formati cambiano ogni settimana, la flessibilità vale più della cadenza massima. Se il prodotto è uno solo da dieci anni, vale il contrario, e pagare per una flessibilità che non userai è solo un modo elegante di buttare budget. Dipende dal layout, dipende dai formati, dipende da quante volte all'anno la linea cambia pelle: la domanda giusta non è «quanto è veloce», è «quanto resta veloce quando cambia qualcosa».
+
+## Cosa guardare prima di automatizzare
+
+Se stai valutando di automatizzare il fine linea, io partirei da tre misure, tutte da prendere in reparto e non in riunione. La prima è la cadenza reale in **colli all'ora** nell'ora peggiore, non la media del turno buono. La seconda è il tempo di cambio pallet oggi, cronometrato, transpallet compreso. La terza è lo stato dei bancali che girano davvero in stabilimento. Con quei tre numeri sul tavolo, la scelta tra portale, antropomorfo e strati smette di essere una questione di gusti e diventa aritmetica.
+
+E un'ultima cosa, la più banale: passa un'ora a guardare i colli arrivare prima di guardare il robot lavorare. Se arrivano in fila, ordinati, quasi ogni architettura farà bella figura. Se arrivano come capita, il progetto vero è a monte della cella, e nessun robot, per quanto bravo, potrà comporre ordine partendo dal disordine.
+
+## Domande frequenti
+
+### Quanto dura un ciclo di pallettizzazione completo?
+
+Dipende da colli per strato, numero di strati, interfalde e cambio pallet: il tempo che conta non è quello del singolo prelievo, è quello tra un pallet finito e il successivo, evacuazione compresa. È quel numero, misurato in reparto, che decide se la cella tiene la cadenza della linea a monte.
+
+### Portale cartesiano o robot antropomorfo per il fine linea?
+
+Il portale copre aree larghe e più baie con colli che arrivano in fila e formati stabili; l'antropomorfo vince in spazi stretti, con rotazioni importanti e flussi dedicati. La scelta si fa sul collo, sul layout e sul numero di formati, non sul catalogo.
+
+### Il sistema gestisce anche pallet vuoti e interfalde?
+
+Nelle configurazioni complete sì: magazzino pallet che eroga i bancali uno alla volta, magazzino interfalde e testa multifunzione che posa il foglio tra gli strati. È la parte che rende la cella autonoma per ore invece che dipendente da un operatore di rifornimento.
+
+### Cosa succede al cambio formato?
+
+Se l'impianto è progettato per la flessibilità, si richiama la ricetta dal pannello e cambiano schema e quote senza interventi meccanici. Se non lo è, il cambio formato diventa fermo linea: va chiarito in fase di progetto, con l'elenco dei formati reali e di quelli prevedibili.
