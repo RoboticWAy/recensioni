@@ -1,0 +1,43 @@
+Ci sono fine linea dove il problema non è la velocità. È il muro. La rulliera arriva da una parte, il pallet deve uscire dall'altra, in mezzo restano pochi metri e magari una colonna del capannone piazzata esattamente dove servirebbe la seconda baia. In un impianto così ho visto preventivi bellissimi morire sulla planimetria, non sulla scheda tecnica: il portale non entrava, l'antropomorfo entrava ma chiedeva una cella che si mangiava il corridoio dei carrelli.
+
+È in quel tipo di spazio che la colonna ha senso. Non perché sia «la soluzione moderna», frase che in officina non vuol dire niente, ma perché concentra la macchina intorno a un montante solo e lascia il resto del pavimento ai flussi: pallet vuoti che entrano, pallet pieni che escono, l'operatore che deve pur passare da qualche parte senza fare il giro dell'isola ogni volta.
+
+Detto questo, compatta non significa automaticamente giusta: [quando lo spazio in pianta comanda, la colonna si gioca tutto sul raggio utile](https://assilineari.it/prodotti/pallettizzatore/). Se il punto di presa e il centro del pallet stanno dentro quel raggio con margine, la macchina lavora pulita; se per arrivarci il braccio deve lavorare sempre a sbalzo massimo, hai comprato un ingombro piccolo e un problema di flessione. La differenza tra le due cose si vede in pianta, prima ancora che in produzione.
+
+## Che cos'è, senza giri di parole
+
+Un pallettizzatore a colonna è un montante verticale che porta il movimento in altezza e un braccio che ruota intorno a quel montante per spostare il collo dalla presa al pallet. Nella versione Scarabeo l'asse verticale è lineare — la colonna stessa — e i giunti rotanti si occupano del movimento nel piano e dell'orientamento della testa: è un'[architettura SCARA](https://en.wikipedia.org/wiki/SCARA) adattata al fine linea, non lo SCARA da assemblaggio elettronico che sposta componenti da pochi grammi. Qui i colli pesano, i cicli si ripetono per un turno intero e il prodotto va ruotato in aria per comporre lo strato, non solo appoggiato dove capita.
+
+Il dettaglio che distingue lo Scarabeo dai portali della stessa casa è l'assenza dell'asse Z telescopico: la testa scende e sale lungo la colonna, con un ingombro verticale fisso e prevedibile. In un reparto con travi basse o tubazioni che corrono sopra la linea, questa prevedibilità vale parecchio. Di contro, l'altezza di pallettizzazione deve rientrare nella corsa della colonna: se il pallet pieno cresce oltre, non c'è telescopio che ti salvi, e la scelta va ripensata prima di firmare, non dopo.
+
+![Testa di pallettizzazione con gripper a vuoto sopra un pallet in legno: anche su una colonna compatta è la presa a decidere se lo strato resta stabile](https://roboticway.github.io/recensioni/Pinza-di-pallettizzazione-robot.jpg)
+
+*Testa di pallettizzazione con gripper a vuoto sopra un pallet in legno: anche su una colonna compatta è la presa a decidere se lo strato resta stabile*
+
+## Dove vince davvero
+
+Vince dove l'**impronta a terra** è il vincolo che comanda e l'applicazione è sostanzialmente monostazione: **una o due baie**, una linea di alimentazione, un prodotto che arriva sempre nello stesso punto e con lo stesso orientamento. Scatole e cartoni da confezionamento, secchi e fusti, flaconi in casse, confezioni rigide da edilizia: sono i casi in cui la colonna fa il suo lavoro senza chiedere in cambio mezzo reparto.
+
+Vince anche sul fronte dell'integrazione, che è dove i progetti si incagliano davvero. Una macchina intorno a un montante si avvicina con i nastri da più lati, si recinta con un perimetro più semplice e si manutiene senza dover smontare una traversa a quattro metri d'altezza. Chi ha fatto assistenza su un portale con la scala e il turno che preme sa di cosa parlo. E c'è un vantaggio meno raccontato: il layout resta leggibile. L'operatore vede la baia, vede la presa, capisce dove la macchina sta andando. Sembra poco. In produzione non lo è.
+
+## Dove smette di convenire
+
+Qui sta la parte che nelle brochure si legge in piccolo. Il braccio di una colonna lavora a sbalzo, e uno sbalzo sotto carico flette: più il collo è pesante e più è lontano dal montante, più quella flessione si traduce in posa imprecisa e vibrazioni a fine corsa. Non è un difetto dello Scarabeo, è fisica, e vale per qualsiasi colonna. Per questo il numero da guardare non è il peso del prodotto da solo, ma il **payload utile, pinza compresa**: un collo da 18 kg con una testa da 7 kg è un carico da 25 kg che ruota a sbalzo, e va dimensionato come tale, con il baricentro dove sta davvero e non dove farebbe comodo.
+
+Smette di convenire anche quando le baie diventano tre o quattro, quando due linee devono alimentare la stessa isola, o quando la corsa orizzontale richiesta è quella da portale. Lì la traversa tra due montanti torna a essere la struttura giusta, rigida e senza sbalzi, e insistere con la colonna per risparmiare spazio significa pagare il risparmio in ciclo e in precisione. A mio avviso l'errore più frequente non è scegliere la colonna: è sceglierla per un'applicazione che tra due anni sarà cresciuta oltre il suo raggio. Le linee crescono quasi sempre. Le colonne, no.
+
+## Il ciclo vero non è quello da catalogo
+
+Ti è mai capitato di confrontare due macchine sui colli/ora dichiarati e scoprire in collaudo che i numeri non erano confrontabili? Succede perché il ciclo da catalogo misura presa e posa nelle condizioni migliori, mentre il ciclo vero comprende l'attesa del collo in posizione, la rotazione per lo **schema di carico**, l'inserimento dell'interfalda quando serve e il cambio pallet, che in una cella a una baia è tempo macchina ferma a tutti gli effetti.
+
+Su una colonna monobaia questo punto pesa più che altrove. Se il pallet pieno esce con il transpallet e quello vuoto entra a mano, la cadenza sostenuta del turno la decide quel cambio, non la velocità del braccio. Prima di discutere di secondi al ciclo, quindi, conviene decidere come entrano i vuoti e come escono i pieni: rulliera motorizzata, magazzino pallet, passaggio diretto all'avvolgitore. La macchina è metà del sistema. L'altra metà è tutto quello che le sta intorno, e di solito è lì che si perde il ritmo.
+
+Un inciso, perché mi sta a cuore: la posizione di presa fissa è una benedizione e una condanna insieme. Benedizione perché il robot scende sempre nello stesso punto e la programmazione resta semplice. Condanna perché quel punto deve ricevere il collo sempre uguale, orientato e fermo; se il nastro consegna i cartoni storti un giro su tre, la colonna non ha la flessibilità per andarseli a cercare. La precisione va messa a monte, nel fine nastro, con guide e fermi fatti bene. Costa meno di qualsiasi sistema di visione aggiunto dopo per rimediare.
+
+## Le cinque domande prima di decidere
+
+Se devi scegliere tra colonna, portale e antropomorfo, le domande che faccio io sono sempre le stesse, e nessuna riguarda il listino. Quante baie servono oggi e quante tra tre anni? Qual è il collo più pesante, pinza compresa, e a che distanza dal montante va posato? Quanto è alto il pallet pieno, interfalde incluse? Il prodotto arriva in posizione ripetibile o va cercato? E chi cambia il pallet, con che mezzo, in quanto tempo?
+
+Se le risposte dicono una o due baie, carico medio, altezza dentro la corsa, presa fissa e cambio pallet organizzato, la colonna è probabilmente la macchina giusta e lo Scarabeo è nato esattamente per quel perimetro. Se anche una sola risposta esce dal perimetro — la terza baia già in programma, il collo pesante posato lontano, il pallet che cresce — meglio dirlo subito e guardare al portale. Non esiste l'architettura migliore in assoluto; esiste quella che il tuo layout, i tuoi colli e la tua cadenza riescono a sostenere per anni senza litigarci ogni turno.
+
+Poi, certo, resta il lavoro sporco: recinzioni e varchi con interlock progettati insieme alla macchina e non aggiunti dopo, sensori di homing e fine corsa, catene portacavi, il file 3D per verificare le interferenze in layout prima che il ferro arrivi in reparto. Sono le cose che non si vedono in fiera e che decidono se l'avviamento dura due giorni o due settimane. La colonna riduce lo spazio che la macchina occupa. Non riduce il pensiero che serve per metterla in linea, e diffido di chiunque sostenga il contrario.
