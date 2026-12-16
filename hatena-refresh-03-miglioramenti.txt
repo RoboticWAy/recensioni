@@ -1,0 +1,57 @@
+Quando questo appunto è nato, qualche anno fa, era poco più di un elenco: la [robotica](https://it.wikipedia.org/wiki/Robotica) stava migliorando, le macchine diventavano più precise, più veloci, più intelligenti. Vero, ma detto così non serve a nessuno. Chi lavora in un fine linea non compra «miglioramenti» in astratto: compra una macchina che deve prendere colli veri, posarli su pallet veri e farlo per tutto il turno senza diventare il collo di bottiglia del reparto. Allora vale la pena riscriverlo da capo, con una domanda diversa: tra tutte le novità di cui si parla, quali hanno cambiato davvero il lavoro quotidiano, e quali restano parole da brochure?
+
+La distinzione conta perché le mode arrivano anche in officina. Ogni stagione ha la sua parola d'ordine, e chi deve investire rischia di inseguire quella invece di guardare la propria linea: i formati che girano, il ritmo che serve, lo spazio che c'è, le persone che la macchina dovrà servire e non il contrario. Per questo, prima ancora di parlare di tecnologie, il criterio resta quello di sempre: [scegliere il pallettizzatore dai criteri di linea, non dalle mode del momento](https://assilineari.it/guida-pallettizzatore/). Detto questo, i miglioramenti veri ci sono, e alcuni li vedo ogni settimana. Li racconto nell'ordine in cui li incontro in reparto, non in quello delle fiere.
+
+## La visione: la macchina ha smesso di pretendere colli perfetti
+
+Il cambiamento che sento di più, girando per i reparti, è la **visione artificiale**. Per anni il robot ha lavorato al buio, nel senso letterale: gli dicevi dove il collo doveva essere e lui andava lì, fiducioso. Se il collo arrivava storto sul nastro, se il pallet era fuori squadra di qualche centimetro, se un'etichetta sporgeva dove non doveva, la presa sbagliava e la colpa sembrava del robot. In realtà era nostra: avevamo costruito una macchina cieca e poi ci stupivamo che non vedesse.
+
+Oggi una telecamera ben piazzata legge la posizione reale del collo, corregge la presa, riconosce un pallet mal posizionato prima di cominciare a impilarci sopra, a volte distingue il formato senza che l'operatore tocchi niente. Non è magia e ha i suoi limiti, che in reparto si vedono subito: luce che cambia durante il giorno, polvere sulle ottiche, cartoni lucidi che riflettono. La visione va progettata come si progetta un asse, con la sua illuminazione e la sua manutenzione, altrimenti diventa un'altra cosa che si guasta. Ma quando è fatta bene, toglie di mezzo la pretesa più costosa di tutte: che il mondo a monte della macchina sia perfetto.
+
+## Sentire la presa: controllo forza e teste che si accorgono
+
+Il secondo miglioramento si sente, appunto, con le mani. Il controllo forza applicato alla presa e alle **pinze intelligenti** ha cambiato il modo in cui una testa tratta i colli delicati. Una pinza che misura quanto sta stringendo, che si accorge di una resistenza anomala in posa, che capisce se il collo è rimasto agganciato invece di depositarsi sullo strato, è una pinza che fa meno danni e si ferma prima di farne di grossi. Penso ai sacchi che si strappavano sotto una stretta troppo convinta, ai cartoni leggeri schiacciati in posa perché la macchina scendeva convinta che sotto ci fosse il vuoto e invece c'era già lo strato.
+
+Anche qui, niente miracoli. Un sensore non trasforma una testa sbagliata in una giusta: se il collo va sostenuto dal basso, stringerlo con più delicatezza resta stringerlo. E ogni sensore in più è un segnale da gestire, una soglia da tarare, un falso allarme da evitare alle tre di notte. Il miglioramento vero non è «la pinza è intelligente», è che la macchina può accorgersi di un problema mentre è ancora piccolo: un collo di traverso, una posa che non appoggia, una presa che scivola. Chi ha passato notti a svuotare un pallet costruito male sa quanto vale accorgersene al primo strato invece che all'ultimo.
+
+## Sicurezza collaborativa: meno recinzioni, più responsabilità
+
+Sulla **sicurezza collaborativa** si è detto di tutto, spesso a sproposito. L'idea di fondo è seria: sensori, limitazione della forza e della velocità, arresti monitorati permettono in certi casi di lavorare senza la gabbia completa intorno alla macchina, o con protezioni più leggere e accessi più semplici. In un fine linea questo cambia la vita dell'operatore, che deve entrare per cambiare un pallet, togliere un collo caduto, liberare un inceppamento sul nastro a monte. Ogni accesso che richiede di aprire cancelli, fermare tutto e ripartire da zero è tempo perso e, alla lunga, una tentazione a trovare scorciatoie. Ed è lì che nascono gli incidenti veri.
+
+Però collaborativo non è un'etichetta che si appiccica al robot: è una proprietà dell'applicazione intera. Conta la massa che si muove, la velocità, la forma della testa di presa, cosa succede se un collo cade. Un portale che sposta carichi pesanti sopra le teste delle persone non diventa collaborativo perché lo dice il catalogo. La valutazione del rischio resta il punto di partenza, e chi la salta in nome della novità sta comprando un problema. Detto questo, dove l'applicazione lo consente, poter lavorare vicino alla macchina senza combattere con le protezioni è uno dei miglioramenti più concreti degli ultimi anni. Lo si misura in gesti quotidiani, non in slogan.
+
+![Robot antropomorfo con pinza di pallettizzazione su settimo asse lineare: sollevamento di un pallet EPAL in magazzino](https://roboticway.github.io/recensioni/Settimo-asse-per-robot.jpg)
+
+*Un robot su settimo asse lineare solleva un pallet EPAL: la corsa in più allunga il raggio di lavoro senza spostare la base.*
+
+## La macchina che parla con la linea: integrazione PLC/MES
+
+C'è poi un miglioramento che non si fotografa, e infatti nelle brochure sta sempre in fondo: l'integrazione PLC/MES. Una cella di pallettizzazione che scambia ricette con la linea, che sa quale formato sta arrivando prima che arrivi, che dichiara i propri fermi con la causa e non con un generico allarme, che dialoga con l'avvolgitore a valle e con il magazzino che riceve il pallet finito, è una macchina che smette di essere un'isola. Sembra banale, ma quante isole ci sono ancora in giro: macchine bravissime a impilare e mute su tutto il resto, con l'operatore che fa da interprete tra un quadro elettrico e l'altro.
+
+Il rovescio è noto a chiunque abbia messo le mani su un avviamento: le interfacce si pagano in tempo, in prove, in malintesi tra fornitori che si rimpallano la colpa. Per questo l'integrazione va chiesta e definita prima, quando si compra la macchina, non scoperta dopo, quando il cavo è già tirato. Ma quando funziona, il guadagno non è solo informatico: è che i fermi diventano leggibili, le cause si contano, e le decisioni su dove intervenire smettono di essere impressioni da fine turno. L'efficienza complessiva della linea, quella che tutti citano e pochi misurano bene, comincia da lì.
+
+## Manutenzione predittiva: accorgersi prima, senza credere agli oracoli
+
+Della **manutenzione predittiva** si parla come se bastasse attaccare sensori e aspettare le profezie. La realtà di reparto è più sobria e più utile: vibrazioni che crescono su un asse, temperature che salgono, correnti che cambiano profilo, cicli contati con criterio. Sono segnali che, letti nel tempo, dicono che una cinghia sta cedendo, che una guida chiede attenzione, che un riduttore non sta più come prima. Il vantaggio non è prevedere il futuro, è spostare l'intervento dal sabato notte dell'emergenza al giorno pianificato, con il ricambio già in magazzino e la linea ferma quando si è deciso di fermarla.
+
+Il limite è altrettanto chiaro: dati senza soglie sensate producono solo rumore, e un sistema che segnala tutto finisce ignorato come un allarme che suona sempre. Serve qualcuno che quei segnali li guardi, li confronti con la storia della macchina e decida. La tecnologia raccoglie; la manutenzione la fanno ancora le persone. Chi vende il contrario vende un cruscotto, non un servizio.
+
+## Flessibilità nel cambio formato: il miglioramento che si misura in minuti
+
+Se devo indicare il miglioramento che i clienti mi chiedono più spesso, senza nominarlo così, è la flessibilità cambio formato. Ricette di strato richiamate da pannello invece che riprogrammate, teste che si adattano a larghezze diverse, guide che si registrano da sole, assi aggiuntivi che allungano la corsa e permettono alla stessa macchina di servire più posizioni di pallet: tutto questo riduce il tempo tra l'ultimo pallet di un formato e il primo buono del formato successivo. Ed è quel tempo, in molte linee, il vero costo nascosto: non il ciclo della macchina, ma le mezz'ore in cui la macchina aspetta che qualcuno la riconfiguri.
+
+Anche qui la prova è pratica. La flessibilità vera si vede quando il cambio lo fa l'operatore di turno, da solo, senza chiamare il manutentore e senza foglietti di appunti attaccati al quadro. Se per cambiare formato serve lo specialista, la flessibilità è rimasta sulla carta, per quanto la macchina sia moderna. Lo dico perché mi è capitato di vedere celle nuovissime lavorare come quelle vecchie, un formato per settimane, perché nessuno si fidava a toccare le ricette. La tecnologia c'era tutta; mancava il resto.
+
+## Cosa non è cambiato, e non cambierà
+
+Fin qui i miglioramenti. Ora la parte che nelle brochure non c'è: la fisica non ha fatto progressi. Un pallet scadente, con le tavole rotte o fuori misura, resta un pallet scadente anche sotto la macchina più intelligente. Un collo deformato, gonfio o bagnato si comporta male in presa oggi come ieri. Lo spazio intorno alla cella, i percorsi dei carrelli, il modo in cui i colli arrivano dal confezionamento: sono cose che nessun sensore corregge a valle. E la manutenzione di base, pulizia, lubrificazione, controlli periodici, resta quella che decide se la macchina invecchia bene o male.
+
+Lo scrivo perché il rischio, davanti a tanti miglioramenti veri, è attribuire alla macchina problemi che stanno altrove, o comprare tecnologia per compensare un layout sbagliato. La robotica è migliorata moltissimo nel vedere, nel sentire, nel comunicare e nel farsi mantenere. Ma continua a lavorare nel mondo com'è, non in quello dei rendering.
+
+## Le domande da farsi prima di inseguire la novità
+
+Se dovessi riassumere questi appunti in poche domande da portare in trattativa, sarebbero queste. La macchina vede i colli come arrivano davvero, o come dovrebbero arrivare? La presa si accorge degli errori mentre sono piccoli? L'operatore può intervenire in sicurezza senza combattere con le protezioni? La cella parla con il resto della linea, o sarà un'isola da interpretare a mano? I segnali di manutenzione li guarderà qualcuno, con soglie sensate? E il cambio formato lo farà chi è di turno, in pochi minuti, o servirà lo specialista?
+
+Se le risposte sono buone, i miglioramenti della robotica smettono di essere un elenco da articolo e diventano quello che dovrebbero essere: turni più tranquilli, pallet costruiti meglio, meno fermi inspiegabili. Il resto è moda, e la moda in reparto dura poco.
+
+— Andrea Milan
