@@ -1,0 +1,79 @@
+# Il peso dell'end effector nel calcolo della portata utile
+
+Il preventivo diceva portata cinquanta chili. Il collo più pesante ne pesava trentotto. Sulla carta avanzavano dodici chili, un margine che a guardarlo sembrava persino generoso. Poi abbiamo pesato la testa completa, con telaio, griffe, gruppo valvole, tubi e il cambio rapido che in specifica compariva come accessorio leggero, quasi un dettaglio. Diciassette chili. La macchina che doveva portare trentotto chili di prodotto ne poteva portare, in realtà, trentatré. E questo prima ancora di parlare di accelerazioni.
+
+Non è una storia rara. È la storia normale di chi dimensiona guardando il collo e dimenticando tutto quello che sta tra la flangia e il collo. L'end effector non è un accessorio del calcolo della portata utile. È la prima voce del calcolo, e spesso è quella che decide la taglia della macchina.
+
+**La testa si pesa per prima:**
+- La portata dichiarata comprende end effector, accessori e prodotto: non è il peso del collo.
+- Valvole, tubi, cavi, sensori e cambio rapido viaggiano con la testa e contano tutti.
+- Il baricentro fuori asse riduce la portata reale più dei chili sulla bilancia.
+- Senza margine dinamico, la macchina giusta sulla carta diventa lenta o imprecisa in linea.
+
+## La portata nominale non è il peso del collo
+
+Partiamo dall'equivoco di fondo, perché è lì che nasce quasi ogni sottodimensionamento che ho visto. Quando una scheda dichiara una **portata nominale alla flangia**, sta dicendo quanto peso totale può stare appeso a quella flangia nelle condizioni dichiarate. Totale vuol dire totale: testa, accessori, prodotto. Se la testa pesa diciassette chili, quei diciassette sono già spesi prima che il primo collo arrivi sul nastro.
+
+La formula è banale, ed è proprio per questo che viene saltata: portata utile per il prodotto uguale portata nominale meno peso dell'end effector completo, meno accessori che si muovono con lui, meno margine. Banale non vuol dire scontata. In specifica leggo spesso il peso del collo, la cadenza e le corse, e della testa trovo una riga generica, tipo pinza pneumatica per cartoni, senza un chilo scritto da nessuna parte. Poi la pinza arriva, si monta, e il conto si presenta da solo, sotto forma di accelerazioni ridotte per non far vibrare la struttura o di allarmi che nessuno aveva previsto.
+
+È anche per questo che, quando parlo di [dimensionare il robot cartesiano sottraendo prima il peso della testa](https://assilineari.it/robot-cartesiano/), non sto facendo teoria: sto descrivendo l'ordine giusto delle operazioni. Prima si sa che cosa la macchina deve portare addosso per sempre, poi si guarda quanto resta per il prodotto, e solo alla fine si sceglie la taglia. Invertire l'ordine significa scegliere la taglia sul collo e scoprire la testa dopo, quando cambiarla costa.
+
+## Che cosa pesa davvero, voce per voce
+
+La testa completa pesa quasi sempre più della pinza da catalogo. La pinza da catalogo è il corpo principale, a volte senza dita, senza telaio di adattamento, senza niente intorno. In linea la testa è un assieme, e ogni pezzo dell'assieme sta sulla flangia.
+
+Il telaio e la piastra di interfaccia sono la prima sorpresa: per tenere due griffe in squadra su un collo largo serve struttura, e la struttura pesa. Le griffe stesse, se devono essere lunghe per arrivare sotto il collo o dentro una cassa, aggiungono chili che in disegno sembrano sottili. Poi il cambio rapido, comodissimo e giustissimo quando i formati cambiano spesso, ma è un blocco metallico tra flangia e testa, e nelle classi di portata più piccole può valere da solo una frazione seria del margine. Il gruppo valvole e il collettore dell'aria viaggiano con la testa quando si vuole risposta rapida, e fanno bene a viaggiare, ma pesano. Tubi e cavi, infine, sono la voce che nessuno scrive: il fascio che si muove con l'asse verticale tira, flette, e una parte del suo peso grava sulla testa in modo variabile lungo la corsa. Variabile è la parola chiave: un peso che cambia con la posizione è peggio di un peso fisso, perché il controllo lo sente come un disturbo.
+
+C'è poi quello che la testa prende insieme al collo e che non è collo: l'interfalda di cartone o plastica, il foglio separatore, a volte il pallet leggero che la testa solleva per riposizionarlo. Sono chili veri, sollevati a ogni ciclo, e nel calcolo devono starci come il prodotto.
+
+La tabella che faccio compilare io, prima di parlare di taglie, è questa.
+
+| Voce | Perché conta | Errore tipico |
+|---|---|---|
+| Corpo pinza o testa a vuoto | È la massa principale sulla flangia | Prendere il peso da catalogo senza dita e telaio |
+| Piastra e telaio di adattamento | Tiene la testa in squadra sul collo largo | Dimenticarla perché non è nel catalogo pinze |
+| Cambio rapido | Comodo sui formati, ma è un blocco metallico | Trattarlo come accessorio a peso zero |
+| Valvole, collettore, generatore di vuoto | Viaggiano con la testa per risposta rapida | Lasciarli fuori perché sono pneumatica, non meccanica |
+| Tubi e cavi in movimento | Peso variabile lungo la corsa | Ignorarli, tanto sono flessibili |
+| Interfalda o separatore sollevati | Chili veri a ogni ciclo | Contare solo il collo |
+| Colli per presa | Due colli raddoppiano il prodotto, non la testa | Dimensionare sul collo singolo e poi prenderne due |
+
+L'ultima riga merita un discorso a parte. I **colli per presa** cambiano il calcolo in modo asimmetrico: prendere due colli alla volta raddoppia il peso del prodotto ma non quello della testa, quindi sembra un affare, ed economicamente spesso lo è. Però sposta il baricentro, allarga la testa, allunga le griffe, e la testa più larga pesa di più e flette di più. Il conto va rifatto intero, non corretto a occhio.
+
+## Il baricentro conta più della bilancia
+
+Fin qui abbiamo parlato di chili, e i chili sono la parte facile. La parte che frega è dove quei chili stanno. Un collo il cui **baricentro fuori asse** rispetto alla flangia, anche di pochi centimetri, genera un [momento](https://it.wikipedia.org/wiki/Momento_meccanico) che l'asse verticale e la rotazione in testa devono reggere a ogni accelerazione e a ogni frenata. Sul cartesiano non c'è il polso del braccio antropomorfo, d'accordo, ma ci sono la traversa che flette, il carrello che si carica in modo asimmetrico, la rotazione che deve fermare una massa sbilanciata esattamente sopra lo slot dello schema. La fisica non cambia perché la cinematica è più semplice.
+
+In pratica succede questo: la macchina solleva il peso senza problemi, in statica tutto torna, e poi in ciclo la posa arriva con qualche millimetro di deriva o con un'oscillazione che va aspettata prima di rilasciare. Aspettare l'oscillazione costa tempo ciclo, e il tempo ciclo è cadenza, e la cadenza è il motivo per cui la macchina è stata comprata. Ho visto linee perdere più produzione per teste sbilanciate che per teste semplicemente pesanti.
+
+Per questo il calcolo serio non si ferma alla somma dei chili: guarda la distanza del baricentro dalla flangia, la larghezza della testa, quanto il collo sporge dalle griffe. E guarda il caso peggiore, non quello medio: il collo più pesante preso nel punto più lontano dell'area di lavoro, con la testa nella configurazione più larga. Se il conto torna lì, torna ovunque. Se torna solo in media, in produzione tornerà a intermittenza, che è il modo peggiore di non tornare.
+
+## Il margine dinamico non è un lusso
+
+Resta l'ultima voce, quella che in trattativa viene limata per prima: il **margine dinamico**. La portata nominale è un valore statico o quasi; la linea invece accelera, frena, inverte, e a ogni inversione la massa appesa alla flangia chiede più forza di quella che la bilancia dichiara. Come prassi di dimensionamento si riserva un margine nell'ordine del venti-trenta per cento sopra il carico statico totale, testa compresa, e sulle teste lunghe o sbilanciate si sale ancora. Non è prudenza da ingegneri timidi: è il prezzo per mantenere accelerazioni, precisione di posa e vita meccanica ragionevole per anni di turni.
+
+Chi taglia il margine per far entrare la macchina nella taglia più piccola sta facendo un prestito alla produzione, e la produzione lo ripaga con gli interessi: cadenza ridotta dal tecnico che abbassa le accelerazioni per far smettere le vibrazioni, usura precoce di guide e pattini, fermi per sovraccarico nei giorni in cui il collo arriva più pesante del solito, perché il contenuto varia e il cartone umido pesa più di quello asciutto. Ah, il cartone umido: un altro peso che in specifica non c'è mai e in magazzino c'è sempre, soprattutto d'inverno.
+
+E qui si chiude il cerchio con la scelta della testa: una testa più leggera non è solo più gentile con la portata, è più veloce a parità di macchina, oscilla meno, si ferma prima. A volte alleggerire la testa di tre chili vale più che salire di taglia con il portale, e costa molto meno. Altre volte la testa deve essere quella, robusta e pesante, perché il collo lo richiede, e allora la taglia della macchina si sceglie di conseguenza, senza fingere che quei chili non esistano. [La compatibilità si controlla a disegno](https://robotcartesiani.wordpress.com/2026/12/02/pinze-per-robot-cartesiano-guida-alla-compatibilita/) e il peso si controlla sulla bilancia, con la testa completa montata, non sommando le schede dei componenti. E prima dell'acquisto, [il test di presa sul collo vero](https://robotcartesiani.wordpress.com/2026/12/15/test-di-presa-come-validare-un-end-effector-prima-dellacquisto/) resta la verifica che il calcolo, da solo, non può dare.
+
+## Gli errori che vedo ripetere
+
+Li elenco perché li ho visti tutti, e qualcuno, anni fa, l'ho fatto anch'io. Primo: dimensionare sul collo medio invece che sul più pesante, con la testa stimata a occhio. Secondo: prendere il peso della pinza da catalogo e scordare telaio, valvole e cambio rapido. Terzo: aggiungere il secondo collo per presa a macchina già scelta, come se la portata fosse elastica. Quarto: tagliare il margine dinamico per restare nella taglia piccola, e poi abbassare le accelerazioni in avviamento, perdendo la cadenza promessa. Quinto: non pesare mai la testa vera, completa, una volta montata, per confrontarla con quella del calcolo.
+
+La storia dell'inizio è finita bene, per fortuna: testa alleggerita, cambio rapido tolto perché i formati alla fine erano due e il cambio si faceva a mano in pochi minuti, e macchina rimasta nella sua taglia con il margine ritrovato. Ma è finita bene perché qualcuno ha messo la testa su una bilancia prima della firma, non dopo l'installazione.
+
+Ora tocca a voi: nella vostra ultima specifica, il peso dell'end effector completo è scritto, voce per voce, o c'è solo il nome della pinza? Se c'è solo il nome, il calcolo della portata utile non è ancora cominciato. Comincia dalla bilancia.
+
+- Andrea Milan
+
+## Domande frequenti
+
+**Il peso dell'end effector conta nella portata del robot?** Sì, per intero. La portata dichiarata è il peso totale ammesso alla flangia, testa e accessori compresi. Quello che resta per il prodotto è la differenza, non il valore di targa.
+
+**Che cosa va incluso nel peso della testa?** Corpo pinza o testa a vuoto, dita e griffe, telaio e piastra di interfaccia, cambio rapido, valvole e collettore, generatore di vuoto, sensori, e la parte di tubi e cavi che si muove con la testa. Più eventuali interfalde o separatori sollevati insieme al collo.
+
+**Quanto margine serve sopra il carico statico?** Come prassi, un margine dinamico nell'ordine del venti-trenta per cento sopra testa più prodotto, di più con teste lunghe o baricentro lontano dalla flangia. Serve a coprire accelerazioni, frenate e variazioni reali del collo.
+
+**Perché la macchina vibra anche se il peso totale è sotto la portata?** Quasi sempre per il baricentro fuori asse: la massa sbilanciata genera momenti in accelerazione e frenata, la struttura flette e la posa oscilla. I chili tornano, la geometria no.
+
+**Meglio alleggerire la testa o salire di taglia di macchina?** Dipende dal collo. Se la testa è più pesante del necessario, alleggerirla rende la macchina più veloce e precisa senza cambiare taglia. Se la testa deve essere robusta per il prodotto, la taglia si sceglie sul totale vero, margine compreso.
