@@ -1,0 +1,109 @@
+ISTRUZIONI NON DA PUBBLICARE
+Canale: myroboticworld.wordpress.com, articolo EN autorità green tire
+Titolo: Green Tire Handling Without Bead Deformation: Internal vs External Gripping for Curing Press Loading
+Slug: green-tire-handling-bead-deformation-internal-external-gripping
+Meta description: How to choose internal or external green tire gripping for curing press loading: bead deformation, self-centering, torque recipes, gantry reach and buffer FIFO.
+Foto: Foto 26 gamma confermata da max 17/12/2026, riuso dichiarato Tumblr #28 e pillar 02/11. URL foto: https://roboticway.github.io/recensioni/green-tire-gripper-four-jaw-bead-protection.jpg
+Alt/didascalia: Four-jaw electric green tire gripper seen from below: synchronized jaws, presence sensor and the contact geometry that protects the bead
+Immagine in evidenza: stessa foto.
+Link target sezione green tire: https://assilineari.it/movimentazione-pneumatici-crudi/ anchor "green tire handling systems built around the press line"
+Link interno: articolo IT green tire già nel corpo.
+Verifica dopo pubblicazione: anonima, contenuto reale, foto, alt, evidenza, link target e interno, nessun noindex.
+
+CONTENUTO DA PUBBLICARE
+# Green Tire Handling Without Bead Deformation: Internal vs External Gripping for Curing Press Loading
+
+![Four-jaw electric green tire gripper seen from below: synchronized jaws, presence sensor and the contact geometry that protects the bead](https://roboticway.github.io/recensioni/green-tire-gripper-four-jaw-bead-protection.jpg)
+*Four-jaw electric green tire gripper seen from below: synchronized jaws, presence sensor and the contact geometry that protects the bead*
+
+## Short answer
+
+Good **green tire handling** is not a lifting problem. It is a geometry problem. The uncured tire must arrive at the curing press round, centred and with the beads parallel. Internal gripping usually protects the tread and centres from the bead area. External gripping is simpler on some sizes, but every extra squeeze becomes **bead deformation** if torque, contact shape and release are not controlled by recipe.
+
+That sentence sounds obvious in a meeting. On the floor it is where projects get expensive. A green tire is soft, sticky and still changing shape after the building machine. It can look perfectly round on a pallet and arrive at the press slightly oval because the previous grip held it a fraction too long, or because one jaw touched before the others. The press does not forgive that. It closes on a shape that is no longer the shape the recipe expected.
+
+I have seen the same discussion in palletizing, only with cartons. People ask for speed first. Then they discover the real limit was never the robot cycle. It was the condition of the product when the robot let go. With uncured tires the product is the tolerance.
+
+## Why uncured tires deform before anyone notices
+
+A green tire has no vulcanized structure yet. The rubber compounds are tacky, the belts and bead bundles are assembled, not locked by curing. Heat from building, time in buffer and the way the tire rests all matter. Leave it too long on a narrow support and gravity writes a flat spot into the story. Pick it with uneven contact and the bead area learns a new centre. Put it down on a dirty or hot surface and release becomes a small tear, not a clean separation.
+
+This is why vacuum, so attractive on paper, often disappoints here. Vacuum needs a stable sealing surface. A green tire offers tread pattern, compound variation, dusting agents, temperature and a surface that moves under load. Fixed hooks have the opposite problem: they are honest and strong, but they concentrate force where the hook touches. In a retrofit, where press positions, infeed height and available stroke are already decided, concentrated force is exactly what you cannot afford.
+
+The question is therefore not which gripper is strongest. The question is which contact strategy keeps the tire round through pick, transfer, centring, loading and release, across the full size range, without asking operators to change tools every time the recipe changes.
+
+## Internal gripping: centre from the bead, protect the tread
+
+Internal gripping expands inside the tire and contacts the inner bead or liner area. Done well, it has three advantages. First, the tread and sidewall outside remain free, so marking risk drops. Second, expansion can be self-centring when the jaws move synchronously: the tire finds the gripper centre instead of being pushed toward it. Third, the same head can cover a wide diameter range when stroke and torque are recipe controlled.
+
+The risk is hidden force. If expansion torque is set for the heaviest tire and then used on a lighter, softer build, the gripper can stretch the bead area while looking perfectly stable. The tire does not fall. It simply stops being round. That is why a **self-centering gripper** needs torque control, not only position control. Position tells you where the jaws stopped. Torque tells you how hard the tire objected.
+
+For PCR and light truck sizes, internal gripping is often the cleaner authority answer when press loading tolerance is tight. It suits a gantry serving a battery of presses, because the head arrives from above, centres, lowers and releases with a short vertical move. The layout stays readable. Maintenance can see the jaws. Operators can understand the fault when a presence sensor disagrees.
+
+## External gripping: simple, visible, less forgiving
+
+External gripping closes on the outside diameter. It is easy to explain, easy to inspect and, on some TBR or larger tires, mechanically straightforward. The jaws are outside, the tire is visible, and changeover can be generous when the diameter range is narrow.
+
+The weakness is contact pressure. External jaws must hold enough to lift and accelerate, but not so much that they ovalize the tire. If one jaw contacts early, the tire shifts before the opposite jaw arrives. If the jaw face is too narrow, it writes a local flat into the tread. If release is slow or sticky, the tire follows the jaw for a few millimetres and lands off centre.
+
+External gripping can still be the right choice. It wins when sizes are large, internal access is limited, the tire construction tolerates outside contact, and the press loading device re-centres after placement. It loses when the project brief says no deformation, wide recipe range and no tool change, all in the same sentence. Those three requirements push you toward synchronized motion and controlled force, wherever the jaws touch.
+
+| Decision point | Internal gripping | External gripping |
+|---|---|---|
+| Centring | Strong when jaws are synchronized | Depends on first contact and jaw symmetry |
+| Marking risk | Lower on tread and sidewall | Higher if jaw face or pressure is wrong |
+| Diameter range | Wide with stroke plus torque recipes | Wide only if ovalization stays controlled |
+| Press loading | Clean vertical release from above | Needs careful release and re-centring check |
+| Retrofit fit | Good over existing press batteries | Good when headroom or access is limited |
+| Main failure mode | Excess expansion force | Ovalization and off-centre placement |
+
+## Torque recipes are the real changeover
+
+Plant teams love mechanical changeover because they can see it. Recipe changeover is quieter and, when done properly, faster. A green tire family from 13 to 22.5 inches should not need a new head for every size if stroke, jaw geometry and torque limits were designed for the range. The recipe stores diameter, expansion limit, holding torque, acceleration profile, release delay and sensor checks. The operator selects the tire. The machine proves it picked the right shape.
+
+That proof matters. Presence alone is not enough. A sensor can say something is there while the tire is hanging crooked. Better checks combine jaw position, torque curve, vacuum or pressure state where relevant, and a centring confirmation before the press cycle is allowed. In authority terms, this is the difference between automation that moves tires and automation that protects curing quality.
+
+Published LinearLEAD green tire work already describes the ingredients: four synchronized electric jaws, self-centring around plus or minus 0.3 mm, grip and release in about 1 to 1.5 seconds, a wide radial stroke, tires up to 35 kg and a gantry able to serve long press lines. Those numbers only matter if they survive the recipe table. A fast grip that deforms one size in ten is not fast. It is a scrap generator with good marketing.
+
+## Gantry, articulated robot, monorail or pallet conveyor
+
+A **gantry robot** wins when the work is linear: building machine outfeed, buffer positions and a row of curing presses. Long X travel, controlled Z, repeatable vertical loading and a structure that does not steal floor space from operators. For retrofit press batteries, that readability is worth money. The integrator can model reach, collision zones and maintenance access without turning every press into a special case.
+
+An articulated robot wins when positions are scattered, orientations change, or the cell must do more than load presses. It pays for that freedom with reach checks, singularity management and a larger safety conversation. Monorail and EMS systems win in large greenfield plants where transport distance and buffer logic dominate. Pallet conveyor systems, where each green tire travels on its own pallet, reduce repeated gripping and can protect shape beautifully, but they move the problem to pallet return, storage density, RFID discipline and floor space.
+
+There is no universal winner. There is a layout, a size range, a press count and a tolerance. Authority content should say that plainly. Foreign integrators do not need another brochure claiming one architecture solves every tire plant. They need a way to defend a choice in front of production, quality and maintenance at the same time.
+
+## Buffer FIFO is quality control, not storage
+
+Between building and curing, buffer storage decides whether tires cure in the order and condition they were built. FIFO discipline, reject and bypass logic, spray or anti-tack treatment where required, and MES recipe identity are not software decoration. They prevent an old green tire, already relaxing into its support, from jumping the queue because it was easier to reach.
+
+This is where handling and data meet. The gripper recipe, buffer position, press destination and tire identity should travel together. If the system knows a tire waited too long, quality can decide before curing, not after scrap. If a press stops, the gantry should not keep feeding the nearest buffer slot until geometry and sequence are both lost.
+
+For integrators without a mechanical office, this is the practical offer: a dimensioned gantry, gripper, interface dossier and layout file that can be programmed into the line, instead of a pile of axes and hope. That is also how [green tire handling systems built around the press line](https://assilineari.it/movimentazione-pneumatici-crudi/) should be judged: by bead condition at press closing, not by a video of a tire moving through the air.
+
+## Integrator checklist before quoting
+
+Start with diameter range, bead width, tire weight, temperature at pick and maximum waiting time in buffer. Then press count, press pitch, loading height, available headroom and whether the press has its own centring device. Ask who owns recipe identity: building machine, MES, PLC or operator panel. Ask what happens on reject, on press stop and on a tire that fails centring check. Finally, ask how jaws are cleaned, inspected and replaced, because sticky rubber will find every surface you forgot.
+
+If those answers are vague, the gripper debate is premature. Internal or external is only one decision inside a handling system. The winning system keeps the bead round, proves centring, changes recipe without drama and leaves maintenance a machine they can understand at 3 a.m.
+
+For the Italian companion piece, with the original plant story, see [how a green tire is moved without deforming it](https://myroboticworld.wordpress.com/2026/11/02/green-tire-handling-come-si-movimenta-un-pneumatico-crudo-senza-deformarlo/). This English guide is the decision layer above that story: fewer claims, more criteria, and a clear rule. Protect the bead first. Speed second. Everything else is negotiation.
+
+## FAQ
+
+### Is internal gripping always better for green tires?
+No. Internal gripping is usually better for centring and tread protection, but external gripping can win on large sizes, limited access or constructions that tolerate outside contact. The deciding factors are deformation limit, diameter range and press re-centring.
+
+### Why does bead deformation matter before curing?
+Because curing locks the shape you present to the press. If beads are not parallel or the tire is oval, vulcanization can preserve a defect that later appears as uniformity, balancing or appearance problems.
+
+### Can one gripper cover 13 to 22.5 inch green tires?
+Yes, if stroke, jaw geometry and torque recipes were designed for that range. The recipe must limit force by size and construction, not only move jaws to a diameter.
+
+### Gantry or articulated robot for curing press loading?
+Gantry for linear press batteries and vertical loading. Articulated when positions and orientations are scattered. Monorail or pallet conveyor when transport and buffer logic dominate a large plant.
+
+### What should an integrator measure in a grip test?
+Centring repeatability after release, bead parallelism, ovality before and after transfer, torque curve by recipe, release behaviour at temperature and fault detection when the tire is present but crooked.
+
+— Andrea Milan
