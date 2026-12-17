@@ -1,0 +1,47 @@
+# Robot cartesiani: la corsa utile si decide sul layout, non sulla targhetta
+
+![Portale cartesiano in officina durante le prove: struttura a due montanti, asse verticale e corsa utile sul layout](https://roboticway.github.io/recensioni/portale-cartesiano-corsa-utile-layout.jpg)
+
+*Portale cartesiano in officina durante le prove.*
+
+La domanda arriva quasi sempre così: «Mi serve un robot cartesiano da tre metri per due». È un buon punto di partenza, ma non è ancora una specifica. Tre metri di cosa? Di struttura, di guida, di corsa del carrello, oppure di spazio davvero raggiungibile dal centro della testa di presa? Tra queste quattro misure ci passano decine di centimetri, e sono esattamente i centimetri che poi mancano quando la macchina deve prendere l'ultimo collo in fondo alla baia.
+
+Il **volume di lavoro** di un cartesiano non è il rettangolo disegnato in pianta dal telaio. È l'insieme dei punti che il centro utensile riesce a raggiungere con la testa montata, con i cavi che seguono, con le sicurezze chiuse e con il pallet nella posizione reale di carico e scarico. Sembra una precisazione da pignoli. In cantiere è la differenza tra un'isola che parte e una che va modificata.
+
+## Corsa nominale, corsa utile, corsa che serve davvero
+
+Ogni asse lineare ha una corsa nominale, quella dichiarata a catalogo o sul disegno. Da lì bisogna togliere gli ingombri del carrello, i finecorsa, le zone di decelerazione e lo spazio che serve alla testa per non lavorare sempre a fondo corsa. Quello che resta è la **corsa utile**. Poi c'è una terza misura, la più onesta: la corsa che serve davvero al processo, dal punto di presa più scomodo al punto di deposito più lontano, passando per le posizioni intermedie che il ciclo richiede davvero.
+
+È qui che molti layout si scoprono corti. Il nastro consegna il collo in una posizione, ma il collo non è sempre centrato. La baia pallet è una, ma il cambio pallet chiede spazio di manovra. Lo strato si costruisce con un mosaico, e gli angoli del mosaico sono i punti più lontani dal centro. Se il dimensionamento è stato fatto sul centro del pallet, gli angoli restano fuori. Per questo, quando si guarda una scheda tecnica, conviene partire da [la corsa utile si misura sul layout, non sul catalogo](https://assilineari.it/robot-cartesiano/): prima si disegnano i punti veri del ciclo, poi si scelgono gli assi che li coprono con margine.
+
+Un margine, appunto. Lavorare sempre a fine corsa significa sollecitare finecorsa e battute, rendere ogni regolazione un problema e non avere spazio per il formato successivo. Un portale dimensionato giusto ha qualche centimetro di respiro a ogni estremità. Non è spreco: è la riserva che assorbe tolleranze di installazione, pallet non perfettamente in squadro e il prossimo cambio formato.
+
+## Il portale è una struttura, non solo tre assi
+
+Un cartesiano a portale è, in fondo, un [sistema di coordinate cartesiane](https://it.wikipedia.org/wiki/Sistema_di_coordinate_cartesiane) reso fisico: due montanti, una traversa, un asse verticale che scende dove serve. La geometria è semplice, ed è il suo pregio. Ma la traversa che porta il carrello si flette sotto carico, e la flessione cresce con la luce libera tra i montanti. Raddoppiare la luce non raddoppia il problema: lo moltiplica.
+
+Questo cambia il modo di leggere le corse lunghe. Su una luce corta, quasi tutto è rigido e la precisione la fanno guide e trasmissione. Su una luce lunga, la struttura diventa parte del calcolo: sezione della traversa, posizione dei montanti, modo in cui il carico si scarica a terra. Un **robot cartesiano a portale** ben fatto si riconosce anche da questo: la struttura è dimensionata per la corsa e per il carico insieme, non aggiunta dopo come supporto degli assi.
+
+C'è poi l'asse verticale. La sua corsa deve coprire l'altezza del pallet pieno, l'altezza del punto di presa e lo spazio per sollevare il collo sopra gli ostacoli del percorso. Se è telescopico, guadagna compattezza in alto, ma chiede più attenzione a giochi e flessioni in estensione. Se è rigido, è più semplice e stabile, ma l'altezza totale della macchina cresce. Non esiste la risposta giusta in astratto: esiste quella giusta per l'altezza del capannone, del pallet e del ciclo.
+
+## Carico utile: il numero che va letto con la dinamica
+
+Il **carico utile** dichiarato è un numero statico. Il ciclo reale è dinamico: accelerazioni, decelerazioni, inversioni, vibrazioni che si devono spegnere prima della posa. Una testa che trasporta un collo pesante a velocità sostenuta non chiede solo forza ai motori: chiede rigidezza a tutta la catena, dal carrello alla traversa, e tempo per assestarsi sopra il pallet.
+
+Per questo due macchine con lo stesso carico dichiarato possono comportarsi in modo molto diverso. Conta la massa mobile totale, conta dove sta il baricentro del collo rispetto all'asse verticale, conta quanto il ciclo può permettersi di rallentare nei tratti critici. La cadenza non si ottiene spingendo ogni movimento al limite: si ottiene con traiettorie pulite, attese eliminate e una struttura che non oscilla a ogni fermata.
+
+Vale anche per la **ripetibilità**. Sul banco, un asse lineare ripete benissimo. In isola, la ripetibilità vera è quella del collo posato sul pallet dopo cento cicli, con pallet diversi, colli non identici e la linea che vibra intorno. Chi dimensiona solo sul dato di catalogo dell'asse sta misurando il componente, non la macchina.
+
+## Come si imposta il dimensionamento, in pratica
+
+Il metodo che funziona è noioso, ed è per questo che funziona. Si parte dal layout: posizione del nastro o del punto di presa, baie pallet, ingombri delle protezioni, passaggi per carrelli e operatori, zone di manutenzione. Su quel disegno si segnano i punti estremi del ciclo, compresi gli angoli del mosaico e le posizioni di cambio pallet. Solo dopo si scelgono corse, struttura e trasmissioni.
+
+Poi si verifica il percorso, non solo i punti. Il collo deve viaggiare da presa a deposito senza urtare protezioni, sensori, bordi del pallet già formato. L'altezza di transito conta quanto le corse orizzontali. E si lascia spazio per la manutenzione: un motore o una guida che si raggiungono solo smontando mezza isola, prima o poi, non verranno mantenuti.
+
+Infine si guarda avanti. Il formato di oggi raramente è quello di domani: un collo più grande, un pallet diverso, una seconda baia. Un portale con corse e struttura pensate con un po' di margine assorbe questi cambiamenti con una modifica di programma e di testa. Uno tirato al millimetro li assorbe con un rifacimento.
+
+## La misura giusta da chiedere
+
+Quando si chiede un preventivo per un cartesiano, la domanda utile non è solo «quanto è grande». È: quali punti deve raggiungere, con quale carico, a quale cadenza, dentro quale spazio, con quali formati presenti e futuri. Con queste risposte, corse e struttura si scelgono in modo coerente. Senza, si compra una targhetta e si scopre il layout in cantiere, che è il posto più caro per scoprirlo.
+
+— Andrea Milan
