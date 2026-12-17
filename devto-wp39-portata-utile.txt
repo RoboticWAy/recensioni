@@ -1,0 +1,56 @@
+ISTRUZIONI (NON PUBBLICARE QUESTA SEZIONE)
+Canale: Dev.to robotpallettizzatori
+Titolo: Robot cartesiani: la portata utile comincia dalla bilancia, non dal catalogo
+Foto gamma confermata da max 17/12/2026, riuso dichiarato ok: https://roboticway.github.io/recensioni/robot-cartesiano-z-telescopico-portata-utile.jpg
+Alt foto: Robot cartesiano a portale in montaggio: traversa, asse verticale e testa da pesare prima del calcolo della portata
+Didascalia foto: Robot cartesiano a portale in montaggio: traversa, asse verticale e testa da pesare prima del calcolo della portata
+Stessa foto in evidenza/cover ove consentito.
+Pubblicare integralmente il contenuto sotto, link e grassetti inclusi.
+
+--- CONTENUTO DA PUBBLICARE ---
+
+# Robot cartesiani: la portata utile comincia dalla bilancia, non dal catalogo
+
+La prima domanda che faccio quando qualcuno mi mostra una scheda tecnica è quasi sempre la stessa. Quanto pesa tutto quello che sta in testa alla macchina? Non il collo, quello lo sanno tutti. Intendo la piastra, la staffa, i sensori, i tubi, il gruppo di rotazione se c'è, le viti lunghe che nessuno mette in distinta perché sembrano dettagli. Poi arriva il silenzio. Qualcuno guarda il disegno, qualcuno cerca una riga nel preventivo, qualcuno dice una cifra a memoria e la dice con una sicurezza che mi preoccupa più della cifra stessa.
+
+Il punto è semplice e per questo viene saltato. La **portata utile** non è il numero stampato in copertina. È quello che resta dopo aver sottratto tutto ciò che la macchina deve già muovere prima ancora di incontrare il prodotto. Se quel conto parte da un peso immaginato, anche il resto diventa immaginato: assi scelti larghi o stretti, motori che scaldano, cicli promessi e mai visti, una macchina che in collaudo sembra andare bene perché il collo di prova era il più gentile del magazzino.
+
+Io preferisco partire da una bilancia. Sembra banale, lo so. In officina però le cose banali sono quelle che salvano le giornate. Metto in testa tutto quello che ci andrà davvero, oppure lo simulo con pesi equivalenti quando il gruppo non è ancora finito. Poi segno il numero su un foglio, non nella testa. Ho imparato a non fidarmi dei numeri ricordati dopo pranzo.
+
+Su questo ho raccolto anche [la portata che resta dopo aver pesato tutto quello che sta in testa](https://robotcartesiani.wordpress.com/2026/12/16/il-peso-dellend-effector-nel-calcolo-della-portata-utile/), perché il problema ritorna ogni volta che un progetto passa dalla conversazione al dimensionamento vero. Non è una questione di prudenza eccessiva. È che la macchina non distingue tra peso utile e peso accessorio. Per lei sono tutti chili da accelerare, frenare e tenere in posizione quando il ciclo si ferma nel punto sbagliato.
+
+## Il collo peggiore, non quello fotogenico
+
+Il secondo errore è scegliere il collo medio. In produzione il collo medio esiste solo nelle presentazioni. Ci sono cartoni più pieni, sacchi che si assestano, fardelli con la pellicola tirata male, pezzi che arrivano girati di pochi gradi e chiedono alla testa di lavorare fuori asse. Se dimensiono sul caso normale, sto progettando una macchina che funziona quasi sempre. Quel quasi, in un fine linea, si traduce in microfermate, operatori che intervengono, pallet da sistemare a mano e una cadenza reale molto più bassa di quella scritta.
+
+Per questo guardo il collo peggiore ragionevole. Non il mostro impossibile che capita una volta all'anno, ma il caso che la linea produce davvero quando a monte qualcosa non è perfetto. Peso massimo credibile, ingombro massimo credibile, presa meno pulita. Se la macchina regge quello senza diventare un monumento, di solito regge anche il resto della settimana.
+
+Qui entra il **margine di sicurezza**. Non lo uso come una coperta per nascondere conti fatti male. Lo uso perché il mondo reale aggiunge variabili: attriti che cambiano con la temperatura, guide che dopo mesi non scorrono come il primo giorno, cavi che tirano, piccole collisioni che nessuno registra. Un margine onesto protegge il ciclo. Un margine enorme, invece, può rendere la macchina lenta, costosa e difficile da mantenere. Anche esagerare è un modo per sbagliare.
+
+## Dove sta il peso conta quanto il peso
+
+Due teste possono pesare uguale e comportarsi in modo diverso. Se la massa è vicina all'asse verticale, la struttura la sente in un modo. Se è spostata in avanti, con una staffa lunga e il collo appeso fuori, il momento cresce e la macchina comincia a flettere dove prima sembrava rigida. Il [centro di massa](https://it.wikipedia.org/wiki/Centro_di_massa) non è un concetto da esame, è la differenza tra una posa pulita e una posa che arriva sempre un poco storta.
+
+Mi è capitato di vedere cicli corretti a vuoto e nervosi a carico. A vuoto tutto sembrava a posto. Con il collo, la testa si sedeva di qualche decimo, il sensore leggeva tardi, il rilascio avveniva con un piccolo trascinamento. Non era un problema di programma. Era geometria e massa nel posto sbagliato. Spostare una staffa, accorciare un supporto, portare un gruppo più vicino all'asse a volte vale più di un motore più grande.
+
+Anche i cavi contano. Una catena portacavi mal accompagnata può tirare in un tratto della corsa e alleggerire in un altro. Chi guarda solo il peso statico non la vede. Chi prova la macchina su tutta la corsa, con il carico vero, la sente subito. Per questo le prove serie non si fanno solo nel punto comodo vicino al quadro elettrico. Si fanno agli estremi, dove la struttura è meno generosa e dove il layout spesso nasconde il passaggio del muletto, la colonna, la porta che si apre.
+
+## Accelerazione, la parte che il catalogo racconta piano
+
+Un robot cartesiano può sollevare un carico e tuttavia non riuscire a muoverlo alla cadenza richiesta. Sollevare è una fotografia. Produrre è un film. Nel film ci sono partenze, frenate, inversioni, attese del nastro, pallet che non è ancora in posizione, operatore che deve entrare in cella. L'**accelerazione** trasforma i chili in forze e le forze in vibrazioni, rumori, usura e talvolta in colli che si spostano nella presa.
+
+Quando il conto è tirato, la tentazione è alzare le rampe e sperare. A volte funziona per una settimana. Poi compaiono le fermate strane, quelle che in assistenza vengono descritte come casuali. Quasi mai sono casuali. Sono il sistema che dice, a modo suo, che sta lavorando oltre il punto in cui resta composto.
+
+Preferisco una macchina un poco più lenta sulla carta e regolare in produzione. La regolarità è una forma di velocità che i cataloghi non sanno vendere. Un ciclo che si ripete uguale per otto ore vale più di un picco brillante seguito da tre interventi manuali. Chi compra una macchina per il fine linea non compra un numero di colli all'ora in condizioni ideali. Compra turni che finiscono senza telefonate.
+
+## La pesata come abitudine di progetto
+
+La mia regola pratica è questa. Prima si pesa la testa completa, poi si pesa il collo peggiore, poi si guarda dove sta il baricentro, poi si decide il margine. Solo dopo si parla di taglia degli assi e potenza dei motori. Se invertiamo l'ordine, finiamo per difendere una scelta già fatta invece di progettare.
+
+Serve anche scrivere i numeri dove altri possono leggerli. In manutenzione, tra tre anni, qualcuno sostituirà un sensore o aggiungerà una telecamera. Se nessuno sa quanto pesava la testa originale, ogni modifica diventa un esperimento. Un foglio semplice, con data, configurazione e peso misurato, evita discussioni e protegge la macchina da miglioramenti improvvisati.
+
+Non dico che la bilancia risolva tutto. Restano la rigidezza della struttura, la qualità delle guide, il controllo, la sicurezza, il layout. Però la bilancia impedisce l'errore più stupido, quello di partire da un dato falso e costruire sopra un progetto coerente. La coerenza con un dato falso è solo un modo elegante per arrivare tardi al problema.
+
+Quando torno in officina e vedo una testa smontata sul banco, mi viene sempre da chiedere se qualcuno l'ha pesata prima di montarla. Se la risposta è sì, di solito il resto del progetto è stato trattato con la stessa serietà. Se la risposta è un sorriso, so già dove guardare quando la cadenza non torna.
+
+— Andrea Milan
