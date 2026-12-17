@@ -1,0 +1,54 @@
+ISTRUZIONI (NON PUBBLICARE QUESTA SEZIONE)
+Canale: Hatena appunti-cartesiani (NON robot-cartesiani storico)
+Titolo: Pallettizzatore automatico: il preventivo si prepara in linea, non in ufficio
+Foto gamma confermata da max 17/12/2026, riuso dichiarato ok: https://roboticway.github.io/recensioni/portale-cartesiano-2-assi-installazione-preventivo.jpg
+Alt foto: Portale cartesiano a due assi in installazione: asse verticale, rulliera e piano di appoggio, i dati della linea prima del preventivo
+Didascalia foto: Portale cartesiano a due assi in installazione: asse verticale, rulliera e piano di appoggio, i dati della linea prima del preventivo
+Stessa foto in evidenza/cover ove consentito.
+Pubblicare integralmente il contenuto sotto, link e grassetti inclusi.
+
+--- CONTENUTO DA PUBBLICARE ---
+
+# Pallettizzatore automatico: il preventivo si prepara in linea, non in ufficio
+
+La richiesta arriva quasi sempre con una frase gentile e pericolosa. Ci servirebbe un preventivo di massima. Poi seguono tre dati, spesso scritti in una mail di due righe: tanti colli all'ora, pallet standard, spazio da verificare. A quel punto chi risponde con un numero preciso sta facendo teatro. Può indovinare, certo. A volte indovina anche. Ma un pallettizzatore non si compra come una scaffalatura, e il prezzo senza perimetro è solo un modo per rimandare la discussione vera a quando la macchina è già in ordine.
+
+Io parto da un'altra parte. Prima voglio vedere la linea quando non sta recitando. Il collo che arriva storto, il pallet con una tavola rotta, il nastro che accumula perché a valle qualcuno sta cambiando la bobina. Sono dettagli poco eleganti, lo so. Però sono quelli che decidono se la macchina lavorerà serena o passerà il turno a chiedere aiuto.
+
+Per questo ho messo in fila [i dati da misurare prima di chiedere il prezzo di un pallettizzatore](https://and-meelan.tumblr.com/post/836172184976343040/la-richiesta-che-ricevo-pi%C3%B9-spesso-in-assoluto-%C3%A8), perché la domanda sul costo è legittima, ma arriva troppo presto se prima non sappiamo che cosa stiamo comprando. Un preventivo serio non nasce da una cifra. Nasce da un perimetro chiaro: prodotto, cadenza, pallet, spazio, sicurezze, interfacce, collaudo, formazione, assistenza. Se manca il perimetro, due offerte non sono confrontabili. Sono due racconti diversi con un totale in fondo.
+
+## I colli veri, non la scheda prodotto
+
+La scheda prodotto dice peso e dimensioni nominali. La linea produce varianti. Cartoni che si gonfiano, sacchi che si assestano, fardelli con la pellicola meno tesa, colli che arrivano con l'etichetta sul lato sbagliato. Per dimensionare servono minimo, massimo e caso peggiore ragionevole. Non basta il formato più venduto. La macchina deve gestire anche quello che vende poco ma blocca tutto quando entra in produzione.
+
+Chiedo sempre campioni veri, possibilmente non scelti dal responsabile commerciale. Voglio quelli che escono dal turno di notte, quando nessuno sta guardando. Li peso, li misuro, li giro tra le mani. A volte il problema non è il peso. È una superficie che scivola, un bordo che si schiaccia, un collo che sembra rigido e poi cede sotto la presa. Queste cose in una mail non arrivano mai.
+
+Poi ci sono i **colli all'ora**. Anche qui il numero medio inganna. Serve il picco sostenuto, la durata del picco, le pause, le microfermate a monte. Una linea che produce poco per sei ore e moltissimo per due non chiede la stessa macchina di una linea regolare. Se progetto sulla media, nelle due ore buone creo un collo di bottiglia nuovo e lo chiamo automazione.
+
+## Cambio formato e schema, dove si perde la cadenza
+
+Il **cambio formato** viene spesso descritto come occasionale. Poi si guarda il registro e si scopre che occasionale significa tre volte al giorno, con due operatori che devono anche fare altro. Cambiare ricetta dal pannello è facile. Cambiare guide, verificare la prima posa, controllare lo strato, ripartire senza scarti è un'altra storia. Il tempo vero sta lì, tra l'ultimo pallet buono del formato precedente e il primo pallet buono del successivo.
+
+Anche lo **schema di pallettizzazione** va guardato con calma. Non tutti gli schemi belli in pianta sono stabili in magazzino. Contano sporgenze, interblocco tra strati, altezza finale, tipo di pallet, eventuale interfalda, modo in cui il carrello prende il carico. Un pallet che arriva in baia già stanco costringe tutti a lavorare peggio. A volte basta ruotare uno strato o rinunciare a un collo per strato per ottenere un carico più onesto. La cadenza teorica scende di poco, quella reale sale perché spariscono le correzioni manuali.
+
+Il [nastro trasportatore](https://it.wikipedia.org/wiki/Nastro_trasportatore) che alimenta la cella fa parte del progetto, non è un accessorio da collegare alla fine. Se i colli arrivano troppo vicini, girati o con pause irregolari, la macchina passa il tempo ad aspettare o a recuperare. Un accumulo ben pensato può assorbire le irregolarità. Un accumulo improvvisato le moltiplica. Prima di chiedere più velocità al robot, conviene chiedersi se il flusso in ingresso merita quella velocità.
+
+## Lo spazio che c'è davvero
+
+Lo **spazio disponibile** misurato sul disegno è quasi sempre più generoso di quello reale. In pianta non si vedono la colonna dietro la recinzione, il passaggio del muletto, la porta che deve aprirsi, il quadro elettrico che qualcuno dovrà raggiungere senza smontare mezza isola. In sopralluogo porto un metro e faccio domande noiose. Dove entrano i pallet vuoti. Dove escono quelli pieni. Chi sostituisce un motore. Dove sta l'operatore quando deve intervenire. Sono domande noiose finché non arriva il giorno dell'installazione.
+
+La sicurezza non è una recinzione disegnata intorno alla macchina. È il modo in cui le persone lavorano intorno alla macchina per anni. Accessi, ripartenze, zone cieche, procedure di sblocco. Se per liberare un collo incastrato bisogna fare una manovra scomoda, prima o poi qualcuno troverà una scorciatoia. Progettare bene significa rendere la manovra corretta anche la più semplice.
+
+Poi ci sono le interfacce. Segnali con la linea a monte, consenso dell'avvolgitore, lettura codice, tracciabilità, allarmi che devono arrivare dove qualcuno li vede. In preventivo queste voci sembrano piccole. In avviamento diventano giornate. Meglio nominarle prima, anche se allungano la lista e rendono il totale meno seducente.
+
+## Confrontare offerte senza farsi ingannare dal totale
+
+Quando le offerte arrivano, io non parto dal totale. Parto da ciò che è incluso e da ciò che manca. Trasporto, installazione, collaudo, formazione, ricambi consigliati, assistenza remota, tempi di intervento, prove con il prodotto vero. Una cifra bassa con molte esclusioni può costare più di una cifra alta con il perimetro completo. Non è un trucco dei fornitori, è solo il modo in cui i progetti si spostano dalla carta alla fabbrica.
+
+Chiedo anche che cosa succede se il formato cambia tra due anni. Nuovi colli, nuovo pallet, cadenza più alta. Una macchina rigida può essere perfetta oggi e diventare un vincolo domani. Una macchina un poco più flessibile costa magari di più all'inizio, ma lascia respiro. Non sempre serve. Serve però decidere consapevolmente, non scoprirlo quando il marketing lancia la nuova confezione.
+
+Alla fine il preventivo buono è quello che si può difendere in produzione, non solo in riunione. Se i dati sono stati misurati in linea, se il collo peggiore è stato visto, se picchi e cambi formato sono stati contati, il numero finale ha un significato. Altrimenti è una scommessa con la carta intestata.
+
+Io continuo a preferire una mezza giornata in stabilimento a dieci mail di chiarimento. In stabilimento le risposte arrivano da sole, spesso mentre qualcuno sposta un pallet con il transpallet e dice la frase che cambia il progetto. Ecco, quella frase non sta in nessuna scheda tecnica. Sta in linea, ed è da lì che il preventivo dovrebbe partire.
+
+— Andrea Milan
