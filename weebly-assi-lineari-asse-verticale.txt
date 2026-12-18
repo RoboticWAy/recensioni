@@ -1,0 +1,40 @@
+# Pallettizzatore cartesiano: l'asse verticale decide il ciclo
+
+
+Quando guardo un **pallettizzatore cartesiano** lavorare, i miei occhi vanno alla traversa che corre da una baia all'altra. È la parte scenografica, quella che si filma bene. Poi mi costringo a guardare l'asse che scende e risale, sempre uguale, senza fare notizia. È lì, di solito, che il ciclo si gioca davvero.
+
+L'ho imparato su una cella che sulla carta doveva fare una cadenza e in produzione ne faceva un'altra, più bassa di quel tanto che basta a rovinare un turno. La corsa orizzontale era veloce, le accelerazioni erano quelle promesse. Il problema stava nelle quote: il carrello saliva troppo in alto a ogni ciclo, per prudenza, e scendeva lento nell'ultimo tratto, per paura di sbattere il collo sullo strato. Prudenza e paura, sommate duecento volte, fanno minuti.
+
+Per questo ripeto che [l'asse verticale decide il ciclo quando la corsa orizzontale sembra già risolta](https://assi-lineari.tumblr.com/post/835080997178687488/lasse-z-non-si-vede-ma-decide-il-ciclo). L'**asse Z** non è un ascensore che porta il collo su e giù: è il tratto in cui la macchina incontra il prodotto vero, con il suo peso, la sua altezza e la sua voglia di spostarsi all'ultimo momento.
+
+## La quota di sicurezza è una tassa su ogni ciclo
+
+Ogni ciclo paga una tassa in verticale. Salita fino alla quota sicura, traslazione, discesa, posa, risalita libera. Se la quota sicura è calcolata sul collo più alto e sullo stack più alto insieme, anche quando quel collo e quello stack non si incontrano mai, la tassa si paga a vuoto per tutto il turno. Le ricette ben fatte distinguono: quota per formato, quota per strato, avvicinamento rapido e ultimo tratto controllato.
+
+Anche l'**altezza dello stack** va letta con onestà. Il primo strato si posa quasi a terra, l'ultimo quasi all'altezza della traversa: il viaggio verticale cambia durante la costruzione del pallet, e con lui cambia il tempo ciclo medio. Chi misura la cadenza solo sui primi strati sta misurando la parte facile della giornata. Io preferisco il pallet intero, dall'inizio alla fine, con il cambio pallet in mezzo: è lì che la produzione abita.
+
+Un inciso da officina: la discesa lenta nell'ultimo tratto non è sempre paura. A volte è il collo che oscilla, a volte è l'aria che si sposta sotto un cartone leggero. La macchina rallenta perché il prodotto glielo chiede. Ascoltarla costa meno che forzarla.
+
+## Freno, gravità e le cose che non si vedono
+
+L'asse verticale è l'unico che lavora contro la gravità tutto il giorno. Un [attuatore lineare](https://it.wikipedia.org/wiki/Attuatore_lineare) verticale porta il peso della testa, del collo e della propria struttura, e quando manca corrente deve restare dov'è, senza scendere a sorpresa su uno stack o, peggio, su una mano. Il **freno asse Z** non è un accessorio da listino: è la parte della macchina che si ricorda della sicurezza quando tutto il resto si spegne.
+
+Lo stesso vale per le **guide lineari** del verticale, che ricevono polvere di cartone proprio dove il carrello passa più spesso, sempre negli stessi decimetri. Su una corsa orizzontale lunga lo sporco si distribuisce; sul verticale si concentra nel tratto di lavoro quotidiano. Pulizia e lubrificazione lì non sono manutenzione cosmetica: sono cadenza che non si perde e pose che restano in squadra.
+
+E poi c'è la ripetibilità della posa. Un millimetro di errore in orizzontale si vede nello schema; un millimetro in verticale, ripetuto strato dopo strato, diventa un pallet che pende. Il primo strato fuori quota insegna agli altri a stare storti, e il film dell'avvolgitore prova a correggere in silenzio ciò che la discesa ha sbagliato.
+
+## Telescopico o fisso: dipende dal soffitto e dal pallet
+
+Quando l'altezza utile sotto la traversa non basta, l'asse verticale telescopico compra quota senza alzare tutta la struttura. È una soluzione elegante, purché si accetti il suo carattere: più parti in movimento, più giochi da tenere sotto controllo, più attenzione alla manutenzione. Se invece il soffitto lo consente e lo stack è basso, un verticale fisso e robusto resta la scelta più semplice da far vivere a lungo.
+
+Dipende dal prodotto, dal pallet, dal capannone. Non esiste la risposta unica, esiste la misura giusta per quella linea. Quello che non dipende da niente è l'ordine delle domande: prima le quote, i pesi e le attese in verticale, poi la velocità in orizzontale. Chi inverte l'ordine compra una traversa veloce che aspetta un asse lento.
+
+C'è anche il tema del peso, che in verticale si sente tutto. Testa di presa, collo, eventuali interfalde: ogni chilo in più è un chilo che l'asse solleva, frena e riposiziona a ogni ciclo, migliaia di volte a turno. Dimensionare il verticale sul collo medio è un errore gentile che si paga sul collo peggiore, quello pesante e fuori squadra che arriva sempre nel momento sbagliato. Io parto da lì, dal caso peggiore dichiarato, e poi verifico che il caso normale non diventi lento per eccesso di prudenza.
+
+E quando il ciclo non torna, prima di chiedere più velocità chiedo i tempi parziali: quanto dura la discesa, quanto la posa, quanto la risalita libera, quanto l'attesa del collo successivo. Quasi sempre il secondo perso non sta dove si guarda. Sta in una quota di sicurezza ereditata da un altro formato, in un sensore che conferma tardi, in un avvicinamento tarato per un cartone più fragile di quello vero. Sono secondi piccoli, ma il fine linea li moltiplica per ogni pallet, e a fine turno il conto si presenta puntuale, senza sconti.
+
+Lo stesso vale per la ripresa dopo un fermo. Un asse verticale che riparte da una posizione intermedia, con un collo in presa e uno stack a metà, deve sapere esattamente dove si trova e dove può andare senza urtare niente. Procedure chiare e quote di ripresa ben pensate trasformano un microfermo in una pausa breve; procedure improvvisate lo trasformano in una telefonata all'ufficio tecnico, con la linea ferma e il turno che guarda l'orologio.
+
+Alla fine, il ciclo vero di un pallettizzatore si legge guardando in basso, non in alto. La traversa racconta la macchina, l'asse verticale racconta il lavoro. E il lavoro, in fine linea, è l'unica cosa che il turno successivo ci chiederà di aver fatto bene.
+
+— Andrea Milan
