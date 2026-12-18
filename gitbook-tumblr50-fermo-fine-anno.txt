@@ -1,0 +1,59 @@
+# Pallettizzatore cartesiano: il fermo di fine anno si prepara prima di spegnere
+
+Il fermo di fine anno è l'unica settimana in cui un pallettizzatore cartesiano si lascia guardare senza che qualcuno chieda quanti colli mancano. Io la uso male, di solito: arrivo all'ultimo giorno con la lista in testa, la linea che spinge per chiudere l'ultimo pallet e la sensazione che tanto a gennaio si riparte. Poi a gennaio si riparte davvero, ed è lì che si pagano le cose non guardate a dicembre.
+
+La differenza tra una ripartenza tranquilla e una mattinata di allarmi non sta quasi mai in un guasto grosso. Sta in un sensore sporco, in una catena che a freddo fa un rumore nuovo, in un parametro che qualcuno ha toccato a novembre e nessuno ha annotato. Roba piccola, che però a linea ferma costa minuti e a linea ripartita costa ore.
+
+Per questo da qualche anno separo due momenti che prima confondevo: la chiusura, che è lavoro di dicembre, e la riaccensione, che è lavoro di gennaio. La chiusura serve a lasciare la macchina in uno stato noto. La riaccensione serve a verificare che quello stato sia ancora vero dopo due settimane di freddo, polvere e nessuno in reparto. Ho raccolto in [la checklist di gennaio che faccio prima di riaccendere il pallettizzatore](https://and-meelan.tumblr.com/post/835784481786003456/il-7-gennaio-di-qualche-anno-fa-sono-entrato-in-un) la parte di gennaio; qui provo a mettere in ordine quella di dicembre, perché senza la prima la seconda diventa un giro di ricognizione alla cieca.
+
+## Lasciare la macchina in uno stato noto
+
+Stato noto vuol dire tre cose semplici. La macchina è ferma in una posizione ripetibile, non dove si è trovata quando è finito l'ultimo collo. I contatori e gli allarmi recenti sono stati letti e scritti da qualche parte, non affidati alla memoria di chi era in turno. E le ricette in uso sono quelle salvate, non quelle modificate al volo e mai consolidate.
+
+Sembra burocrazia, lo so. In realtà è la parte più meccanica del lavoro: un robot cartesiano che resta fermo due settimane in una posizione a metà corsa, con l'asse verticale carico e le baie mezze piene, a gennaio ti restituisce esattamente quella confusione, solo più fredda. Portare gli assi a una posizione di parcheggio definita, svuotare le baie o lasciarle in uno stato dichiarato, togliere i colli rimasti in transito: mezz'ora a dicembre che a gennaio vale una mattinata.
+
+Sui contatori faccio una cosa sola, ma la faccio sempre: fotografo le schermate. Ore di lavoro, cicli, ultimi allarmi con data. Non perché mi servano i numeri in sé, ma perché a gennaio, davanti a un comportamento strano, la prima domanda è sempre «lo faceva già prima?». Senza la foto di dicembre la risposta è un'opinione. Con la foto è un confronto.
+
+## La manutenzione che ha senso fare a linea ferma
+
+Il fermo lungo è il momento giusto per la [**manutenzione preventiva**](https://it.wikipedia.org/wiki/Manutenzione_preventiva) vera, quella che durante l'anno si rimanda perché richiede la macchina aperta e le mani dentro. Ma attenzione a non trasformarlo in un cantiere: tutto quello che si smonta a dicembre deve poter essere rimontato, provato e lasciato funzionante prima che il reparto chiuda. Un intervento iniziato e non collaudato è peggio di un intervento rimandato, perché a gennaio nessuno ricorda esattamente a che punto era rimasto.
+
+Io divido il lavoro in due colonne. Nella prima metto quello che si fa solo a macchina ferma e che non cambia il comportamento della linea: pulizia profonda di guide e cremagliere, controllo visivo di cavi e **catena portacavi** lungo tutta la corsa, verifica dei finecorsa e dei sensori di baia, serraggio dei bulloni accessibili con i segni di riferimento da rifare. Nella seconda colonna metto tutto ciò che tocca tarature, giochi e parametri: quello lo faccio solo se ho il tempo di provare la macchina dopo, a vuoto e con un ciclo completo. Se il tempo non c'è, lo scrivo in lista per gennaio e non lo tocco.
+
+La **lubrificazione** sta in mezzo, e infatti è quella che crea più discussioni. Guide e cremagliere pulite e lubrificate prima del fermo ripartono meglio, perché il grasso vecchio carico di polvere a freddo diventa una pasta che frena. Ma lubrificare senza pulire, o lubrificare troppo, sposta solo il problema. La sequenza che mi ha dato meno sorprese è sempre la stessa: pulizia, ispezione visiva delle superfici, lubrificazione secondo manuale, qualche corsa lenta a vuoto per distribuire e per ascoltare. Le corse lente a vuoto, tra l'altro, sono il controllo più economico che esista: un asse che a velocità ridotta fa un rumore periodico sta raccontando qualcosa, e a dicembre c'è il tempo di ascoltarlo.
+
+## Sensori, aria e le cose che invecchiano da ferme
+
+C'è una categoria di guasti che nasce proprio dal fermo. Le guarnizioni si seccano, la condensa si raccoglie nei punti bassi dell'impianto pneumatico, la polvere si deposita sulle ottiche dei sensori e a gennaio il primo collo viene letto male. Non sono guasti della macchina in senso stretto: sono effetti di due settimane di immobilità in un capannone che si raffredda.
+
+Prima di chiudere scarico la condensa, controllo i filtri dell'aria e lascio l'impianto in pressione o depressurizzato secondo quanto dice il manuale della macchina specifica, non secondo abitudine. Ogni impianto ha la sua logica e copiarla da un'altra linea è un modo elegante per sbagliare. I sensori li pulisco e li provo uno a uno con la diagnostica, perché un sensore che a dicembre rispondeva già in modo incerto a gennaio, con la lente sporca, smette del tutto.
+
+Anche le baie pallet meritano cinque minuti: rulliere, fermi, sensori di presenza pallet. Il **fermo impianto** è l'unico momento in cui si può guardare sotto e dietro senza fermare niente, ed è lì che si accumulano reggette, film e pezzi di cartone che poi a gennaio diventano l'ostacolo misterioso che nessuno aveva visto.
+
+## Il backup che nessuno fa finché non serve
+
+La voce più rimandata di tutte è il **backup PLC** e, più in generale, la copia di programmi, ricette e parametri. Finché la macchina gira, il backup sembra un doppione inutile. Il giorno in cui una scheda si guasta o un parametro viene sovrascritto, diventa l'unica cosa che conta.
+
+A dicembre il backup costa dieci minuti e si fa a mente fredda: programmi, ricette di pallettizzazione in uso, parametri degli assi, schermate di configurazione. Lo salvo in due posti, uno dei quali fuori dal reparto, e annoto data e versione. Annotare la versione è il dettaglio che fa la differenza, perché un backup senza data è un file tra tanti e a gennaio, sotto pressione, si finisce per ricaricare quello sbagliato con grande sicurezza.
+
+Lo stesso vale per le modifiche fatte durante l'anno e mai documentate. Se a ottobre qualcuno ha cambiato una quota di deposito per far funzionare un formato nuovo, dicembre è il momento di scriverlo dove lo troverà chi riaccende. Non serve un documento formale: serve una riga chiara, con data e motivo, nel posto dove si guarda davvero.
+
+## Chiudere bene per riaprire in fretta
+
+Alla fine la chiusura di dicembre si riassume in una frase: lasciare alla persona di gennaio — che spesso siamo noi, ma con due settimane di distanza e la testa altrove — una macchina in stato noto, pulita, provata e documentata. Niente di eroico. Le liste lunghissime che circolano in rete hanno il difetto di trattare ogni macchina come se fosse uguale; io preferisco una lista corta, specifica per quella cella, con le voci che negli anni hanno davvero fatto la differenza su quella linea.
+
+Un'ultima cosa, che ho imparato sbagliando: la prova finale va fatta prima di spegnere, non dopo le feste. Un ciclo completo a vuoto e, se possibile, un pallet di prova con il formato più comune. Se la macchina chiude l'anno funzionando e lo abbiamo visto con i nostri occhi, a gennaio qualunque anomalia è una novità da indagare, non un dubbio da ricostruire. Ed è esattamente da lì che riparte il lavoro di riaccensione, con la sua checklist e i suoi controlli a freddo.
+
+## Domande che mi fanno spesso sul fermo di fine anno
+
+**Quanto tempo serve per chiudere bene un pallettizzatore cartesiano?**
+Per la parte di chiusura vera e propria, mezza giornata ben organizzata basta nella maggior parte dei casi: pulizia, ispezioni, lubrificazione, backup, prova finale. Se emergono interventi meccanici importanti, meglio programmarli con ricambi e collaudo inclusi che improvvisarli l'ultimo giorno.
+
+**È meglio lasciare la macchina alimentata o spegnerla del tutto?**
+Dipende dalla macchina e da quanto dice il manuale: alcune elettroniche preferiscono restare alimentate, altri impianti vanno depressurizzati e isolati. La regola è seguire le indicazioni del costruttore per quel modello, non l'abitudine del reparto.
+
+**Cosa controllo per primo alla ripartenza di gennaio?**
+Stato visivo della cella, sensori puliti e coerenti in diagnostica, pressione aria, poi corse lente a vuoto ascoltando gli assi. Solo dopo, il primo ciclo completo con un formato noto e già collaudato a dicembre.
+
+**Il backup va fatto anche se non è cambiato niente durante l'anno?**
+Sì, perché «non è cambiato niente» di solito significa che nessuno ricorda cosa è cambiato. Il backup di dicembre fotografa lo stato reale con cui la macchina ha chiuso l'anno, ed è quello che serve se a gennaio qualcosa non torna.
