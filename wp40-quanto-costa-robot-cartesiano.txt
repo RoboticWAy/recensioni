@@ -1,0 +1,85 @@
+![Pallettizzatore cartesiano in campo largo in magazzino: portale, recinzioni gialle e rulliera, tutto quello che sta intorno alla macchina entra nel prezzo](https://roboticway.github.io/recensioni/pallettizzatore-cartesiano-campo-largo-prezzo.jpg)
+
+*Pallettizzatore cartesiano in campo largo in magazzino: portale, recinzioni gialle e rulliera, tutto quello che sta intorno alla macchina entra nel prezzo*
+
+
+La domanda arriva sempre uguale, di solito al telefono, di solito prima di qualsiasi dato: quanto costa un robot cartesiano? E la risposta onesta, quella che fa sbuffare chi chiama, è che la domanda così com'è non ha risposta. Non perché il prezzo sia un segreto, ma perché «robot cartesiano» è il nome di una famiglia, non di una macchina. Dentro quella famiglia ci sta il portale che pallettizza cartoni in un magazzino e ci sta la macchina multi-asse su misura che asservisce un centro di lavoro. Chiedere il prezzo del cartesiano è come chiedere il prezzo di un furgone: dipende da cosa deve portare, dove deve andare e cosa gli metti intorno.
+
+Un ordine di grandezza, però, si può dare, ed è pubblicato: un portale standard per la pallettizzazione parte da poche decine di migliaia di euro, una macchina custom multi-asse per asservimento può superare i 150.000 euro. Tra quei due estremi non c'è un listino, ci sono sei fattori. Sono quelli che spostano il preventivo, e sono gli stessi che devi controllare quando due offerte, sulla carta per la stessa macchina, differiscono di un terzo.
+
+**Il conto in sei righe:**
+- Le corse decidono quanta struttura compri: ogni metro in più è acciaio, guide, cavi e rigidezza da recuperare.
+- La portata si calcola con testa e margine inclusi, non sul solo collo.
+- Assi e configurazione cambiano la macchina, non solo la scheda tecnica.
+- Velocità e precisione si pagano sul ciclo reale, non sui massimi di targa.
+- Formati e testa di presa definiscono quanto la macchina è standard o su misura.
+- Integrazione, sicurezza e messa in servizio sono parte del prezzo, anche quando non sono nella prima riga del preventivo.
+
+## 1. Le corse: quanta macchina stai comprando
+
+Il primo fattore è il più banale e il più sottovalutato: quanto deve viaggiare la macchina. Un [robot a coordinate cartesiane](https://it.wikipedia.org/wiki/Robot_a_coordinate_cartesiane) muove il carico lungo assi lineari perpendicolari, e ogni asse è una struttura con guide, trasmissione, motore e catena portacavi. Allunghi la corsa e allunghi tutto: più materiale, montanti più robusti per tenere la flessione sotto controllo, cavi più lunghi, fondazioni e ancoraggi più impegnativi.
+
+Attenzione però a quali corse dichiari. Contano le **corse utili**, cioè la distanza reale tra il punto di prelievo più lontano e il punto di deposito più lontano, con il margine per la testa e per l'errore di posizionamento del pallet. Ho visto preventivi gonfiati da corse chieste «per sicurezza», mezzo metro in più su ogni asse, che poi in produzione non sono mai servite e intanto hanno pagato rigidezza e inerzia per anni. La corsa in più costa poco in fase d'ordine, dicono alcuni. Vero solo a metà: costa poco in euro, costa parecchio in comportamento della macchina. E il contrario è peggio: allungare un asse in retrofit, a linea già installata, è l'operazione che nessuno vuole firmare.
+
+Il metro, prima del preventivo, resta lo strumento più economico che conosco. Misuri l'area vera, pallet, nastri e zone di scarto inclusi, e quel numero entra in specifica. Il resto è letteratura.
+
+## 2. La portata: il collo è solo una parte del carico
+
+Secondo fattore: quanto deve sollevare, e qui casca quasi tutti. La **portata utile** non è il peso del collo. È collo più testa di presa completa, più tubi e cavi che si muovono con lei, più un margine del 20-30% che serve a coprire accelerazioni, frenate e il giorno in cui il cartone arriva più pesante del solito. Se dichiari il solo collo, il costruttore dimensiona su quel numero, e la macchina nasce già al limite: guide e trasmissioni di una taglia più piccola, motori tirati, e in avviamento qualcuno abbassa le accelerazioni per far smettere le vibrazioni. Il prezzo era più basso. Il ciclo, anche.
+
+È per questo che dico sempre che [il prezzo di un cartesiano si legge nelle corse e nella portata, non nel nome della macchina](https://assilineari.it/robot-cartesiano/): due portali con la stessa area di lavoro e portate diverse sono due strutture diverse, con sezioni, guide e motorizzazioni diverse. La taglia si sceglie sul carico totale vero, testa compresa. Chi salta questo passaggio non risparmia: rimanda la spesa al primo fermo.
+
+## 3. Assi e configurazione: due, tre, quattro non sono taglie
+
+Terzo fattore: quanti assi e in che architettura. Un 2 assi copre un piano, un 3 assi aggiunge la verticale e copre il volume, un 4 assi aggiunge quasi sempre una rotazione per orientare il collo. Ogni asse in più è un gruppo completo da comprare, cablare, programmare e mantenere, e in più toglie rigidezza all'insieme. L'asse comprato «nel caso serva» è la voce più cara che conosco, perché si paga tre volte: all'acquisto, in precisione e in ore di collaudo. Ne ho scritto a parte, perché [quanti assi servono davvero](https://robotcartesiani.wordpress.com/2026/10/12/robot-cartesiano-a-2-3-o-4-assi-quanti-ne-servono-davvero/) è una domanda che si risponde sul ciclo, non sull'ansia.
+
+Conta anche l'architettura: a sbalzo o a portale. A parità di assi, il portale con la traversa sostenuta alle due estremità è più ingombrante e costa di più in struttura, ma è rigido sulle corse lunghe e sui carichi seri. Lo sbalzo è compatto ed economico finché carico e corsa restano contenuti. Confrontare il prezzo di uno sbalzo con quello di un portale senza dichiarare carico e corsa è un confronto che non significa niente, eppure nei fogli di confronto tra offerte succede di continuo.
+
+## 4. Velocità e precisione: si pagano sul ciclo, non sulla targa
+
+Quarto fattore: quanto deve andare veloce e quanto deve essere precisa, ma dette bene. La velocità massima di targa è il numero che si confronta nelle brochure e quasi mai quello che decide la cadenza. Sulle corse reali del fine linea contano accelerazione e decelerazione, e il **tempo ciclo reale** sul tuo percorso, con i tuoi pesi, posa e rilascio inclusi. Una macchina con motori e azionamenti più generosi costa di più proprio lì, nelle rampe, dove la scheda tecnica quasi non guarda. Se vuoi approfondire, [corsa, portata e velocità vanno letti insieme](https://robotcartesiani.wordpress.com/2026/10/14/robot-cartesiano-guida-ai-parametri-di-targa-corsa-portata-velocita/), mai come tre massimi separati.
+
+Stesso discorso per la ripetibilità. Pallettizzare cartoni chiede una precisione, asservire un centro di lavoro ne chiede un'altra, di un ordine di grandezza diverso. Specificare più precisione del necessario è il modo più rapido per pagare il doppio senza motivo: guide di classe superiore, struttura più rigida, tarature più lunghe. E specificarne meno del necessario si paga in posa che deriva e pallet che vengono su storti. Il numero giusto è quello del tuo processo, dichiarato con le sue condizioni: a che carico, a che velocità, dopo quanto riscaldamento.
+
+## 5. Formati e testa: dove la macchina smette di essere standard
+
+Quinto fattore: cosa la macchina deve prendere e in quanti formati. Un conto è un collo unico, sempre uguale, con una testa semplice. Un altro conto sono formati che cambiano, colli instabili, interfalde da gestire, pallet da prelevare e riposizionare. Ogni variante aggiunge sensori, attuatori, ricette di programma e tempo di messa a punto. È qui che la macchina standard diventa macchina su misura, ed è qui che i preventivi iniziano a divergere davvero, perché ogni costruttore include un perimetro diverso.
+
+La domanda da fare, in questa fase, non è «quanto costa la testa» ma «cosa succede il giorno in cui arriva un formato nuovo». Se la risposta è una ricetta da caricare, hai comprato flessibilità. Se la risposta è una testa nuova da progettare, hai comprato un vincolo. Entrambe le scelte possono essere giuste, purché siano scelte, non scoperte.
+
+## 6. Integrazione, sicurezza e messa in servizio: il prezzo intorno alla macchina
+
+Sesto fattore, quello che nelle prime telefonate non nomina nessuno: tutto quello che sta intorno. L'**integrazione in linea** significa interfacce con nastri e rulliere, segnali scambiati con il PLC di linea, protezioni perimetrali e cancelli interbloccati, valutazione dei rischi e documentazione, installazione, collaudo in sito, formazione di chi la macchina la userà ogni turno. In una cella completa la macchina è solo una parte del conto, e spesso nemmeno la più grande: chi confronta due preventivi deve prima allineare il perimetro, voce per voce, altrimenti sta confrontando una macchina con una cella e chiamando la differenza «sconto».
+
+Qui si annida anche la personalizzazione vera: layout stretto che chiede montanti su misura, altezze vincolate dal capannone, interfacce dati verso i sistemi di stabilimento, finiture per ambienti difficili. Ogni vincolo del tuo reparto che la macchina standard non prevede diventa progettazione, e la progettazione si paga. Non è un difetto dei costruttori: è la differenza tra comprare un prodotto e comprare una soluzione che entra nel tuo layout senza chiedere alla linea di spostarsi.
+
+## Come leggere due preventivi senza farsi fregare
+
+Quando hai due offerte sul tavolo e una costa un terzo in meno, prima di festeggiare fai tre controlli. Primo: le corse dichiarate sono le stesse, utili e non totali? Secondo: la portata include testa e margine, o è il solo collo? Terzo: il perimetro include integrazione, sicurezza, installazione e collaudo, o si ferma alla macchina franco fabbrica?
+
+| Voce da allineare | Domanda da fare | Segnale d'allarme |
+|---|---|---|
+| Corse | Utili o totali, con testa montata? | Corsa lunga sulla carta, area reale più corta |
+| Portata | Include testa, tubi, cavi e margine? | Portata pari al peso del collo |
+| Assi e architettura | Stesso numero di assi, stessa struttura? | Sbalzo confrontato con portale |
+| Ciclo | Tempo ciclo simulato sul mio percorso? | Solo velocità massima di targa |
+| Formati | Cosa succede con un formato nuovo? | Risposta vaga o rimandata |
+| Perimetro | Integrazione, sicurezza e collaudo inclusi? | Macchina franco fabbrica contro cella completa |
+
+Se le risposte allineano le voci e la differenza resta, allora è una differenza vera e puoi decidere sul merito: assistenza, ricambi, tempi di consegna, fiducia in chi ti seguirà dopo la firma. Se le voci non si allineano, il preventivo più basso quasi mai è il più economico: è solo quello che ha lasciato fuori più cose, e le cose lasciate fuori tornano, di solito durante l'avviamento, quando costano il doppio e il tempo non c'è.
+
+Ora tocca a voi: nell'ultimo preventivo che avete ricevuto, le sei voci qui sopra sono scritte una per una, o c'è un numero solo con il nome della macchina sopra? Se c'è un numero solo, non avete un prezzo. Avete un titolo.
+
+- Andrea Milan
+
+## Domande frequenti
+
+**Quanto costa un robot cartesiano industriale?** Come ordine di grandezza pubblicato, un portale standard per la pallettizzazione parte da poche decine di migliaia di euro, mentre una macchina custom multi-asse per asservimento può superare i 150.000 euro. In mezzo decidono corse, portata, assi, ciclo, formati e perimetro di integrazione.
+
+**Perché due preventivi per lo stesso robot cartesiano differiscono tanto?** Quasi sempre perché non includono le stesse cose: corse dichiarate diverse, portata calcolata con o senza testa e margine, architettura a sbalzo o a portale, e soprattutto perimetro diverso tra macchina sola e cella completa con sicurezza, integrazione e collaudo.
+
+**Conviene comprare corse più lunghe per il futuro?** Quasi mai. La corsa in più si paga subito in struttura, rigidezza e inerzia, per un futuro che di solito arriva con specifiche diverse da quelle immaginate. Si dimensiona sull'area reale misurata, con il margine per testa e posizionamento pallet.
+
+**La portata dichiarata include la testa di presa?** Deve includerla, insieme a tubi, cavi e un margine del 20-30% sopra il carico totale. Se il preventivo dichiara la portata pari al peso del collo, la macchina nasce al limite e il ciclo reale ne risentirà.
+
+**Cosa incide di più sul prezzo finale?** Dipende dal caso, ma in una cella completa integrazione, sicurezza, installazione e messa in servizio pesano quanto la macchina e a volte di più. Per questo il confronto tra offerte va fatto a perimetro allineato, voce per voce.
