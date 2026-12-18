@@ -1,0 +1,52 @@
+# Pallettizzatore automatico: il giro lento prima del fermo di fine anno
+
+
+L'ultimo turno prima di Natale ha un suono tutto suo. La linea rallenta, qualcuno svuota l'ultimo pallet, qualcun altro cerca già le chiavi della macchina nel parcheggio. È esattamente in quel momento che un **pallettizzatore automatico** si gioca il primo turno di gennaio. Non a gennaio, quando tutti guardano il pannello con l'aria di chi spera. Prima.
+
+Ho visto riavvii andati storti per cose banali: un sensore sporco di polvere di cartone, una baia lasciata con un pallet storto, aria compressa con condensa accumulata in dieci giorni di fermo. Niente di eroico. Solo il conto di un saluto troppo frettoloso alla macchina, l'ultimo venerdì dell'anno.
+
+Per questo, prima di spegnere, faccio [il giro lento prima di spegnere che salva il primo turno di gennaio](https://and-meelan.tumblr.com/post/835784481786003456/il-7-gennaio-di-qualche-anno-fa-sono-entrato-in-un). Dieci, quindici minuti. Non è una revisione generale e non sostituisce il piano di **manutenzione preventiva** del costruttore: è il modo per non lasciare alla pausa il compito di trasformare un dettaglio in un guasto.
+
+## Prima si guarda, poi si tocca
+
+Il giro comincia a macchina ferma e con le protezioni al loro posto. Guardo le baie: pallet vuoti in squadra, niente tavole rotte nel magazzino, nessun collo dimenticato dove non dovrebbe stare. Guardo il pavimento sotto la traversa, perché le macchie raccontano. Olio dove ieri non c'era, polvere accumulata in un angolo preciso, un cavo che sfrega dove non dovrebbe sfregare.
+
+Poi salgo con gli occhi lungo il portale. Le **guide lineari** non devono essere lucide da vetrina, devono essere pulite e con il velo di lubrificante giusto. Se vedo grasso vecchio impastato di polvere, quello non è più lubrificazione: è pasta abrasiva in attesa di gennaio. Pulire prima di ingrassare, sempre. Ingrassare sopra lo sporco è il modo più rapido per farlo entrare dove non deve.
+
+Un inciso fuori tema, ma non troppo: la stessa regola vale per la bicicletta lasciata in garage tutto l'inverno. La catena non si salva con l'olio nuovo sopra la sabbia vecchia.
+
+## Cremagliera, pignone e il rumore che cambia
+
+Sulle corse lunghe il **robot cartesiano** lavora quasi sempre con **cremagliera e pignone**. Prima del fermo lungo vale la pena percorrere la corsa a velocità ridotta e ascoltare. Il rumore deve essere regolare dall'inizio alla fine. Un punto in cui il carrello esita, sempre allo stesso metro, racconta qualcosa: un dente segnato, un giunto tra spezzoni di cremagliera, sporco compattato dove nessuno guarda mai.
+
+Non serve smontare mezza macchina il 23 dicembre. Serve segnare il punto, fotografarlo, scriverlo sul registro. A gennaio, con la produzione che preme, nessuno si ricorda «quel rumore strano vicino alla seconda baia». La foto invece se lo ricorda benissimo.
+
+Lo stesso vale per la catena portacavi. Dieci giorni ferma nella stessa posizione non la rovinano, ma se un tratto è già segnato o un cavo è tirato, il primo ciclo a pieno regime lo troverà. Meglio trovarlo noi, a velocità di prova.
+
+## Aria, sensori e le piccole bugie del pannello
+
+Se la cella usa aria compressa, il fermo lungo è il momento della condensa. Scaricare il filtro, controllare che la pressione a riposo sia quella attesa, ascoltare eventuali sibili a linea ferma. Un raccordo che perde poco, in produzione si perde nel rumore generale. Nel silenzio dell'ultimo turno si sente benissimo.
+
+I sensori vanno puliti e provati uno a uno, non fidandosi del verde sul pannello. Fotocellule con un velo di polvere, finecorsa con il rullo segnato, lettori che leggono «quasi sempre»: in un turno normale sono microfermi, al riavvio diventano la mattinata persa a inseguire un allarme che va e viene.
+
+E poi le protezioni. Interblocchi, cancelli, pulsanti di emergenza: provati davvero, uno per uno, prima di chiudere. Non perché gennaio sia più pericoloso di dicembre. Perché al riavvio ci sarà gente rientrata dalle ferie, magari un operatore nuovo, e la macchina deve essere leggibile e sicura dal primo minuto, non dal secondo turno.
+
+## Come lascio la macchina, così la ritrovo
+
+La posizione in cui si lascia il portale conta più di quanto sembri. Io lo lascio in una posizione neutra, non a fine corsa contro un battuta, con l'asse verticale in una quota che non tenga tutto il peso appeso allo stesso punto per dieci giorni. Le ricette restano quelle dell'ultimo formato buono, e sul registro scrivo quale formato era, con quale schema e con quale pallet. Sembra burocrazia. A gennaio è la differenza tra ripartire e ricostruire.
+
+Se in linea restano colli o pallet semilavorati, meglio che siano una scelta dichiarata e non una dimenticanza. Il pallet a metà, lasciato «tanto lo finiamo a gennaio», a gennaio nessuno sa più con quale schema era partito.
+
+## Il riavvio è una sequenza, non un pulsante
+
+Quando si riaccende, l'ordine conta. Prima l'ispezione visiva, poi i servizi — aria, alimentazioni, quadro — poi le prove di sicurezza, poi i movimenti a vuoto a velocità ridotta su tutta la corsa, e solo alla fine i cicli di prova con i colli veri. Saltare i passaggi perché «tanto a dicembre funzionava» è il modo classico per trasformare un fermo programmato in un fermo non pianificato.
+
+I primi pallet vanno guardati, non contati. Primo strato in squadra, schema rispettato, carico stabile. Se il primo pallet esce storto, il problema non è il pallet: è qualcosa che la pausa ha spostato, sporcato o allentato, e va trovato prima di salire di cadenza.
+
+Dipende dalla macchina, dal prodotto e da quanto è lungo il fermo, certo. Un weekend non è una chiusura di due settimane e una cella in ambiente polveroso non è una cella pulita. Ma la logica resta: il fermo di fine anno non è tempo morto, è manutenzione che si può fare con calma, senza la linea che chiama.
+
+C'è anche una questione di persone, che nei manuali non sta. Chi riavvia a gennaio magari non è chi ha spento a dicembre. Una pagina di registro scritta bene — formato, schema, posizione del portale, anomalie segnate con la foto — è il passaggio di consegne tra due turni separati da due settimane. Senza, il secondo turno eredita solo dubbi.
+
+Alla fine il giro lento costa un quarto d'ora e una pagina di registro. Il riavvio improvvisato costa una mattinata, a volte di più. Tra i due conti, da anni, scelgo il primo.
+
+— Andrea Milan
