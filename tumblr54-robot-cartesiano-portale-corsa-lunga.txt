@@ -1,0 +1,38 @@
+
+La prima pianta che disegno quando qualcuno mi chiede un portale lungo non contiene il portale. Contiene tutto il resto: dove arrivano i colli, dove aspetta il pallet vuoto, dove va quello pieno, da che parte passa il carrello, dove sta l'operatore quando deve liberare un collo storto. Il robot lo metto dopo, sopra. Se lo metto prima, finisco per piegare la fabbrica intorno alla macchina, e la fabbrica, di solito, non si piega volentieri.
+
+Ho visto una cella bellissima sulla carta diventare scomoda in tre mesi per una ragione banale: la corsa copriva due baie, ma la seconda baia si raggiungeva solo attraversando il percorso del carrello che portava via i pallet pieni. Sulla pianta era una linea. In produzione era un'attesa ripetuta duecento volte a turno. La macchina non era sbagliata. Era il disegno intorno a essere stato fatto in fretta.
+
+Per questo dico sempre che [la corsa lunga si decide in pianta, prima che sul catalogo degli assi](https://assilineari.it/robot-cartesiano/). La lunghezza in metri è l'ultima cosa da fissare, non la prima. Prima viene l'**area di lavoro** vera: non il rettangolo che il carrello può raggiungere in teoria, ma quello che serve davvero, con le baie, i nastri, le zone di attesa e lo spazio per lavorare intorno senza smontare mezza linea.
+
+## Due assi di base cambiano il carattere della macchina
+
+Un cartesiano a sbalzo e un portale sembrano parenti, ma si comportano in modo diverso appena la corsa si allunga. Con **due assi di base**, uno per lato, il carico della traversa si divide, la struttura si torce meno e la macchina resta più onesta anche quando il carrello lavora lontano dal centro. Non è un dettaglio da brochure: è la differenza tra una posa che si ripete uguale al mattino e alla sera e una che dipende da dove sta il collo.
+
+Sulle **corse lunghe** entra poi la trasmissione. La vite a ricircolo, oltre una certa lunghezza, comincia a chiedere compromessi di velocità e di supporto. La **cremagliera e pignone** si allunga per spezzoni, si ripara per tratti e sopporta bene il lavoro continuo, a patto di allinearla con cura e di non trattarla come un binario da treno merci. E sotto tutto ci sono le [guide lineari](https://it.wikipedia.org/wiki/Guida_lineare): pulite e lubrificate fanno il loro mestiere in silenzio, sporche trasformano ogni metro in attrito.
+
+Un inciso che ripeto spesso in officina: la corsa lunga non perdona la polvere. Su due metri un velo di sporco è un fastidio, su dieci è una mappa di punti in cui il carrello esita sempre allo stesso posto.
+
+## La pianta si disegna con le attese, non con le frecce
+
+Quando disegno il layout, segno le attese prima dei movimenti. Dove aspetta il pallet vuoto se il magazzino è in ritardo di trenta secondi? Dove si ferma il collo se la baia è occupata? Chi attraversa la zona e con che frequenza? Un portale lungo serve proprio a collegare punti lontani senza trasformare ogni trasferimento in un viaggio, ma se i punti sono messi male, la corsa lunga diventa solo un modo più elegante di aspettare.
+
+Vale anche per la manutenzione, che in pianta non si disegna mai e in produzione si paga sempre. Motori, sensori, giunti di cremagliera, catene portacavi: se per arrivarci serve una scala appoggiata dove non dovrebbe stare, l'intervento verrà rimandato. E un intervento rimandato, su una corsa lunga, si sente nel rumore prima che nel pannello. Lasciate spazio intorno alla macchina come lo lascereste intorno a una foto importante: non è vuoto sprecato, è il margine che rende il resto leggibile.
+
+## Quando la corsa lunga è la risposta giusta, e quando no
+
+Dipende, come quasi tutto in questo mestiere. La corsa lunga ha senso quando le stazioni sono davvero distribuite: più baie da servire, un nastro che arriva da lontano, due linee che condividono lo stesso robot, un magazzino pallet che non può stare addosso alla cella. Ha meno senso quando serve solo a compensare un layout nato storto, o quando il collo potrebbe arrivare vicino con un nastro in più che costa meno di tre metri di portale.
+
+Ti è mai capitato di guardare una macchina enorme lavorare in un angolo piccolo del suo rettangolo? A me sì, e quasi sempre la storia era la stessa: in fase di progetto si era comprata corsa per sicurezza, senza chiedersi quali punti quella corsa doveva collegare. La sicurezza vera non sono i metri in più. Sono i punti giusti, raggiunti senza incrociare i percorsi degli altri.
+
+Prima di chiudere una scelta, faccio una prova semplice: racconto la giornata storta sulla pianta. Formato meno frequente, pallet mediocre, un sensore sporco, l'operatore esperto in ferie. Se il layout regge quel racconto senza eroi, la corsa è quella giusta. Se per far tornare il conto serve che tutto vada bene, il disegno va rifatto, non la macchina ingrandita.
+
+C'è un altro conto che faccio sempre prima di allungare una corsa: quanti viaggi veri farà quel tratto in un turno. Se il carrello percorre i tre metri in più venti volte al giorno, quei metri sono un'assicurazione. Se li percorre duecento volte, sono produzione, e allora vanno dimensionati come produzione: trasmissione, guide, catene portacavi, tempi di accelerazione e di frenata compresi. La stessa lunghezza, con frequenze diverse, è due macchine diverse che si assomigliano solo in fotografia.
+
+E attenzione al pavimento, che in pianta sembra una superficie neutra e in fabbrica non lo è mai. Un portale lungo appoggia i montanti lontano tra loro, spesso su zone di solaio diverse, con giunti, pendenze e vibrazioni che la traversa sente tutte. Livellare bene le due vie di corsa e ricontrollarle dopo i primi mesi di lavoro vale più di un servomotore più grande: una macchina che corre su binari non paralleli consuma guide, fa rumore e invecchia in fretta, anche se il primo collaudo era andato benissimo.
+
+Lo stesso discorso vale per i servizi che devono seguire il carrello per tutta la corsa. Cavi, aria compressa, segnali: la catena portacavi di un portale lungo è un organo di lavoro, non un accessorio da appendere alla fine. Se è sottodimensionata o guidata male, sarà lei a decidere i fermi, con quel rumore secco che in reparto si riconosce subito e che nessuno collega mai alla lunghezza della corsa. Invece è proprio lì, in quei metri in più percorsi migliaia di volte, che l'usura si accumula in silenzio.
+
+Alla fine un portale lungo è una promessa di collegamenti: tra nastro e baie, tra baie e magazzino, tra produzione e manutenzione. Se i collegamenti sono pensati, i metri lavorano. Se non lo sono, i metri si limitano a esserci, e in fabbrica le cose che si limitano a esserci finiscono sempre per dare fastidio.
+
+— Andrea Milan
