@@ -1,0 +1,69 @@
+Una macchina utensile già installata non va sostituita solo perché il carico pezzi è manuale. Prima va capito dove perde tempo. Se il tornio o il centro di lavoro taglia bene, ma resta fermo con il portellone aperto mentre l'operatore scarica il finito, soffia la morsa e carica il grezzo, il problema non è la macchina. È l'attesa tra un ciclo e l'altro. L'asservimento serve a togliere quell'attesa, non a rendere più moderno il reparto per principio.
+
+La distinzione conta, perché in officina vedo spesso partire dal robot e arrivare dopo al processo. Si sceglie il braccio, si guarda la portata, si discute del colore della cella. Poi emergono il grezzo che arriva rovesciato, la pinza che segna il pezzo, il segnale di fine ciclo che la macchina non espone e il buffer troppo piccolo per coprire una pausa. A quel punto il robot c'è, ma la CNC continua ad aspettare.
+
+## Prima misura le ore mandrino perse
+
+Il primo dato non è la velocità del robot. Sono le **ore mandrino** reali della macchina a [controllo numerico computerizzato](https://it.wikipedia.org/wiki/Controllo_numerico_computerizzato). Per una settimana registra tre tempi: lavorazione, cambio pezzo e attesa operatore. Non servono strumenti sofisticati all'inizio, basta non confondere macchina accesa con macchina che taglia. Se il ciclo è lungo e il cambio pezzo pesa poco, automatizzare il carico può dare un ritorno modesto. Se il ciclo è breve, i pezzi sono ripetitivi e l'operatore segue più macchine, pochi minuti persi a ogni giro diventano capacità produttiva vera.
+
+Guarda anche quando avvengono le attese. Pause, cambio turno, controllo del primo pezzo, preparazione attrezzature e fine giornata sono i momenti in cui una cella ben pensata continua a lavorare. Non promettere subito il turno non presidiato: parti dalle ore in cui il reparto è presente ma le mani dell'operatore servono altrove. È un obiettivo più onesto e spesso già sufficiente.
+
+## Retrofit: cosa deve già funzionare sulla CNC
+
+Automatizzare una macchina esistente è possibile quando il processo è stabile. Il pezzo deve entrare in morsa o sul mandrino in posizione ripetibile, il serraggio deve dare un riscontro affidabile e la rimozione dei trucioli non può dipendere dal gesto esperto dell'operatore. Se ogni grezzo richiede un aggiustamento a occhio, il robot ripeterà quell'incertezza più velocemente, non la eliminerà.
+
+Serve poi il dialogo con la macchina. Fine ciclo, portellone, serraggio, allarme e ripresa dopo fermo devono diventare segnali chiari. Il **carico e scarico automatico** è una sequenza di consensi: il robot entra solo quando la macchina è pronta, deposita il pezzo, esce, la macchina serra e riparte. Se un passaggio resta ambiguo, la cella si fermerà proprio quando nessuno la guarda. Chiedi sempre come si riparte dopo un allarme e chi può farlo senza chiamare il fornitore.
+
+La sicurezza va progettata sul layout reale, non aggiunta alla fine. Accessi, protezioni, zone di carico e manutenzione devono convivere con carrelli, attrezzature e passaggio delle persone. Un portale sopra la macchina può lasciare libero il fronte, ma richiede altezza, appoggi e corse compatibili. Un braccio laterale può entrare in spazi irregolari, ma occupa pavimento e chiede una cella leggibile. La scelta non si fa sul catalogo.
+
+## Cartesiano, antropomorfo o cobot
+
+Il robot cartesiano a portale è forte quando il percorso è rettilineo, la corsa è lunga e il pezzo va presentato sempre nello stesso orientamento. Lavora dall'alto, porta il carico sulla struttura e può servire una macchina, due macchine affiancate o una stazione di lavaggio e controllo, se il layout lo consente. È la logica di [scegliere il robot per l'asservimento delle macchine utensili partendo da pezzo, layout e interfaccia CNC](https://assilineari.it/asservimento-macchine-utensili-quale-robot/), non dal nome dell'architettura.
+
+L'antropomorfo conviene quando il pezzo va ruotato, ribaltato o presentato da angolazioni diverse, oppure quando le stazioni sono disposte in modo irregolare. Il cobot ha senso con pezzi leggeri, cicli non tirati e cambi frequenti, purché la valutazione del rischio e la velocità reale siano coerenti con l'applicazione. Per il confronto generale tra geometrie rimando a [cartesiano o antropomorfo, la scelta si fa sul ciclo e non sul braccio](https://myroboticworld.wordpress.com/2026/12/04/cartesiano-o-antropomorfo/), articolo già in indice su questo blog.
+
+Qui il tema non è dichiarare un vincitore. È capire quale movimento ripete la tua officina centinaia di volte. Se il pezzo viaggia da un piano ordinato alla morsa e torna indietro, la traiettoria è lineare. Se deve cambiare orientamento tra due lavorazioni, serve più libertà. Se il lotto cambia ogni giorno e il tempo ciclo è generoso, la flessibilità può valere più della velocità.
+
+## Pinza, presentazione pezzi e buffer
+
+La pinza è metà del progetto. Grezzo e finito possono avere superfici, pesi e punti di presa diversi. Bave, refrigerante e trucioli cambiano l'attrito. Una doppia pinza riduce le entrate in macchina perché porta il grezzo mentre preleva il finito, ma aggiunge peso e ingombro da considerare nella portata utile. La **ripetibilità** che conta è quella del pezzo serrato, non quella dichiarata dal robot senza carico.
+
+Anche la presentazione dei grezzi decide l'affidabilità. Pezzi ordinati su pallet, rastrelliera, vassoio o nastro indicizzato si prelevano in posizione nota. Pezzi sfusi richiedono visione, separazione e gestione degli errori. Non è un divieto, è un costo tecnico da mettere sul tavolo prima. L'automazione più affidabile spesso chiede al processo a monte una cosa semplice: consegnare i pezzi già orientati.
+
+Il **magazzino pezzi** va dimensionato sul tempo che vuoi coprire, non sullo spazio rimasto libero. Quanti grezzi servono per una pausa, un cambio turno o alcune ore senza presidio? Dove vanno i finiti? Cosa succede se un pezzo manca, è rovesciato o viene scartato dal controllo? Un buffer grande con eccezioni non gestite produce solo un fermo più lungo. Un buffer coerente, con sensori e ripresa chiara, trasforma l'attesa in produzione.
+
+## Quando conviene e quando lasciare stare
+
+Conviene valutare l'asservimento quando la macchina è il collo di bottiglia, i pezzi sono ripetitivi, il cambio manuale interrompe spesso il ciclo e l'operatore qualificato è scarso. Conviene anche quando una seconda macchina sembra necessaria solo per recuperare ore perse tra carico, pause e attese. In quel caso la capacità potrebbe già essere in reparto, spenta a intermittenza.
+
+Lascia stare, o rimanda, se i lotti sono molto variabili, il processo richiede aggiustamenti frequenti, la macchina non espone segnali affidabili o il layout non consente accessi sicuri senza stravolgere il reparto. Rimanda anche se nessuno ha misurato le attese: senza quel numero, il preventivo è un'opinione ben impaginata.
+
+Per la progettazione completa della cella ho già dedicato un articolo separato a [come progettare l'automazione di carico e scarico CNC](https://myroboticworld.wordpress.com/2026/07/29/robot-di-asservimento-cnc-macchine-utensili/). Questo pezzo ha uno scopo diverso: decidere se una macchina esistente merita il retrofit e quali condizioni devono essere vere prima di chiedere un'offerta. Separare le due domande evita di comprare una soluzione elegante per un problema non misurato.
+
+## Checklist prima del preventivo
+
+Porta al fornitore il disegno del pezzo, peso di grezzo e finito, tempo ciclo, numero di pezzi per turno, foto del fronte macchina, tipo di morsa o mandrino, segnali disponibili e spazio per il buffer. Aggiungi le eccezioni: pezzo incastrato, soffiatura doppia, controllo dimensionale, cambio attrezzatura. Sono dettagli che l'operatore conosce e che raramente stanno nella richiesta iniziale.
+
+Chiedi poi tre risposte scritte: come avviene la ripresa dopo allarme, quali parti di usura vanno tenute a magazzino e cosa succede quando cambia il lotto. Se le risposte sono vaghe, il progetto non è pronto. Se sono concrete, puoi confrontare architetture e costi sul lavoro vero.
+
+Alla fine la domanda resta semplice: quante ore la tua CNC aspetta le mani di qualcuno? Se sono poche, investi altrove. Se la risposta ti irrita, parti da lì. Il robot giusto è quello che toglie quell'attesa senza crearne una nuova.
+
+## Domande frequenti
+
+### Si può automatizzare una macchina utensile già installata?
+
+Sì, se processo, serraggio, segnali macchina e layout lo consentono. Il retrofit va verificato sul fronte macchina e sulla presentazione dei pezzi, non solo sulla portata del robot.
+
+### Quando conviene un robot cartesiano per asservimento CNC?
+
+Quando percorso e orientamento sono ripetitivi, le corse sono lunghe e lavorare dall'alto libera il fronte macchina. Se il pezzo va riorientato in modo complesso, un antropomorfo può essere più adatto.
+
+### Serve subito il turno non presidiato?
+
+No. Si può partire da pause, cambio turno e attese operatore. Il lavoro senza presidio richiede buffer, gestione eccezioni, controllo pezzo e ripresa allarmi progettati con maggiore rigore.
+
+### Qual è il primo dato da misurare?
+
+Le ore mandrino reali e i minuti di attesa tra un ciclo e l'altro. Senza questa misura non si può stabilire se il carico automatico risolve il collo di bottiglia.
+
+*Andrea Milan*
