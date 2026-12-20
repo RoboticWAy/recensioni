@@ -1,0 +1,47 @@
+# Pallettizzatore automatico: le baie si riempiono prima che il ciclo rallenti
+
+La scena la conosce chiunque abbia passato un turno in fondo a una linea. La macchina compone strati puliti, il ritmo sembra quello giusto, poi il carrellista tarda di quattro minuti, la baia in uscita resta piena e tutto si ferma con i colli ancora in arrivo. Non è un guasto. È il fine linea che presenta il conto di una cosa che in fase di scelta quasi nessuno misura: quanto spazio di respiro ha il sistema tra un pallet finito e quello dopo.
+
+[FOTO IN TESTA: pallettizzatore-automatico-isola-baie-buffer.jpg, alt/didascalia: Isola di pallettizzazione vista dall'alto: baie pallet, rulliere e buffer di accumulo dentro la recinzione del fine linea]
+
+Quando guardo un'isola dall'alto, come nella foto qui sopra, la prima cosa che cerco non è il robot. Cerco dove vanno a finire le cose quando qualcosa si inceppa a valle. Le **baie pallet** sono quel punto: se ce n'è una sola e il pallet pieno non esce, il ciclo successivo non ha dove appoggiare. Se ce ne sono due, la macchina continua a comporre mentre l'operatore svuota l'altra, e quei quattro minuti di ritardo smettono di essere un fermo linea.
+
+## Il buffer non è spazio sprecato
+
+In pianta, un **buffer di accumulo** sembra sempre metri quadri buttati. In produzione è l'esatto contrario: è il cuscinetto che assorbe la differenza tra una linea che produce a ritmo costante e un magazzino che ritira a ritmo suo. I colli arrivano dal [nastro trasportatore](https://it.wikipedia.org/wiki/Nastro_trasportatore) senza chiedere permesso, e se a valle nessuno li prende, da qualche parte devono stare. O stanno in un accumulo pensato, o stanno fermi sul nastro fino a bloccare anche le macchine a monte.
+
+È qui che si capisce la differenza tra una cadenza dichiarata e una cadenza tenuta. I **colli all'ora** veri non li decide il ciclo più veloce della macchina, li decide l'anello più lento della catena in quel turno: cambio pallet, uscita del pieno, rientro del vuoto, operatore che in quel momento sta facendo altro. Chi dimensiona solo sul ciclo compra una macchina veloce dentro un sistema lento. Per questo, quando valuto [il pallettizzatore che tiene il turno quando le baie si riempiono](https://assilineari.it/prodotti/pallettizzatore/), parto sempre dal contorno e arrivo alla macchina per ultimo.
+
+## Una baia o due: la domanda giusta
+
+La domanda non è quante baie servono in astratto. È quanto tempo passa, nel vostro turno peggiore, tra pallet finito e baia di nuovo libera. Se il ritiro è immediato e presidiato, una baia basta e avanza. Se il carrello serve tre linee, se di notte l'organico si dimezza, se il magazzino chiude un'ora prima della produzione, la seconda baia non è un lusso: è la differenza tra produrre e aspettare.
+
+C'è anche il rovescio, e vale la pena dirlo. Due baie occupano pianta, allungano le corse e chiedono una gestione delle ricette più attenta, perché lo **schema di pallettizzazione** deve sapere sempre quale baia sta ricevendo e con quale formato. Su linee con un solo prodotto e ritiro puntuale, quella complessità non si ripaga. Il punto non è avere più ferro, è avere il ferro giusto per il proprio disordine reale.
+
+## Il cambio formato passa dalle baie
+
+Chi fa molti formati lo sa: il **cambio formato** non finisce quando la ricetta nuova è caricata. Finisce quando il primo pallet del formato nuovo esce dalla baia senza che nessuno abbia dovuto svuotare a mano quello precedente. Se le baie sono pensate bene, un formato chiude su una baia mentre l'altro parte sull'altra, e la linea non sente quasi niente. Se la baia è una, ogni cambio è una piccola trattativa tra produzione e magazzino, con i colli del formato nuovo già in arrivo sul nastro.
+
+Lo stesso vale per le interfoglie e per i pallet vuoti. Sembrano dettagli da magazziniere, invece sono le tre cose che più spesso fermano un'isola che sulla carta era dimensionata giusta: pallet vuoti che non arrivano, interfoglie finite, pieno che non esce. Nessuna delle tre dipende dalla velocità del robot. Tutte e tre dipendono da come è disegnato il contorno.
+
+## Layout: le corsie contano quanto le corse
+
+Un altro errore che vedo spesso è disegnare l'isola pensando solo alle corse della macchina e lasciare le corsie del carrello a quello che resta. Poi il carrellista deve fare manovre in uno spazio pensato per un pedone, rallenta a ogni ritiro, e il ritardo si scarica sulle baie. Il layout va disegnato al contrario: prima i percorsi di chi entra ed esce con i pallet, poi la macchina nel mezzo. Sembra banale, ma in pianta le due cose si contendono gli stessi metri, e chi vince in fase di progetto decide chi perde in produzione.
+
+Lo stesso ragionamento vale per gli accessi di manutenzione. Se per raggiungere un sensore o una fotocellula bisogna entrare in cella fermando tutto, ogni piccolo intervento diventa un fermo lungo, e gli interventi piccoli si rimandano finché non diventano guasti veri. Un'isola ben disegnata lascia raggiungere le parti che si sporcano e si starano senza smontare mezza recinzione. Non è eleganza progettuale: è tempo di fermo evitato, turno dopo turno, per anni.
+
+E poi c'è la luce, che nessuno mette mai in specifica. Le baie in ombra, con il pallet pieno che copre la fotocellula di presenza, generano quei falsi segnali che fanno perdere mezz'ore a cercare un guasto che non esiste. Dettagli da elettricista di reparto, certo. Ma il fine linea è fatto di dettagli da elettricista di reparto, e chi li ignora in progetto li paga in produzione con gli interessi.
+
+## Quando il contorno è già stretto
+
+Non sempre si parte da zero. Molte isole nascono in spazi ricavati, tra una colonna e un soppalco, e il contorno ideale semplicemente non ci sta. In quei casi la risposta non è arrendersi alla baia singola e ai fermi: è spostare il respiro dove c'è posto. Un accumulo colli più lungo a monte, una rulliera di uscita che porta il pieno fuori dalla cella prima del ritiro, un magazzino pallet vuoti alimentato dall'esterno invece che dall'operatore. Ogni metro guadagnato nel punto giusto vale più di un secondo risparmiato sul ciclo.
+
+Ho visto linee recuperare più pallet a turno allungando una rulliera che cambiando macchina. E ho visto macchine nuove, velocissime, rendere meno delle vecchie perché il contorno era rimasto quello di prima. La morale è scomoda per chi vende macchine, ma è quella che vedo in reparto: il sistema si dimensiona intero o non si dimensiona affatto.
+
+## Cosa misurare prima di decidere
+
+Prima di scegliere una configurazione, io faccio misurare quattro cose per una settimana, senza strumenti strani: tempo medio di svuotamento baia, ritardo peggiore del ritiro, numero di cambi formato per turno e minuti di fermo attribuibili al contorno e non alla macchina. Con quei numeri in mano, la scelta tra una e due baie smette di essere un'opinione e diventa un conto. E spesso il conto dice che il problema non era la cadenza: era che il sistema non aveva dove respirare.
+
+Un'ultima cosa, piccola ma vera. Quando visito un'isola che funziona, l'operatore non corre. Cammina, guarda, ogni tanto tocca qualcosa. Quando l'operatore corre, quasi sempre non è la macchina a essere lenta: è il contorno a essere stretto. Le baie, il buffer e i percorsi del carrello sono la parte noiosa del progetto, quella che non finisce nelle brochure. Sono anche la parte che decide se a fine turno i pallet sono quelli promessi.
+
+— Andrea Milan
