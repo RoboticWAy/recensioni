@@ -1,0 +1,43 @@
+[TITOLO — da impostare in dashboard: Pallettizzazione robotizzata: cadenza sostenuta, non di picco]
+
+[FOTO — assets/pallettizzazione-robotizzata-portale-cremagliera-cadenza.jpg (Foto 16 portale-cremagliera-corsa-lunga.jpg, sostituita 21/12 per collisione con WP41), alt e didascalia in scheda.md; stessa foto in evidenza ove Tumblr lo consente]
+
+Vi è mai capitato di guardare una macchina lavorare benissimo per dieci minuti e poi, a fine turno, scoprire che i pallet chiusi erano meno del previsto? A me sì, più di una volta. E quasi mai era colpa del robot. Il robot, in quei dieci minuti, faceva esattamente quello che prometteva. Il problema stava nelle altre ore: quelle in cui i colli arrivavano a strappi, il pallet vuoto tardava, qualcuno liberava un collo girato male e la linea a monte si fermava per un motivo che col pallettizzatore non c'entrava niente.
+
+È da lì che nasce la distinzione che ripeto a chiunque mi chieda «quanti colli all'ora fa?». La cadenza di picco è una fotografia: il ciclo migliore, col formato migliore, nelle condizioni migliori. La cadenza sostenuta è il film intero, dall'inizio alla fine del turno, con dentro tutto quello che in produzione succede davvero. Sono due numeri diversi, e confonderli è il modo più rapido per comprare una macchina giusta per la brochure e sbagliata per il reparto.
+
+Per questo, quando devo ragionare su una cella nuova, dico sempre che [la cadenza che regge un turno intero si sceglie prima della macchina](https://assilineari.it/guida-pallettizzatore/). Prima si capisce come lavora la linea, poi si decide che robot ci vuole. Al contrario si finisce per inseguire un numero di targa che in reparto non si vedrà mai, o peggio, per scoprire dopo l'installazione che il collo di bottiglia era altrove fin dall'inizio.
+
+## Il ciclo che conta non è quello che si vede
+
+Il primo inganno sta nei **colli per ciclo**. Una macchina che sposta più colli alla volta sembra, sulla carta, proporzionalmente più veloce di una che ne sposta uno solo. In pratica dipende da come i colli arrivano, da quanto sono regolari, da quanto tempo serve per metterli in posizione prima della presa. Se a monte i colli arrivano distanziati male, il robot aspetta, e l'attesa non compare in nessuna scheda tecnica. Il numero bello resta, la produzione no.
+
+Poi c'è il **tempo ciclo completo**, che è un'altra cosa rispetto al movimento che si ammira in fiera. Il ciclo vero comprende l'avvicinamento, la presa, il trasferimento, la posa, il ritorno e tutte le piccole attese di conferma che la macchina fa per lavorare in sicurezza. E comprende anche i momenti in cui non impila niente: il cambio del pallet pieno con quello vuoto, l'eventuale interfalda da posare, il passaggio da un formato all'altro. Chi misura solo il viaggio del collo sta misurando la parte spettacolare del lavoro, non il lavoro.
+
+Un inciso, perché lo vedo spesso: la velocità massima degli assi è quasi sempre la voce meno interessante della scheda. In una cella di pallettizzazione contano le accelerazioni sopportabili dal carico, la precisione della posa sugli strati alti e la regolarità con cui i colli si presentano. Andare più forte per tre metri e poi aspettare fermi al punto di presa non ha mai chiuso un pallet in più.
+
+## La linea arriva a strappi, il robot no
+
+Il secondo inganno riguarda il modo in cui i colli arrivano. Nessuna linea reale consegna colli come un metronomo. Ci sono raffiche dopo un microfermo a monte, vuoti quando una macchina si riavvia, formati che cambiano e sequenze che si mescolano. Se il pallettizzatore è dimensionato sulla media e non c'è margine, ogni raffica lo mette in affanno e ogni vuoto lo lascia fermo: alla fine del turno la media vera è più bassa di quella promessa, anche se il robot non ha sbagliato un ciclo.
+
+È qui che entra l'**accumulo a monte**, cioè lo spazio in cui i colli possono aspettare senza bloccare chi li produce. Un accumulo ben pensato assorbe le raffiche e copre i momenti in cui la cella è impegnata a cambiare pallet o formato. Non serve a produrre di più in assoluto, serve a non perdere produzione nei momenti storti. Spesso costa meno di un robot più grande e rende di più, perché il problema non era la velocità: era la discontinuità.
+
+Lo stesso vale a valle, anche se se ne parla meno. Se i pallet pieni non escono dalla baia con regolarità, perché l'avvolgitore è occupato o il carrello sta facendo altro, la cella si ferma con il pallet finito in mano. Da fuori sembra un robot lento. Da dentro è una cella che aspetta il resto della fabbrica. Prima di dare la colpa alla macchina, conviene guardare dove si forma la coda: la coda dice quasi sempre dov'è il vero **collo di bottiglia**.
+
+## Sostenuta vuol dire anche a fine turno, a dicembre, col formato scomodo
+
+C'è poi la parte che nessuno mette nel preventivo e tutti pagano in produzione: la **disponibilità di linea**. Microfermi, colli danneggiati, pallet di qualità altalenante, sensori da pulire, cambi formato più frequenti del previsto. Sono le voci che trasformano una cadenza teorica in una cadenza sostenuta, ed è lo stesso ragionamento che sta dietro [l'efficienza complessiva dell'impianto](https://it.wikipedia.org/wiki/Overall_Equipment_Effectiveness): non quanto la macchina può fare in un'ora perfetta, ma quanto fa nelle ore reali, con le fermate reali.
+
+Io, quando posso, chiedo di guardare la giornata storta, non quella buona. Il formato che gira meno volentieri, il turno con meno personale, il periodo dell'anno in cui la linea spinge di più. Se la cella regge quel racconto senza eroi, la cadenza è quella giusta. Se per far tornare i conti serve che tutto vada bene, il conto è sbagliato in partenza, anche se la macchina è ottima.
+
+E attenzione a un equivoco che sento spesso: sostenuta non vuol dire lenta. Vuol dire onesta. Una cella dimensionata sulla cadenza sostenuta può essere velocissima nei momenti in cui serve recuperare, proprio perché ha margine. Il margine non è spreco: è quello che permette di assorbire una raffica, un cambio formato, un pallet mediocre, senza fermare la linea a monte. Chi compra esattamente la cadenza media compra una macchina che è già in ritardo il primo giorno in cui qualcosa va storto. E qualcosa, in fine linea, va storto con una regolarità quasi rassicurante.
+
+## Come la misuro io, prima di parlare di modelli
+
+Il metodo, alla fine, è più semplice di quanto sembri. Conto i pallet chiusi in un turno intero, non i cicli in un minuto buono. Segno dove la cella aspetta e dove invece è la linea ad aspettare la cella. Guardo i formati che passano davvero, con le loro sequenze, e il tempo che oggi si perde nei cambi. Poi confronto quel quadro con la cadenza che serve nei mesi di punta, non solo in quelli tranquilli.
+
+Se da questo giro esce che il limite è il robot, allora si parla di robot: corse, assi, configurazione, baie. Se esce che il limite è l'alimentazione, l'evacuazione dei pallet pieni o la mancanza di accumulo, si sistema prima quello, e il robot si dimensiona dopo, sul flusso vero. In entrambi i casi la decisione migliora, perché nasce dal reparto e non dalla brochure.
+
+La domanda da fare, insomma, non è «quanti colli all'ora fa questa macchina?». È «quanti pallet chiusi, turno dopo turno, con i miei colli e le mie giornate storte?». Chi risponde alla seconda domanda sta comprando produzione. Chi risponde solo alla prima sta comprando un numero. E i numeri, in fine linea, non pallettizzano niente.
+
+— Andrea Milan
