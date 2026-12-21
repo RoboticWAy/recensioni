@@ -1,0 +1,75 @@
+![Pallettizzatore cartesiano a portale in officina: traversa, asse verticale telescopico e cartoni sotto la macchina prima dell'installazione in linea](pallettizzatore-automatico-portale-cartesiano-preventivo.jpg)
+
+*Pallettizzatore cartesiano a portale in officina: traversa, asse verticale telescopico e cartoni sotto la macchina prima dell'installazione in linea*
+
+«Quanto costa un pallettizzatore automatico?» È la domanda che apre quasi ogni telefonata, e quasi sempre arriva prima dei dati che servirebbero per rispondere. Io faccio una cosa che all'inizio spiazza: non rispondo con una cifra. Chiedo cosa deve entrare in quel prezzo. Perché un pallettizzatore automatico non è un oggetto con un cartellino, è un pezzo di fine linea, e il totale cambia a seconda di quanta linea ci metti dentro insieme alla macchina.
+
+Lo dico subito, così non ci giriamo intorno: qui non trovi fasce di prezzo. Le fasce senza perimetro sono il modo più rapido per confrontare male due offerte e scegliere quella che sembra economica solo perché ha lasciato fuori più cose. Quello che trovi sono le **voci di costo** da pretendere scritte, una per una, prima di firmare. Se un preventivo le elenca tutte, il confronto diventa onesto. Se ne manca qualcuna, hai già trovato dove si nasconde la differenza.
+
+## La macchina è solo la prima riga
+
+La prima voce è la macchina in sé: struttura, assi, motorizzazioni, quadro elettrico, pannello operatore, programma con le ricette dei formati. Fin qui, tutto lineare. Il problema comincia quando due costruttori chiamano «pallettizzatore automatico» due perimetri diversi. Uno intende la macchina che compone il pallet e basta, con l'operatore che porta i pallet vuoti e toglie quelli pieni. L'altro intende il ciclo completo senza operatore dedicato: alimentazione dei colli, cambio pallet, evacuazione del pallet finito. Sono due impianti diversi che condividono un nome, e confrontarne i totali senza dichiarare il perimetro non significa niente.
+
+È per questo che ripeto sempre che [quanto costa davvero un pallettizzatore automatico si capisce da cosa il preventivo lascia fuori](https://assilineari.it/prodotti/pallettizzatore/): la riga che manca oggi torna durante l'avviamento, quando la linea è ferma e ogni modifica costa tempo oltre che denaro. Ho visto reparti in cui la macchina era arrivata puntuale e il fine linea no, perché nessuno aveva quotato chi doveva portare via il pallet pieno. La macchina funzionava. Il reparto, un po' meno.
+
+## Le baie e il giro dei pallet
+
+Seconda voce, quella che in foto non si vede mai: il giro dei pallet. Servono baie per il pallet in formazione, spazio per i pallet vuoti in attesa, una via di uscita per quelli pieni che non incroci il percorso dell'operatore a ogni ciclo. Se il cambio pallet deve avvenire senza fermare la linea, entra in preventivo un **magazzino pallet** che alimenta le baie in automatico. Se invece l'operatore resta nel ciclo, quella voce sparisce, ma resta il suo tempo, turno dopo turno. Nessuna delle due scelte è sbagliata in assoluto. È sbagliato scoprirla dopo.
+
+Conta anche che pallet usi davvero. Un bancale nuovo e squadrato si comporta in un modo, un pallet recuperato, con tavole scheggiate e chiodi che sporgono, in un altro. Nel preventivo serio questa cosa è scritta: per quali pallet la macchina è tarata, chi li fornisce durante il collaudo, cosa succede quando arriva il bancale storto. Sembra un dettaglio da magazziniere. In avviamento diventa la differenza tra un ciclo regolare e un operatore che interviene a ogni strato.
+
+## Colli in ingresso, colli in uscita
+
+Terza voce: come i colli arrivano alla macchina e come il pallet finito se ne va. Nastri e rulliere di alimentazione, eventuali tratti di accumulo quando la linea a monte produce a strappi, rulliera di evacuazione, spazio per l'avvolgimento a valle se fa parte del perimetro. Ogni tratto ha una lunghezza, un motore, sensori, e soprattutto un'interfaccia con il resto della linea: chi dice alla macchina che il collo è arrivato, chi le dice che a valle c'è spazio, cosa succede quando a valle si ferma tutto.
+
+Qui il preventivo deve dire anche con quali colli la macchina è stata dimensionata. Un [collo](<https://it.wikipedia.org/wiki/Collo_(logistica)>) non è un'astrazione: ha peso, ingombro, rigidità, e soprattutto ha un formato peggiore, quello che arriva quando la produzione è stanca e i cartoni non sono più quelli da catalogo. Se in specifica c'è solo il formato medio, la cadenza promessa vale per il formato medio. Io chiedo sempre che in offerta siano scritti i formati considerati, comprese le interfalde se vanno gestite tra uno strato e l'altro, perché un foglio da posizionare è un'operazione in più a ogni ciclo, non un accessorio.
+
+## Protezioni, segnali e interfacce
+
+Quarta voce: tutto quello che rende la cella utilizzabile in un reparto vero. Recinzioni perimetrali, cancelli con interblocco, eventuali scanner o barriere dove il layout chiede accessi frequenti, pulsanti di emergenza, documentazione di sicurezza. E poi i segnali: scambio con il PLC di linea, ricette richiamabili da pannello, eventuali interfacce verso i sistemi di stabilimento se vuoi contare i pallet o tracciare i lotti. Ogni interfaccia è lavoro di programmazione e di prova, e va quotata come tale, con scritto chi la fa dal lato della tua linea.
+
+Attenzione a un equivoco che vedo spesso: «predisposto per» non vuol dire «incluso». Predisposto significa che domani si può aggiungere, pagando domani. Se una funzione ti serve dal primo turno, deve stare nel preventivo con il suo prezzo, non in una nota a piè di pagina. Vale per le interfacce dati come per una baia aggiuntiva o per un formato futuro: la predisposizione è una promessa, la voce in offerta è un impegno.
+
+## Installazione, avviamento e collaudo
+
+Quinta voce, quella che separa la macchina franco fabbrica dall'impianto **chiavi in mano**: trasporto, scarico e posizionamento, montaggio, collegamenti elettrici e pneumatici, messa in servizio, taratura sui tuoi formati, collaudo con i tuoi colli e i tuoi pallet, formazione di chi la macchina la userà e di chi la dovrà sbloccare quando si ferma di notte. Sono giornate di tecnici in cantiere, e nel preventivo devono avere un nome e un perimetro: quanti giorni sono inclusi, cosa serve dal tuo lato (spazio libero, alimentazioni pronte, personale presente), cosa succede se il collaudo slitta perché la linea a monte non è pronta.
+
+Il collaudo merita una riga a parte. Collaudare con colli di prova gentili e pallet nuovi dimostra che la macchina si muove. Collaudare con i formati veri, alla cadenza di turno, con il cambio formato fatto dall'operatore e non dal tecnico del costruttore, dimostra che l'impianto lavora. Nel preventivo chiedo che sia scritto come si collauda e con cosa, perché è lì che le promesse di cadenza diventano fatti o restano parole. Se vuoi il ragionamento completo sui fattori che dimensionano la macchina in sé, ne ho scritto a parte parlando di [quanto costa un robot cartesiano, fattore per fattore](https://robotcartesiani.wordpress.com/2026/12/18/quanto-costa-un-robot-cartesiano-i-6-fattori-che-determinano-il-prezzo/): qui il punto è un altro, è il contorno.
+
+## Le esclusioni, scritte in chiaro
+
+Sesta voce, la più onesta di tutte: le esclusioni. Opere civili e ancoraggi particolari, adeguamento delle alimentazioni elettriche, aria compressa se non c'è già, avvolgitore o etichettatura a valle quando restano fuori dal perimetro, smaltimento del vecchio impianto. Un preventivo serio le elenca senza vergogna, perché un'esclusione dichiarata si può quotare a parte e mettere a budget. Un'esclusione taciuta si scopre in cantiere, con la linea aperta e i tempi che stringono.
+
+Chiudo il giro con due voci piccole che pesano dopo la firma: ricambi consigliati da tenere a magazzino e condizioni di assistenza, tempi di intervento inclusi. Non sono il prezzo della macchina, ma sono il prezzo di dormirci sopra tranquilli. Anche qui, scritto è meglio che detto a voce in fiera.
+
+## Come confronto due preventivi, in pratica
+
+Quando ho due offerte sul tavolo faccio una tabella semplice: righe le voci di cui sopra, colonne le offerte, e segno per ciascuna voce se è inclusa, esclusa o non menzionata. Il «non menzionato» è il segnale più importante, perché di solito vuol dire escluso senza dirlo. Solo dopo questa tabella guardo i totali. Se a perimetro allineato una offerta costa meno, è un risparmio vero e si decide sul merito: assistenza, tempi, fiducia. Se il perimetro non è allineato, il totale più basso è solo quello che ha scritto meno righe.
+
+E la domanda da cui siamo partiti? Resta senza una cifra secca, lo so, e capisco la frustrazione. Ma un pallettizzatore automatico quotato bene si riconosce da questo: **installazione e avviamento** hanno un perimetro, le baie e il giro pallet sono disegnati, i formati sono nominati, le esclusioni sono in chiaro. Con quelle righe in mano, il totale smette di essere un'opinione e diventa un conto. Senza, è solo il numero più grande della pagina.
+
+Ora tocca a voi: nell'ultimo preventivo che avete ricevuto, le voci qui sopra ci sono tutte, una per una, o c'è un totale solo con il nome della macchina sopra? Se c'è un totale solo, non avete un prezzo. Avete una scommessa.
+
+- Andrea Milan
+
+## Domande frequenti
+
+### Perché non date una fascia di prezzo per un pallettizzatore automatico?
+
+Perché una fascia senza perimetro confronta cose diverse: macchina sola contro impianto completo, cambio pallet manuale contro ciclo senza operatore, franco fabbrica contro installato e collaudato. Il preventivo serio nasce dai tuoi formati, dalla cadenza di turno e dal layout del reparto, e si legge voce per voce.
+
+### Cosa deve includere un preventivo chiavi in mano?
+
+Macchina, baie e giro dei pallet, trasporti di ingresso e uscita, protezioni e interfacce con la linea, trasporto, montaggio, messa in servizio, collaudo con colli e pallet veri, formazione degli operatori. E le esclusioni scritte in chiaro, così sai cosa resta a carico tuo.
+
+### Il magazzino pallet è sempre necessario?
+
+No. Serve quando il cambio pallet deve avvenire senza fermare la linea e senza operatore dedicato. Se l'operatore resta nel ciclo e la cadenza lo consente, è una voce che si può non comprare, sapendo però che il suo tempo resta nel conto di ogni turno.
+
+### Come capisco se due preventivi sono confrontabili?
+
+Allinea le voci prima dei totali: perimetro del ciclo, baie, trasporti, protezioni, interfacce, installazione, collaudo, formazione, esclusioni. Se una voce è inclusa in un'offerta e non menzionata nell'altra, i totali non sono confrontabili finché quella voce non viene quotata.
+
+### Cosa devo preparare prima di chiedere il preventivo?
+
+Formati e pesi dei colli, compreso il formato peggiore, cadenza reale di turno, tipo di pallet usato, misure e vincoli del reparto, cosa c'è a monte e a valle della macchina. Con questi dati il costruttore quota un impianto; senza, quota un'ipotesi.
