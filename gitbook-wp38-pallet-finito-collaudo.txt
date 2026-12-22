@@ -1,0 +1,63 @@
+# Pallettizzatore cartesiano: il collaudo si fa sul pallet finito, non sul primo collo
+
+Il primo collo posato bene è la parte più facile di un pallettizzatore cartesiano. Arriva pulito, con il cartone nuovo, la ricetta appena caricata e tre persone intorno alla cella che guardano. Poi la linea parte davvero, i colli arrivano con i loro difetti veri, il pallet vuoto tarda, l'operatore cambia formato e la macchina deve continuare a comporre strati uguali al primo anche quando nessuno la sta guardando. È lì che si capisce se l'isola è stata collaudata o soltanto presentata.
+
+Io ho imparato a diffidare delle prove corte. Una dimostrazione serve a mostrare che il portale si muove, che gli assi arrivano dove devono e che la testa prende e rilascia. Un collaudo serve a un'altra cosa: deve far emergere, prima della firma, i problemi che in produzione costerebbero fermi, scarti e pallet da rifare a mano. La differenza non sta nella buona volontà di chi prova la macchina. Sta nei criteri scritti prima, nei campioni scelti male apposta e nel tempo concesso alla prova per diventare noiosa, perché è nella noia ripetuta che i difetti intermittenti si fanno vedere.
+
+Per la parte che riguarda la testa di presa ho già messo in ordine il metodo in [il test sul collo peggiore che separa una dimostrazione da una prova](https://robotcartesiani.wordpress.com/2026/12/15/test-di-presa-come-validare-un-end-effector-prima-dellacquisto/), e qui voglio allargare lo sguardo all'isola intera. Perché un pallettizzatore può prendere benissimo ogni collo e consegnare comunque un pallet brutto: strati che camminano, sporgenze che il film non perdona, ricette che funzionano solo con il formato usato in sala prove. Il pallet finito è il giudice finale, e va guardato da fuori, dopo la filmatura, con gli occhi di chi lo dovrà caricare su un camion.
+
+## Prima della prova: che cosa deve uscire dalla cella
+
+La prima domanda del collaudo non riguarda la macchina, riguarda il risultato. Che pallet deve uscire, con quali formati, con quale schema, con quali tolleranze su sporgenze e allineamento, con quale altezza massima e con quali interfalde. Sembra ovvio, ma in molte trattative lo **schema di pallettizzazione** viene trattato come un disegno da approvare a video, mentre è un impegno fisico: quello schema deve restare in piedi durante il trasporto interno, la filmatura e il carico. Se lo schema prevede incastri e rotazioni, la prova deve comporlo per intero, non fermarsi al primo strato che fa bella figura in fotografia.
+
+Insieme allo schema vanno dichiarati i formati veri, tutti, compresi quelli scomodi che in produzione escono poche volte al mese. Ogni formato porta con sé dimensioni reali misurate sul collo pieno e chiuso, peso, tipo di cartone, modo di chiusura e comportamento quando il coperchio è un po' bombato o il film è tirato male. I campioni da portare in prova devono assomigliare a quelli che la linea consegnerà a febbraio, non a quelli che il magazzino sceglie per non fare brutta figura a dicembre. Se un formato non viene provato, va scritto che non è stato provato: un limite dichiarato protegge entrambe le parti, un limite taciuto diventa una discussione.
+
+## La ricetta si prova come la userà l'operatore
+
+Il secondo punto è la ricetta. In sala prove la carica quasi sempre il tecnico che l'ha scritta, e tutto sembra semplice. In produzione la richiamerà un operatore di turno, magari di notte, con la linea che aspetta. Per questo la **ricetta di strato** va provata nelle mani di chi la userà: selezione da pannello, verifica del formato, primo pallet controllato pezzo per pezzo, correzione di un errore simulato senza chiamare l'assistenza. Se per cambiare ricetta serve ricordare una sequenza non scritta, il collaudo ha trovato un difetto anche se il robot si muove benissimo.
+
+Lo stesso vale per i parametri che l'operatore può toccare. Quote di deposito, altezze, velocità ridotte per i formati fragili: tutto ciò che è modificabile deve avere un valore di partenza salvato e un modo semplice per tornarci. Una cella che funziona solo finché nessuno tocca niente non è robusta, è fortunata. Durante la prova io chiedo sempre di sbagliare apposta in modo controllato: ricetta sbagliata rispetto al formato in arrivo, pallet vuoto non presente, collo ruotato sul nastro. La macchina deve accorgersene o fermarsi in modo pulito, non comporre un pallet sbagliato con grande precisione.
+
+## Cadenza: si conta sui pallet buoni, non sui cicli tentati
+
+Il numero che tutti vogliono sentire è la cadenza, ed è anche il numero più facile da gonfiare senza mentire. Basta contare i cicli tentati invece dei colli posati bene, provare con il formato più leggero, tenere le baie sempre pronte e non includere i tempi di attesa. La **cadenza reale** invece si misura su una corsa concordata, con i formati e le interruzioni della linea vera, e si conta a pallet completi usciti dalla cella. Dentro quella corsa devono starci il cambio pallet, l'arrivo dei vuoti, le microfermate e almeno un cambio di ricetta, perché in produzione quelle cose non sono incidenti: sono il lavoro.
+
+Questo modo di contare cambia le conversazioni. Una macchina velocissima sul ciclo singolo può perdere il turno sulle attese, mentre un portale più tranquillo, con baie ben gestite e ricette pulite, consegna più pallet a fine giornata. Non è un paradosso, è la differenza tra la velocità di un asse e la produttività di un'isola. Chi compra dovrebbe chiedere sempre come è stato ottenuto il numero dichiarato: con quali colli, per quanto tempo, con quali fermi inclusi e con quanti pallet scartati o corretti a mano durante la prova.
+
+## Il cambio formato dentro la prova, non dopo
+
+Quasi tutte le celle pallettizzano bene il formato con cui sono state messe a punto. Il punto debole arriva quando il formato cambia e con lui cambiano schema, altezze, punti di presa e magari interfalde. Per questo il **cambio formato** deve stare dentro il collaudo, eseguito con la procedura reale e cronometrato senza sconti: fine dell'ultimo pallet del formato precedente, richiamo ricetta, eventuali regolazioni meccaniche, primo pallet del nuovo formato verificato per intero. Se il cambio richiede attrezzi, riferimenti o regolazioni a occhio, deve vedersi lì, davanti a tutti, non la prima settimana di produzione.
+
+Durante il cambio guardo anche le cose piccole: le battute hanno riferimenti leggibili, le regolazioni tornano nella stessa posizione, l'operatore sa dove mettere le mani senza entrare in zone che non dovrebbe raggiungere a macchina pronta. Un cambio formato lento ma ripetibile vale più di un cambio rapido che dipende dalla memoria di una sola persona. E se un formato richiede un accessorio dedicato, quell'accessorio deve essere presente in prova, montato e smontato, non promesso in una riga del preventivo.
+
+## Baie, buffer e contorno: la macchina non lavora da sola
+
+Un pallettizzatore cartesiano vive in mezzo a un contorno che spesso decide la sua giornata: alimentazione colli, dispenser dei pallet vuoti, rulliere di uscita, avvolgitore, spazio per il carrellista. Collaudare solo il portale e ignorare il contorno è come provare un motore sul banco e dichiarare pronta l'automobile. Nella prova voglio vedere il pallet vuoto che arriva in ritardo, quello pieno che aspetta di uscire, il buffer che si riempie e la linea a monte che continua a spingere. La cella deve gestire queste attese senza perdere lo schema e senza chiedere all'operatore interventi eroici dentro la recinzione.
+
+Anche la sicurezza va vista in funzione, non solo dichiarata. Porte, sensori, arresti e ripartenze devono comportarsi come l'operatore si aspetta: una ripartenza dopo un fermo non deve trasformarsi in una caccia al punto esatto in cui la ricetta si era interrotta. Il [collaudo](https://it.wikipedia.org/wiki/Collaudo), in ingegneria, è proprio questo: verificare il corretto funzionamento in condizioni identiche o simulate rispetto all'uso reale, prima che l'opera venga destinata al lavoro vero. Se le condizioni simulate sono più gentili della produzione, la verifica vale poco.
+
+## Il verbale che chiude la prova
+
+Alla fine resta la parte che tutti rimandano: scrivere che cosa è successo. Formati provati e campioni usati, schemi composti per intero, durata della corsa, pallet buoni usciti, fermi e motivi, cambi formato eseguiti, regolazioni fatte durante la prova e limiti non coperti. Il verbale non è burocrazia da archiviare, è la memoria che servirà tra tre mesi quando qualcuno dirà che in collaudo quella cosa funzionava. Se funzionava, il verbale dice a quali condizioni. Se non è stata provata, il verbale lo dice altrettanto chiaramente.
+
+Io chiudo sempre con una domanda semplice a chi dovrà far girare la cella: con quello che avete visto oggi, domani mattina partite da soli? Se la risposta è un sì convinto, il collaudo ha fatto il suo lavoro. Se la risposta è un sì con tre condizioni, quelle condizioni vanno scritte e risolte prima della firma, non dopo l'installazione. Un pallettizzatore cartesiano ben collaudato non è quello che ha posato il primo collo davanti ai testimoni. È quello che continua a consegnare pallet diritti, formato dopo formato, quando i testimoni sono tornati in ufficio e in reparto è rimasto solo il turno.
+
+— Andrea Milan
+
+## Domande frequenti sul collaudo di un pallettizzatore cartesiano
+
+### Quanto deve durare una prova di accettazione seria?
+
+Abbastanza da includere una corsa continua con i formati reali, almeno un cambio di ricetta e i tempi di attesa del contorno. Una prova che finisce prima che compaia il primo imprevisto ha misurato la dimostrazione, non la produzione.
+
+### Che cosa si conta per dichiarare la cadenza?
+
+I pallet completi e buoni usciti dalla cella nel tempo concordato, con fermi e attese inclusi. I cicli tentati e i colli corretti a mano non sono produzione, sono lavoro nascosto.
+
+### I campioni belli vanno bene per la prova?
+
+No, servono i colli veri, compresi quelli con coperchio bombato, cartone debole e chiusura imperfetta. Se la cella passa sui campioni difficili, sui colli normali passerà quasi di sicuro.
+
+### Che cosa deve restare scritto a fine collaudo?
+
+Formati e campioni provati, schemi composti, durata e risultato della corsa, fermi, regolazioni e limiti non coperti. Quello che non è a verbale, tre mesi dopo, non è successo.
