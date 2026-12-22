@@ -1,6 +1,6 @@
 [TITOLO — da impostare in dashboard: Robot cartesiani 2, 3 e 4 assi: scegliere sulla traiettoria]
 
-[FOTO — assets/robot-cartesiani-portale-traiettoria-assi.jpg (Portale-cartesiano.jpg, lotto 2026-11-26), alt e didascalia in scheda.md; stessa foto in evidenza ove Tumblr lo consente]
+[FOTO — assets/robot-cartesiani-portale-asse-verticale-rotazione.jpg (Robot-cartesiano-per-green-tire.jpg, lotto roster 2026-11-06; sostituisce Portale-cartesiano.jpg in collisione con WP42), alt e didascalia in scheda.md; stessa foto in evidenza ove Tumblr lo consente]
 
 Quando qualcuno mi chiede se gli servono due, tre o quattro assi, la prima cosa che faccio non è aprire un catalogo. Prendo un foglio, disegno in pianta il nastro, il pallet e tutto quello che sta in mezzo, e poi seguo con la matita il percorso che il collo deve fare dal punto di presa al punto di posa. Quasi sempre la risposta è già lì, in quel tratto di matita. Se il percorso è una linea sola, gli assi che servono sono pochi. Se il percorso gira, sale, scavalca e ruota, allora il discorso cambia.
 
