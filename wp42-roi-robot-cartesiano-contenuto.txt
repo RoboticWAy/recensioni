@@ -1,0 +1,69 @@
+![Robot cartesiano a portale in officina durante le prove: due montanti, traversa e asse verticale telescopico sopra l'area di lavoro](robot-cartesiano-portale-roi-pallettizzazione.jpg)
+
+*Robot cartesiano a portale in officina durante le prove: due montanti, traversa e asse verticale telescopico sopra l'area di lavoro.*
+
+# ROI di un robot cartesiano per la pallettizzazione: come calcolarlo in 5 passi
+
+Quando in azienda si parla di ROI, di solito arriva prima la risposta e dopo il conto. Qualcuno ha visto una tabella in rete, qualcuno ha sentito un fornitore promettere un rientro rapido, e la discussione si chiude su un numero che nessuno sa da dove venga. Io faccio il contrario: il numero lo lascio per ultimo, perché nel fine linea il risultato dipende quasi tutto dai dati che ci metti dentro. Due impianti simili, in due stabilimenti diversi, possono dare esiti lontanissimi senza che nessuno abbia barato: cambiano i turni, cambia chi presidia la postazione, cambia quanto lavoro resta davvero a carico dell'operatore dopo l'automazione.
+
+La regola che uso è semplice da dire e scomoda da applicare: si contano le postazioni, non le persone, e si confronta la situazione di oggi con quella di domani a parità di produzione. Se domani produci di più, quel di più va dichiarato a parte, perché è un altro ragionamento. In fondo è questo il punto che ripeto sempre: [il robot cartesiano si ripaga sulle postazioni che libera, non sulla cadenza di targa](https://assilineari.it/robot-cartesiano/). La cadenza serve a dimensionare la macchina, ma non paga le fatture da sola. Ecco i cinque passi con cui imposto il calcolo, nell'ordine in cui li faccio davvero.
+
+## Passo 1: fotografa la postazione di oggi, turno per turno
+
+Prima di parlare di robot, guardo chi sta al pallet oggi. Quanti operatori presidiano la pallettizzazione in ciascun turno? Per quante ore effettive, e quante di quelle ore sono pallettizzazione vera e quante sono attesa, spostamenti, controllo, rifornimento di pallet vuoti e interfalde? Un operatore che pallettizza a tratti, mentre fa anche altro, non è una postazione intera da liberare: è una frazione, e va contata come frazione, altrimenti il conto nasce già gonfiato.
+
+Qui aiuta distinguere i costi fissi della presenza dai costi del gesto. Il [costo del lavoro](https://it.wikipedia.org/wiki/Costo_del_lavoro) di una postazione non è lo stipendio netto di chi la occupa: dentro ci sono contributi, ratei, straordinari strutturali, sostituzioni per ferie e malattia, formazione di chi ruota. Chi usa la paga oraria netta sottostima il risparmio; chi conta persone intere dove ci sono frazioni lo sovrastima. Entrambi gli errori si vedono spesso, e spesso nella stessa tabella.
+
+Annota anche le cose che non stanno in busta paga: straordinari di fine mese per chiudere le spedizioni, colli danneggiati nella movimentazione manuale, pallet rifatti perché lo strato non regge, fermate della linea a monte quando il fine linea non tiene il passo. Non tutto deve entrare nel conto finale, ma tutto va scritto: decidere cosa escludere è lecito, dimenticarlo no.
+
+## Passo 2: dichiara cosa resta all'operatore domani
+
+Il secondo passo è quello che le tabelle commerciali saltano volentieri: dopo l'installazione, l'operatore non sparisce. Resta il cambio pallet, restano i colli fuori standard che la macchina non gestisce, restano i controlli, il ripristino dopo un fermo, il cambio formato. Se una quota dei colli continua a richiedere intervento manuale, quella quota resta un costo, e va sottratta dal risparmio prima di fare qualsiasi divisione.
+
+È qui che il dimensionamento conta più della velocità. Un portale scelto sulle corse e sulla portata giuste copre i formati che passano davvero in linea; uno scelto sul catalogo lascia fuori proprio i colli scomodi, che sono quelli che tengono l'operatore incollato alla postazione. Su questo ho già scritto a parte, ragionando su [quanto costa un robot cartesiano, fattore per fattore](https://robotcartesiani.wordpress.com/2026/12/18/quanto-costa-un-robot-cartesiano-i-6-fattori-che-determinano-il-prezzo/): il prezzo della macchina e il suo ritorno sono due conti diversi, ma il primo condiziona il secondo perché decide quanta parte del lavoro la macchina si prende davvero.
+
+La domanda da farsi, turno per turno, è brutale nella sua semplicità: domani, a produzione uguale, quante ore di presidio servono ancora? La differenza rispetto a oggi è il cuore del risparmio. Tutto il resto è contorno, a volte importante, ma contorno.
+
+## Passo 3: metti il risparmio in un'unica riga annua
+
+A questo punto il conto diventa aritmetica. Le ore di postazione liberate in un anno, moltiplicate per il **costo del lavoro a pieno carico**, danno il risparmio lordo sul personale. Da lì si sottraggono i costi che la macchina porta con sé: manutenzione programmata, ricambi di usura, energia, eventuali contratti di assistenza, formazione iniziale e aggiornamenti. Quello che resta è il **risparmio annuo netto**, ed è l'unica cifra che ha senso dividere per l'investimento.
+
+Due cautele che applico sempre. La prima: i benefici secondari, come meno colli danneggiati o meno straordinari, li metto in una riga separata e li dichiaro come tali. Se il conto regge senza, tanto meglio; se regge solo con quelli, voglio saperlo prima, non dopo. La seconda: la produzione aggiuntiva entra nel calcolo solo se c'è un mercato che l'assorbe. Produrre pallet più in fretta per riempire il magazzino non è un ritorno, è scorta.
+
+## Passo 4: l'investimento è quello installato, non quello in brochure
+
+Al denominatore va l'**investimento totale**: macchina, trasporti di alimentazione ed evacuazione, magazzino pallet e interfalde se servono, protezioni e recinzioni, integrazione con la linea a monte e con l'avvolgitore a valle, installazione, avviamento, collaudo con i colli veri, formazione. Confrontare il risparmio annuo con il solo prezzo della macchina è l'errore che fa sembrare rapido qualsiasi rientro.
+
+Qui torna utile il lavoro fatto sul preventivo: ho dedicato un pezzo intero a leggere [le voci del preventivo di un pallettizzatore automatico, una per una](https://robotcartesiani.wordpress.com/2026/12/21/quanto-costa-un-pallettizzatore-automatico-le-voci-del-preventivo-una-per-una/), perché il perimetro dell'offerta decide cosa stai davvero comprando. Per il ROI vale la stessa disciplina: stesso perimetro al numeratore e al denominatore, o il confronto non significa niente. Se un'offerta esclude protezioni e integrazione, il suo rientro sembrerà migliore solo perché mancano dei pezzi.
+
+## Passo 5: dividi, poi stressa il risultato con tre scenari
+
+L'ultimo passo è la divisione: investimento totale diviso risparmio annuo netto uguale **tempo di ritorno**. È un indicatore semplice, senza attualizzazioni e senza finanza creativa, e proprio per questo è quello che uso per decidere: dice in quanto tempo la macchina si ripaga con i risparmi che genera, punto. Il ROI vero e proprio, inteso come rendimento sull'intera vita utile, viene dopo e dipende da quanti anni di servizio si assumono: un'ipotesi in più, da dichiarare.
+
+Ma una divisione sola non basta. Io ne faccio tre: scenario atteso, con i dati misurati in linea; scenario prudente, con meno ore liberate e costi di esercizio più alti; scenario favorevole, con il turno aggiuntivo o la crescita di produzione già ordinata. Lo scenario che porto in riunione è quello prudente. Se regge quello, gli altri due sono margine; se regge solo quello favorevole, non è un investimento, è una scommessa, e va chiamata così.
+
+Un'ultima cosa, la più terra terra: dopo l'avviamento, il conto va rifatto con i dati reali. Ore di presidio effettive, fermi, colli gestiti a mano, manutenzione vera. È lì che si scopre se il robot ha liberato le postazioni promesse o se l'operatore è rimasto a fare da balia alla macchina. Il ROI non è una promessa da brochure: è una misura da verificare in linea, turno dopo turno.
+
+## Domande frequenti
+
+### Il ROI si calcola sul prezzo della macchina o sull'impianto installato?
+
+Sull'impianto installato e collaudato, con protezioni, trasporti, integrazione e avviamento inclusi. Usare il solo prezzo della macchina accorcia il tempo di ritorno sulla carta e lo allunga nella realtà.
+
+### L'operatore sparisce del tutto dopo l'automazione?
+
+Quasi mai. Restano cambio pallet, controlli, colli fuori standard e ripristini. Nel calcolo vanno sottratte le ore di presidio che restano: il risparmio è la differenza, non l'intera postazione di oggi.
+
+### Conta di più la velocità della macchina o i turni di lavoro?
+
+Di solito i turni. La stessa macchina, su più turni, libera più ore di postazione in un anno e rientra prima. La velocità conta quando è il fine linea a fare da collo di bottiglia alla produzione vendibile.
+
+### I colli danneggiati e gli straordinari vanno nel conto?
+
+Possono entrarci, ma in una riga separata e dichiarata. Se il ritorno regge già sul solo risparmio di postazioni, è solido; se dipende dai benefici secondari, va saputo prima di firmare.
+
+### Ogni quanto va rifatto il calcolo?
+
+Almeno una volta dopo l'avviamento, con i dati reali di presidio, fermi e manutenzione, e di nuovo quando cambiano turni, formati o volumi. Un ROI calcolato una volta sola invecchia in fretta.
+
+*Andrea Milan*
