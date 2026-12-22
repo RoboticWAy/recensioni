@@ -1,0 +1,55 @@
+ISTRUZIONI (NON PUBBLICARE QUESTA SEZIONE)
+Canale: Hatena appunti-cartesiani (NON robot-cartesiani storico)
+Titolo: Robot cartesiani: la geometria semplice che regge la produzione
+Gate indice target VERIFICATO 22/12/2026 via URL Inspection API (property https://myroboticworld.wordpress.com/): verdetto PASS, copertura «Inviata e indicizzata», canonical = target. Citazione pubblicabile, nessun sostituto.
+Target: https://myroboticworld.wordpress.com/2023/04/14/robot-cartesiano-la-soluzione-lineare-perfetta-per-la-produzione-industriale/
+Anchor target (1 occorrenza, non modificare): perché i robot cartesiani vincono quando il lavoro è un rettangolo
+Foto gamma confermata da max 18/12/2026 17:03, riuso dichiarato ok (quarto impiego): https://raw.githubusercontent.com/RoboticWAy/recensioni/main/robot-cartesiani-portale-assemblaggio-officina.jpg
+Alt foto: Due robot cartesiani a portale in assemblaggio in officina: montanti, traverse e assi verticali definiscono il rettangolo di lavoro prima che la linea parta
+Didascalia foto: Due robot cartesiani a portale in assemblaggio in officina: montanti, traverse e assi verticali definiscono il rettangolo di lavoro prima che la linea parta
+Stessa foto in evidenza/cover ove consentito.
+Pubblicare integralmente il contenuto sotto, link e grassetti inclusi.
+
+--- CONTENUTO DA PUBBLICARE ---
+
+# Robot cartesiani: la geometria semplice che regge la produzione
+
+Quando entro in uno stabilimento e vedo un portale che si muove avanti e indietro sopra una linea, la prima cosa che guardo non è la macchina. Guardo il pavimento. Le strisce, le baie, il punto dove il carrello gira, la colonna che nessuno ha messo sul disegno perché «tanto è lì da sempre». Il robot cartesiano vive in quel rettangolo lì, e se il rettangolo è pensato bene, lui fa il suo lavoro per anni senza chiedere attenzioni particolari. Se è pensato male, non c'è elettronica che lo salvi.
+
+È una macchina onesta, in fondo. Tre assi che si muovono in linea retta, uno per direzione, senza gomiti e senza polsi. Chi viene dal mondo degli antropomorfi all'inizio la guarda un po' dall'alto in basso: troppo semplice, dicono. Poi si accorge che quella semplicità è esattamente il motivo per cui in produzione regge. Le coordinate si leggono, i movimenti si prevedono, e quando qualcosa non torna, si capisce in fretta dove guardare.
+
+Su questo ho scritto tempo fa [perché i robot cartesiani vincono quando il lavoro è un rettangolo](https://myroboticworld.wordpress.com/2023/04/14/robot-cartesiano-la-soluzione-lineare-perfetta-per-la-produzione-industriale/), e rileggendolo oggi cambierei poco. Forse aggiungerei una cosa che allora davo per scontata: il rettangolo va misurato sul serio, con il metro e con le persone che ci lavorano intorno, non copiato dalla planimetria che il cliente manda in PDF.
+
+## L'area di lavoro decide prima del catalogo
+
+La domanda che mi fanno più spesso riguarda la portata, o la velocità. Quasi mai qualcuno chiede dell'**area di lavoro**, che pure è la prima cosa da fissare. Un cartesiano copre una superficie rettangolare e la copre tutta con la stessa dignità: il punto in fondo a sinistra vale quanto quello al centro. Con un braccio articolato non è così, perché vicino al limite dello sbraccio tutto diventa più delicato, più lento, più nervoso.
+
+In pratica significa che baie pallet, rulliere e stazioni di carico si dispongono in fila e la macchina le serve in sequenza, senza inventarsi traiettorie strane. È il motivo per cui nel fine linea il portale è diventato quasi uno standard: il pallet è un rettangolo, lo strato è un rettangolo, la baia è un rettangolo. La geometria della macchina e quella del lavoro si somigliano, e quando le geometrie si somigliano, i problemi calano.
+
+C'è però il rovescio, ed è giusto dirlo. Se il lavoro chiede di entrare in una nicchia, aggirare un ostacolo, lavorare su piani inclinati o ruotare il pezzo in modi complicati, il cartesiano comincia a soffrire. Non è un difetto, è la sua natura. Il [robot industriale](https://it.wikipedia.org/wiki/Robot_industriale) giusto non esiste in astratto: esiste quello la cui cinematica assomiglia al compito che deve fare ogni giorno, per anni, anche il venerdì sera quando tutti vogliono andare a casa.
+
+## Corse lunghe, struttura rigida, pochi misteri
+
+Il secondo punto che sottovalutano in molti sono le **corse lunghe**. Allungare un asse cartesiano è un'operazione concettualmente semplice: si allunga la struttura, si dimensiona la trasmissione, si verifica la flessione. Un portale può servire due stazioni affiancate, coprire più baie, asservire una macchina utensile e il suo carico senza cambiare architettura. Con altre soluzioni, ogni metro in più di sbraccio si paga in taglia, in inerzia e in soldi.
+
+La rigidità aiuta parecchio. Il carico viaggia appeso a una struttura che lo sostiene dall'alto, i pattini scorrono su guide lineari, e il comportamento sotto sforzo resta prevedibile. In officina, durante il montaggio, questa cosa si vede: si allinea, si misura, si corregge con gli spessori, e la macchina risponde in modo coerente. Non ci sono catene cinematiche lunghe dove un piccolo gioco in un giunto diventa un errore grande in punta.
+
+Anche la manutenzione ne guadagna, e non è un dettaglio da poco. Guide, pattini, cinghie o cremagliere, motoriduttori: componenti che un manutentore di stabilimento conosce già, che si ispezionano a vista e si sostituiscono senza smontare mezza isola. Ho visto linee fermarsi per guasti banali su macchine complicatissime. Sul cartesiano, di solito, il guasto si annuncia prima e si ripara con attrezzi normali. Di solito, eh. Una volta un cavo di un sensore, schiacciato in una catena portacavi montata in fretta, ci ha fatto perdere mezza giornata. La macchina era innocente, il montaggio no.
+
+## Ripetibilità e traiettorie semplici: dove si vince davvero
+
+La **ripetibilità** è l'altro argomento che torna sempre, e qui conviene essere precisi senza fare i professori. Ripetere la stessa posizione, ciclo dopo ciclo, è diverso dall'essere accurati in assoluto su tutto il volume. In produzione conta quasi sempre la prima: la macchina torna lì, nello stesso punto, con la stessa traiettoria, e il processo si stabilizza. Sul cartesiano questa dote viene dalla struttura stessa, perché ogni asse si muove da solo e gli errori non si sommano attraverso una catena di giunti.
+
+Le **traiettorie semplici** completano il quadro. Salire, traslare, scendere: movimenti che si programmano in coordinate comprensibili anche a chi non è un programmatore di robot di professione. Le ricette per i formati si impostano come quote, i punti si insegnano senza acrobazie, e quando il formato cambia, si capisce subito che cosa va ritoccato. In un fine linea dove i formati cambiano spesso, questa leggibilità vale quanto la velocità di targa, forse di più.
+
+Attenzione però a non confondere semplice con banale. Le accelerazioni vanno dosate sul carico reale, le vibrazioni della struttura a fine corsa vanno governate, e il tempo ciclo vero si misura con il prodotto vero, non con la macchina a vuoto che fa bella figura in collaudo. Sono le solite cose, lo so. Ma sono quelle che separano un'isola che produce da una che chiede assistenza ogni settimana.
+
+## Quando lo consiglio e quando dico di no
+
+Lo consiglio quando il lavoro sta dentro un rettangolo, quando le stazioni sono in fila, quando serve coprire molta superficie con carichi anche importanti e quando chi gestirà la macchina preferisce una meccanica leggibile a una scatola nera. Pallettizzazione, asservimento di macchine, movimentazione su grandi aree: lì il cartesiano non è una scelta di ripiego, è spesso la scelta giusta.
+
+Dico di no, o almeno freno, quando il compito è tutto curve e orientamenti, quando lo spazio è così irregolare che il portale dovrebbe lavorare sempre in un angolo del suo volume, o quando il layout cambia ogni sei mesi in modo imprevedibile. In quei casi la geometria semplice diventa un vincolo e bisogna avere l'onestà di dirlo prima, non dopo la firma.
+
+Alla fine torno sempre al pavimento da cui sono partito. Prima di scegliere l'architettura, disegno il rettangolo, ci metto dentro baie, passaggi, sicurezze e persone, e guardo se il lavoro ci sta comodo. Se ci sta, il cartesiano farà la sua parte in silenzio, che in produzione è il complimento più grande che si possa fare a una macchina.
+
+— Andrea Milan
