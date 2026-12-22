@@ -1,0 +1,45 @@
+[TITOLO — da impostare in dashboard: Robot cartesiani 2, 3 e 4 assi: scegliere sulla traiettoria]
+
+[FOTO — assets/robot-cartesiani-portale-traiettoria-assi.jpg (Portale-cartesiano.jpg, lotto 2026-11-26), alt e didascalia in scheda.md; stessa foto in evidenza ove Tumblr lo consente]
+
+Quando qualcuno mi chiede se gli servono due, tre o quattro assi, la prima cosa che faccio non è aprire un catalogo. Prendo un foglio, disegno in pianta il nastro, il pallet e tutto quello che sta in mezzo, e poi seguo con la matita il percorso che il collo deve fare dal punto di presa al punto di posa. Quasi sempre la risposta è già lì, in quel tratto di matita. Se il percorso è una linea sola, gli assi che servono sono pochi. Se il percorso gira, sale, scavalca e ruota, allora il discorso cambia.
+
+È un errore che vedo spesso: contare gli assi come se fossero un punteggio, più ce ne sono e più la macchina è completa. In realtà ogni asse è una risposta a una domanda precisa del ciclo. Se quella domanda nel vostro ciclo non esiste, l'asse in più non vi regala niente: vi regala massa da muovere, un azionamento da tarare e una cosa in più da mantenere. E se invece la domanda esiste e l'asse manca, non c'è programmazione che tenga: la macchina quel movimento non lo fa.
+
+Per questo dico sempre che [il pallettizzatore si configura dalla traiettoria del collo, non dal numero di assi](https://assilineari.it/prodotti/pallettizzatore/). Prima si guarda dove il collo nasce, dove deve arrivare e cosa incontra strada facendo. Poi, e solo poi, si decide quanti movimenti servono per fargli fare quel viaggio senza acrobazie.
+
+## Il rettangolo che conta è quello utile, non quello disegnato
+
+Un cartesiano si muove in linea retta lungo direzioni perpendicolari tra loro, ed è proprio questa semplicità il suo pregio: il **volume di lavoro** è un parallelepipedo pulito, senza zone strane da raggiungere a gomito piegato. Ma attenzione, perché il volume disegnato in pianta e quello davvero utilizzabile non coincidono quasi mai. Ai bordi vanno tolti gli ingombri della testa di presa, i margini di sicurezza, lo spazio per entrare con il carrello a cambiare il pallet, le recinzioni, quel pilastro che in pianta sembrava innocuo e invece sta esattamente dove il collo dovrebbe passare.
+
+Lo stesso vale per la **corsa utile** di ciascun asse. La corsa dichiarata è l'escursione massima meccanica; quella che usate davvero è più corta, perché ai due estremi servono margini per frenare, per i finecorsa e per non lavorare sempre a ridosso del limite. Quando dimensiono una cella, la domanda non è «quanto è lungo l'asse», ma «quanto spazio resta al collo, con il formato più ingombrante, nel punto più scomodo dello strato». È lì che si scopre se la traiettoria sta in piedi o se era bella solo sul disegno.
+
+## Due assi: quando il percorso è una linea sola
+
+Il due assi è la configurazione più onesta che ci sia, quando il ciclo glielo permette. Una corsa orizzontale per andare dal prelievo al deposito e una verticale per scendere, prendere, salire e posare. Basta, e avanza, quando presa e posa stanno sullo stesso piano di lavoro e le quote sono gestite da qualcos'altro: un elevatore che porta il pallet incontro alla testa, un nastro che presenta i colli sempre alla stessa altezza, un piano che si abbassa man mano che lo strato cresce.
+
+Il problema nasce quando gli si chiede di fare anche il lavoro che non ha. Se il pallet è spostato di lato rispetto al nastro, se le baie sono due e affiancate, se il punto di presa cambia quota a ogni ciclo, il due assi comincia a compensare con attese, riposizionamenti e trucchi di programma. La macchina resta quella, ma il ciclo si allunga e la cella diventa fragile: basta un formato nuovo per mandare in crisi un equilibrio già tirato. Non è il due assi a essere sbagliato, è la traiettoria che gli abbiamo chiesto di percorrere senza dargli il movimento per farlo.
+
+## Il terzo asse compra libertà in pianta
+
+Il terzo asse aggiunge la **traslazione trasversale**, cioè la possibilità di spostarsi di lato, perpendicolarmente alla corsa principale. Sembra un dettaglio e invece è quello che trasforma una linea in una superficie: da quel momento la macchina può prendere da un nastro e posare su un pallet sfalsato, servire due baie affiancate mentre una viene svuotata, comporre strati con colli disposti su file diverse senza chiedere aiuto a nessuno.
+
+È anche l'asse che assorbe gli imprevisti del layout reale. Il nastro non è mai esattamente dove il progetto diceva, il pallet vuoto arriva con qualche centimetro di tolleranza, la baia libera è quella di destra e non quella di sinistra. Con la traslazione trasversale questi scostamenti si correggono nel programma; senza, si correggono spostando ferro. Per questo, nei fine linea che vedo io, il tre assi è la configurazione che copre la maggioranza dei casi: non perché tre sia un numero magico, ma perché quasi tutte le traiettorie reali hanno una componente laterale, anche quando in pianta sembrava di no.
+
+## Il quarto asse serve solo se il collo deve girarsi
+
+Il quarto asse, in un cartesiano, quasi mai è un altro movimento lineare. È un rotativo montato sotto l'asse verticale, e il suo unico compito è cambiare l'**orientamento del collo** tra la presa e la posa: prenderlo in un senso e appoggiarlo ruotato, in modo che nello strato i colli si incastrino uno contro l'altro invece di allinearsi in file che si aprono al primo trasporto.
+
+Qui la domanda da farsi è brutale nella sua semplicità: nel vostro **schema di impilamento** c'è una rotazione, sì o no? Se i colli vanno ruotati per incastrare lo strato, per alternare l'orientamento da uno strato all'altro o per raddrizzare un pezzo che arriva storto, il rotativo è indispensabile e si ripaga in stabilità del pallet. Se invece i colli arrivano già orientati e lo strato si compone senza girarli, il quarto asse è peso appeso nel punto peggiore, in punta all'asse verticale: rallenta gli assestamenti, carica la struttura e aggiunge un movimento da sincronizzare, verificare in sicurezza e ritrovare in fase a ogni riavvio serio. Comprarlo «per sicurezza», senza una rotazione nel ciclo, significa pagare tre volte una capacità che non verrà mai chiamata.
+
+C'è anche un equivoco da chiarire, perché lo sento spesso: aggiungere assi non avvicina un cartesiano a un robot antropomorfo. Il cartesiano resta una macchina che si muove lungo [tre direzioni perpendicolari](https://it.wikipedia.org/wiki/Sistema_di_coordinate_cartesiane), ed è esattamente per questo che è rigido, prevedibile e facile da programmare. Se la traiettoria richiede di ribaltare il pezzo o di aggirare ostacoli su piani diversi, il problema non si risolve con un asse in più: si risolve ripensando il layout, o cambiando architettura.
+
+## Il metodo: disegnate il viaggio, poi contate i movimenti
+
+Il mio metodo, alla fine, è sempre lo stesso e non richiede strumenti strani. Segno i punti di presa e di posa di tutti i formati, non solo di quello che gira più spesso. Disegno il percorso più alto e quello più basso, perché la quota dello strato cambia mentre il pallet cresce. Guardo cosa la traiettoria deve scavalcare: una sponda, una canalina, il bordo della baia, il collo già posato accanto. E mi chiedo dove il collo potrebbe dover cambiare orientamento, e se quel cambio può farlo qualcos'altro a monte, prima ancora che il robot lo prenda.
+
+Da quel disegno gli assi escono da soli. Una linea sola con quote gestite altrove: due. Una superficie da coprire in pianta, baie affiancate o punti sfalsati: tre. Una rotazione vera nello schema: quattro. E se dal disegno esce un percorso contorto, pieno di deviazioni per colpa di un layout nato male, la prima cosa da correggere è il layout, non la macchina: nessun asse in più rende elegante una traiettoria che in pianta è già un compromesso.
+
+La prossima volta che qualcuno vi propone un cartesiano partendo dal numero di assi, chiedetegli di disegnarvi prima il viaggio del collo, dal nastro all'ultimo strato, col formato peggiore. Se quel disegno torna, gli assi saranno quelli giusti, che siano due, tre o quattro. Se non torna, non è un asse in più a salvarvi: è il disegno da rifare.
+
+— Andrea Milan
