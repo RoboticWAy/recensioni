@@ -1,0 +1,67 @@
+# Pallettizzatore cartesiano e cambio formato: la cadenza vera si misura in ricetta
+
+![Pallettizzatore cartesiano su rulliere nel fine linea: baie pallet e cambio formato senza fermare la produzione](pallettizzatore-cartesiano-rulliera-cambio-formato.jpg)
+
+*Pallettizzatore cartesiano su rulliere nel fine linea: baie pallet e cambio formato senza fermare la produzione*
+
+Il primo numero che salta fuori in una trattativa è quasi sempre la cadenza di picco. È un numero comodo, sta bene in una tabella e non chiede spiegazioni. Poi la linea parte, il formato cambia tre volte in un turno, un pallet vuoto arriva storto e quel numero resta appeso alla parete come un cartello di un altro stabilimento.
+
+Un **pallettizzatore automatico** non si giudica dal ciclo più veloce che riesce a fare con il collo perfetto. Si giudica da quanto tempo passa tra l'ultimo pallet buono di un formato e il primo pallet buono del formato successivo. In mezzo ci sono ricette, orientamenti, interfalde, altezze, controlli e piccole decisioni che l'operatore non dovrebbe reinventare ogni volta.
+
+## La ricetta non è solo uno schema
+
+Quando si parla di **schema di pallettizzazione** si pensa alla pianta dello strato: quanti colli, girati come, con quale incastro. È la parte visibile, quella che si disegna bene. Ma una ricetta completa contiene molto altro. Contiene la sequenza di arrivo, il punto in cui il collo viene fermato, la rotazione, l'altezza di rilascio, il numero di strati, la posizione dell'interfalda e il comportamento quando un collo manca o arriva fuori misura.
+
+Se questi dati stanno in testa a una persona, il cambio non è automatico: è soltanto assistito. La macchina esegue, ma la conoscenza resta fuori. E quando quella persona è in ferie, la linea scopre all'improvviso quanto era fragile il suo equilibrio.
+
+Per questo, quando confronto configurazioni diverse, guardo prima la ricetta e poi la velocità. [Il pallettizzatore cartesiano che tiene la cadenza quando il formato cambia in ricetta](https://assilineari.it/prodotti/pallettizzatore/) è quello che trasforma il cambio in una selezione controllata, non in una piccola messa a punto meccanica ripetuta a ogni turno.
+
+## Tre tempi da separare
+
+Il **cambio formato** vero è fatto di tre tempi diversi, e mescolarli produce preventivi sbagliati.
+
+Il primo è il tempo di richiamo: selezionare la ricetta, verificare che il prodotto in arrivo sia quello giusto e predisporre baie e rulliere. Se l'interfaccia chiede troppi passaggi o usa nomi interni che solo il manutentore capisce, questo tempo cresce senza che nessuno lo misuri.
+
+Il secondo è il tempo di stabilizzazione. I primi strati dicono se orientamento, incastro e altezze sono corretti. Qui non serve correre. Serve vedere il pallet crescere e accorgersi subito se un collo resta fuori sagoma, se l'interfalda si sposta o se la sequenza crea un vuoto che poi si trascina fino all'ultimo strato.
+
+Il terzo è il tempo di evacuazione e rientro a regime: pallet pieno fuori, pallet vuoto in posizione, filmatura o passaggio al magazzino senza bloccare la baia. Molte cadenza dichiarate muoiono qui, non nel movimento del robot. Il braccio o il portale hanno finito, ma la linea aspetta ancora.
+
+Separare questi tre tempi cambia anche la conversazione con chi vende. Non chiedi più soltanto quanti **colli all'ora** fa la macchina. Chiedi quanti minuti perdi tra due formati, chi deve intervenire, quali regolazioni restano manuali e cosa succede se il secondo formato arriva mentre il primo pallet non è ancora uscito.
+
+## Il collo non arriva mai come nel disegno
+
+C'è un dettaglio che nei layout si perde spesso: il collo reale non è un rettangolo pulito. Ha una saldatura che sporge, un'etichetta che si solleva, un cartone leggermente bombato dopo il riempimento. A volte arriva ruotato di pochi gradi, abbastanza da rendere scomoda la presa o da falsare l'incastro dello strato.
+
+Un buon sistema non pretende che a monte tutto sia perfetto. Prevede un punto di allineamento, un controllo di presenza, una logica per scartare o fermare prima di costruire un pallet sbagliato. Sembra prudenza eccessiva finché non vedi un carico instabile arrivare alla filmatura: a quel punto capisci che correggere uno strato costa molto meno che smontare un pallet intero.
+
+Lo stesso vale per il [pallet](https://it.wikipedia.org/wiki/Pallet) vuoto. Tavole diverse, altezze non identiche, un piede scheggiato: sono variazioni normali. Se la ricetta assume un pallet ideale e non tollera scostamenti ragionevoli, il primo problema non sarà la cadenza, sarà la continuità.
+
+## Una baia o due, ma con la testa
+
+La doppia baia aiuta perché mentre un pallet esce l'altro può continuare a comporsi. Però non risolve da sola un cambio formato mal progettato. Se le due baie condividono lo stesso collo di bottiglia a monte, o se l'operatore deve attraversare la cella per ogni intervento, il vantaggio si assottiglia.
+
+La domanda utile è più concreta: durante il cambio, cosa continua a muoversi e cosa resta fermo? La linea di confezionamento può accumulare colli per qualche minuto? La rulliera di ingresso ha spazio per assorbire la transizione? Il pallet pieno ha una via di uscita libera o aspetta il transpallet?
+
+Nel **fine linea** queste risposte valgono quanto la velocità degli assi. Un portale cartesiano con corse generose può servire più baie e più punti di presa, ma il layout deve lasciargli lavorare senza trasformare ogni eccezione in un fermo totale.
+
+## La prova da chiedere prima di firmare
+
+Prima di scegliere, io chiederei una prova semplice e un po' scomoda: due formati reali, non i più facili, con cambio completo cronometrato dall'ultimo pallet buono al primo pallet buono. Non il ciclo singolo, non il video tagliato. Dentro la prova metterei anche un collo fuori orientamento e un pallet vuoto non perfetto, perché in produzione succederanno entrambi.
+
+Poi guarderei tre cose. Quanto interviene l'operatore. Quanto è leggibile la ricetta per chi non l'ha creata. Quanto resta stabile il carico dopo l'ultimo strato, prima ancora della filmatura.
+
+Se la risposta è pulita, la cadenza di targa torna a essere un numero utile. Se invece ogni cambio richiede aggiustamenti, telefonate e memoria storica, il problema non è la velocità della macchina. È che il formato vive fuori dalla ricetta, e prima o poi la linea presenterà il conto.
+
+## Domande frequenti
+
+### Quanto deve durare un cambio formato?
+
+Dipende da formati, ricette e layout. La misura onesta è dall'ultimo pallet buono al primo pallet buono del nuovo formato, includendo stabilizzazione ed evacuazione.
+
+### La doppia baia elimina i fermi?
+
+Aiuta sul cambio pallet, ma non corregge ricette incomplete, colli fuori orientamento o uscite bloccate. Va valutata nel layout completo.
+
+### Cosa deve contenere una ricetta completa?
+
+Schema dello strato, sequenza, orientamenti, altezze, interfalde, numero di strati e comportamento in caso di collo mancante o fuori misura.
