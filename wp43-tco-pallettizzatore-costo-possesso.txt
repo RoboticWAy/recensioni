@@ -1,0 +1,79 @@
+![Linea di pallettizzazione fusti con robot, piattaforma girevole con pallet carico di latte di vernice, rulliere e baie pallet nel fine linea](pallettizzatore-linea-fusti-costo-possesso.jpg)
+
+*Linea di pallettizzazione fusti con robot, piattaforma girevole con pallet carico di latte di vernice, rulliere e baie pallet nel fine linea.*
+
+# TCO del pallettizzatore: oltre il prezzo di acquisto, anno dopo anno
+
+Quando due preventivi arrivano sul tavolo, la tentazione è confrontare l'ultima riga e chiudere lì la discussione. Lo capisco: è il numero più visibile, quello che passa in direzione e quello che resta scritto nell'ordine. Il problema è che un pallettizzatore non smette di costare il giorno in cui viene collaudato. Da quel giorno comincia a lavorare, e con il lavoro arrivano manutenzione, ricambi, energia, formazione di chi lo presidia e qualche fermo che nessuno aveva messo in tabella. Chi guarda solo il prezzo di acquisto sta giudicando una macchina da una fotografia, non dal film.
+
+Per questo, quando mi chiedono quale offerta conviene, rispondo quasi sempre con un'altra domanda: quanto vi costerà possederla, turno dopo turno, finché resterà in linea? Detto in modo più diretto, [il costo di un pallettizzatore si giudica negli anni di lavoro, non il giorno della firma](https://assilineari.it/guida-pallettizzatore/). È il ragionamento del **costo totale di possesso**: non una formula da consulenti, ma l'elenco onesto di tutto quello che la macchina chiederà dopo l'installazione, messo in fila prima di scegliere e non scoperto dopo.
+
+## Il prezzo di acquisto è solo la prima voce
+
+La prima voce resta l'impianto installato e collaudato, non la macchina nuda da catalogo. Trasporti di alimentazione ed evacuazione, baie pallet, protezioni, integrazione con la linea a monte e con l'avvolgitore a valle, avviamento con i colli veri: se un'offerta lascia fuori dei pezzi, il suo totale sembra più leggero solo perché manca qualcosa. Su questo ho già ragionato a parte, leggendo [le voci del preventivo di un pallettizzatore automatico, una per una](https://robotcartesiani.wordpress.com/2026/12/21/quanto-costa-un-pallettizzatore-automatico-le-voci-del-preventivo-una-per-una/), e la regola vale identica qui: si confrontano perimetri uguali, oppure non si sta confrontando niente.
+
+Ma anche a perimetro uguale, il prezzo iniziale dice poco su come la macchina invecchierà. Un robot cartesiano a portale e una soluzione diversa possono partire da cifre vicine e poi allontanarsi molto nel tempo: cambiano le parti soggette a usura, cambiano i tempi per intervenire, cambia quanto il reparto riesce a fare da solo senza chiamare fuori. Il TCO serve proprio a rendere visibile questa distanza prima che diventi una sorpresa a bilancio.
+
+## Manutenzione: programmata costa meno di quella subita
+
+La seconda voce è la manutenzione, e qui la differenza tra le macchine si sente davvero. Guide, pattini, trasmissioni, cinghie o cremagliere, sensori, attuatori: ogni architettura ha i suoi punti che si consumano e i suoi intervalli da rispettare. La **manutenzione programmata** è il costo che si può prevedere e mettere a calendario, con fermate brevi scelte quando la produzione lo consente. È noiosa da pianificare, lo so, ma è quella che tiene la macchina regolare e allunga la vita delle parti costose.
+
+L'alternativa non è risparmiare: è spostare la spesa più avanti e pagarla con gli interessi. Una [manutenzione preventiva](https://it.wikipedia.org/wiki/Manutenzione_preventiva) saltata per mesi si presenta poi come guasto, magari nel turno in cui la linea a monte non può aspettare. Nel conto di possesso vanno quindi scritte entrambe le cose: le ore e i materiali degli interventi pianificati, e una quota realistica per gli interventi correttivi che, prima o poi, arrivano comunque. Chi mette zero alla seconda riga non sta facendo un conto prudente, sta facendo un atto di fede.
+
+Conta anche chi fa il lavoro. Se il reparto ha un manutentore che conosce la macchina, molti interventi restano interni e costano il suo tempo. Se ogni anomalia richiede una chiamata esterna, cambiano costi e tempi di attesa. La stessa macchina, in due stabilimenti diversi, può avere un costo di possesso molto diverso solo per questo motivo.
+
+## Il fermo che nessuno mette in tabella
+
+La voce più sottovalutata è il **fermo non programmato**. Non perché le macchine si rompano di continuo, ma perché quando il fine linea si ferma, il costo non è la riparazione: è la produzione che non esce, sono gli operatori in attesa, è il recupero con straordinari o con movimentazione manuale improvvisata. Un guasto piccolo, se blocca l'unico sbocco della linea, pesa più di una manutenzione costosa fatta in una pausa programmata.
+
+Nel TCO questa voce va trattata con onestà e senza drammi. Non serve inventare scenari catastrofici: serve chiedersi quanto costa un'ora di linea ferma in quel reparto, quanto è probabile che un guasto la fermi davvero e quanto tempo serve per ripartire. Qui la scelta dell'architettura e la semplicità di accesso alle parti contano parecchio. Una macchina che si ispeziona e si ripara in fretta, con componenti reperibili, trasforma molti fermi potenziali in pause brevi. Una macchina chiusa, con ricambi lenti ad arrivare, trasforma lo stesso guasto in una giornata persa.
+
+È anche il motivo per cui guardo sempre dove stanno i **ricambi critici**: non tutto va tenuto a magazzino, perché immobilizzare capitale in parti che forse non serviranno mai è un costo a sua volta. Vanno tenute le parti piccole, economiche e capaci di fermare la linea; per quelle grandi e costose serve sapere chi le ha, con che tempi reali di consegna, e avere un interlocutore vero dall'altra parte del telefono.
+
+## Assistenza, garanzia e formazione: le voci da leggere in piccolo
+
+Garanzia e assistenza sembrano dettagli contrattuali, invece nel costo di possesso pesano. Bisogna leggere cosa copre davvero la garanzia, per quanto tempo, con quali esclusioni e con che tempi di intervento dichiarati. Un **contratto di assistenza** può avere senso se include visite pianificate, controllo delle parti soggette a usura e un canale rapido quando qualcosa non va; ha molto meno senso se è solo un numero da chiamare per sentirsi dire che il tecnico passerà quando potrà. La domanda giusta non è se il contratto costa, ma cosa compra in termini di fermi evitati e di autonomia del reparto.
+
+Poi c'è la formazione, la voce che si taglia per prima e si rimpiange per ultima. Operatori e manutentori che conoscono la macchina la usano meglio: riconoscono un rumore anomalo prima che diventi guasto, gestiscono un cambio formato senza improvvisare, ripartono dopo un fermo senza fare danni. La formazione iniziale va messa nel conto, e anche quella successiva, perché le persone ruotano e chi arriva nuovo non eredita automaticamente l'esperienza di chi se ne va. Un pallettizzatore ben conosciuto dal reparto costa meno da possedere, anche a parità di meccanica.
+
+Lo stesso vale per la documentazione: manuali chiari, schemi aggiornati, elenco ricambi con codici corretti, copia dei programmi e dei parametri. Sono cose che non si vedono in fiera e che nel preventivo occupano poche righe, ma quando servono, valgono ore di fermo risparmiate.
+
+## Energia, consumabili e fine vita
+
+L'energia entra nel conto con più discrezione, ma entra. Assi dimensionati sul lavoro vero, movimenti senza corse inutili, attese gestite bene: un robot cartesiano che si muove solo quando serve consuma in modo diverso da uno che resta in moto o in attesa attiva per tutto il turno. Non è la voce che decide da sola una scelta, però su molti turni e molti anni la differenza si accumula, e nel TCO va stimata con i turni reali dello stabilimento, non con quelli sperati.
+
+Ci sono poi i consumabili e le piccole spese ricorrenti: lubrificanti, filtri, parti di usura minore, eventuali materiali di consumo legati al ciclo, come le interfalde quando lo schema di carico le richiede. Sono voci modeste prese una per una, ma proprio per questo tendono a sparire dai confronti e a ricomparire nei costi di reparto.
+
+Infine, la fine vita. Una macchina robusta, con parti ancora reperibili e una struttura che accetta adattamenti quando cambiano i formati, resta utile più a lungo e rimanda il prossimo investimento. Una macchina al limite già il giorno dell'installazione, senza margine di corsa o di portata e senza possibilità di modifica, costringe a sostituirla appena il prodotto cambia. Nel costo di possesso, gli anni di servizio in più sono un risparmio vero, anche se non compaiono in nessuna fattura.
+
+## Come metto in fila il conto, senza inventare numeri
+
+Il metodo che uso è semplice e non richiede tabelle complicate. Prima fisso l'orizzonte di confronto, uguale per tutte le offerte. Poi elenco, per ciascuna, le stesse voci: impianto installato, manutenzione pianificata, quota correttiva, assistenza, formazione, energia, consumabili, ricambi a magazzino e costo atteso dei fermi. Dove un dato non esiste, lo dichiaro come ipotesi invece di nasconderlo: un'ipotesi scritta si può discutere, un numero inventato no.
+
+A quel punto divido il totale per il lavoro svolto nello stesso periodo, pallet o colli che siano, perché il costo che conta è quello per unità prodotta, non il totale in astratto. Una macchina che costa di più da possedere ma regge il ritmo della linea senza fermarla può risultare più economica, a fine anno, di una che costa meno e costringe a recuperare produzione in straordinario. È lo stesso spirito con cui ho ragionato sul ritorno dell'investimento, perché [il ROI di un robot cartesiano regge solo se il conto guarda le postazioni e i turni veri](https://robotcartesiani.wordpress.com/2026/12/22/roi-di-un-robot-cartesiano-il-conto-che-regge-in-direzione/): il TCO guarda l'altra faccia, quanto costa tenere la macchina in linea dopo averla pagata.
+
+L'ultima verifica la faccio sempre dopo l'avviamento, con i dati reali del reparto: interventi fatti, fermi registrati, ricambi consumati, ore di assistenza usate. Se il conto torna, la scelta era buona. Se non torna, almeno si sa dove si è sbagliato, e la prossima macchina si sceglie con gli occhi più aperti. Il prezzo di acquisto resta importante, ci mancherebbe. Ma è l'inizio della storia, non la storia intera.
+
+## Domande frequenti
+
+### TCO e prezzo di acquisto sono la stessa cosa?
+
+No. Il prezzo di acquisto è quanto si paga per avere l'impianto installato e collaudato. Il costo totale di possesso aggiunge tutto quello che la macchina chiederà negli anni di lavoro: manutenzione, assistenza, formazione, energia, ricambi e fermi.
+
+### La manutenzione va messa nel conto anche in garanzia?
+
+Sì. La garanzia copre alcuni guasti per un periodo definito, ma non elimina manutenzione ordinaria, consumabili, formazione e fermi. Vanno letti copertura, esclusioni e tempi di intervento, non solo la durata dichiarata.
+
+### Come si stima il costo di un fermo linea?
+
+Partendo da quanto vale un'ora di produzione in quel reparto e da quanto tempo serve, in quel reparto, per diagnosticare e ripartire. Senza questi due dati, qualsiasi stima è un'opinione travestita da numero.
+
+### Conviene tenere tutti i ricambi a magazzino?
+
+No. Vanno tenute le parti piccole ed economiche capaci di fermare la linea. Per quelle grandi e costose conta di più sapere chi le fornisce, con che tempi reali, e avere un contatto affidabile.
+
+### Ogni quanto va aggiornato il conto di possesso?
+
+Almeno una volta dopo il primo periodo di lavoro reale, con interventi e fermi registrati, e di nuovo quando cambiano turni, formati o volumi. Un conto mai aggiornato invecchia in fretta.
+
+*Andrea Milan*
